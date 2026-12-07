@@ -1,0 +1,17 @@
+aturan,tabel,kolom,sebelum_terisi,terdampak,sesudah_terisi
+"duplikat_kunci_(id_kabkota,tahun)",capaian,-,1545,0,1545
+tpa_2020-2022_jadi_NaN,capaian,jml_sampah_tpa_sanitary_control,1545,797,748
+tpa_2020-2022_jadi_NaN,capaian,jml_sampah_tpa_open_dumping,1545,797,748
+bendera_tpa_nol_2023-2024,capaian,"jml_sampah_tpa_sanitary_control,jml_sampah_tpa_open_dumping",1545,15,1545
+bendera_persen_di_luar_0-100,capaian,"persen_pengurangan,persen_penanganan,persen_kelola,persen_recycling_rate",1545,4,1545
+"duplikat_kunci_(id_kabkota,tahun)",komposisi,-,1551,0,1551
+bendera_jumlah_di_95-105,komposisi,semua kolom nilai,1223,361,1190
+"duplikat_kunci_(id_kabkota,tahun)",rth,-,1223,0,1223
+sentinel_99999.99_jadi_NaN,rth,luas_wa_kab_kota,1222,4,1218
+bendera_persen_di_luar_0-100,rth,persen_luas_rth,1223,8,1223
+bendera_rth_valid,rth,"persen_luas_rth,luas_rth,luas_wa_kab_kota",1223,24,1199
+"duplikat_kunci_(id_kabkota,tahun)",sumber,-,1551,0,1551
+sentinel_99999.99_jadi_NaN,sumber,rumah_tangga,1046,3,1043
+sentinel_99999.99_jadi_NaN,sumber,lainnya,866,1,865
+sentinel_99999.99_jadi_NaN,sumber,kawasan,850,1,849
+bendera_jumlah_di_95-105,sumber,semua kolom nilai,1060,1393,158

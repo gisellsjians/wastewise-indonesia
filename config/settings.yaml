@@ -1,0 +1,11 @@
+paths:
+  registry: config/file_registry.csv
+  raw: data/raw
+  docs: docs
+excel:
+  sheet: Data
+  header_row: 0
+expected:
+  n_files: 25
+  n_rows_slide: 7415   # klaim di slide; hanya dibandingkan, tidak dipaksakan
+seed: 42

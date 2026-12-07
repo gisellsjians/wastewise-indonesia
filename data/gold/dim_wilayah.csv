@@ -1,0 +1,476 @@
+﻿id_kabkota,provinsi,kabkota,id_district
+aceh__kabacehbarat,Aceh,Kab. Aceh Barat,11.05
+aceh__kabacehbaratdaya,Aceh,Kab. Aceh Barat Daya,11.12
+aceh__kabacehbesar,Aceh,Kab. Aceh Besar,11.06
+aceh__kabacehjaya,Aceh,Kab. Aceh Jaya,11.14
+aceh__kabacehselatan,Aceh,Kab. Aceh Selatan,
+aceh__kabacehsingkil,Aceh,Kab. Aceh Singkil,11.10
+aceh__kabacehtamiang,Aceh,Kab. Aceh Tamiang,
+aceh__kabacehtengah,Aceh,Kab. Aceh Tengah,
+aceh__kabacehtenggara,Aceh,Kab. Aceh Tenggara,11.02
+aceh__kabacehtimur,Aceh,Kab. Aceh Timur,11.03
+aceh__kabacehutara,Aceh,Kab. Aceh Utara,11.08
+aceh__kabbenermeriah,Aceh,Kab. Bener Meriah,11.17
+aceh__kabbireuen,Aceh,Kab. Bireuen,11.11
+aceh__kabgayolues,Aceh,Kab. Gayo Lues,11.13
+aceh__kabnaganraya,Aceh,Kab. Nagan Raya,11.15
+aceh__kabpidie,Aceh,Kab. Pidie,11.07
+aceh__kabpidiejaya,Aceh,Kab. Pidie Jaya,11.18
+aceh__kabsimeulue,Aceh,Kab. Simeulue,11.09
+aceh__kotabandaaceh,Aceh,Kota Banda Aceh,11.71
+aceh__kotalangsa,Aceh,Kota Langsa,11.74
+aceh__kotalhokseumawe,Aceh,Kota Lhokseumawe,11.73
+aceh__kotasabang,Aceh,Kota Sabang,11.72
+aceh__kotasubulussalam,Aceh,Kota Subulussalam,11.75
+bali__kabbadung,Bali,Kab. Badung,51.03
+bali__kabbangli,Bali,Kab. Bangli,51.06
+bali__kabbuleleng,Bali,Kab. Buleleng,51.08
+bali__kabgianyar,Bali,Kab. Gianyar,51.04
+bali__kabjembrana,Bali,Kab. Jembrana,51.01
+bali__kabkarangasem,Bali,Kab. Karangasem,51.07
+bali__kabklungkung,Bali,Kab. Klungkung,51.05
+bali__kabtabanan,Bali,Kab. Tabanan,51.02
+bali__kotadenpasar,Bali,Kota Denpasar,51.71
+banten__kablebak,Banten,Kab. Lebak,36.02
+banten__kabpandeglang,Banten,Kab. Pandeglang,36.01
+banten__kabserang,Banten,Kab. Serang,
+banten__kabtangerang,Banten,Kab. Tangerang,
+banten__kotacilegon,Banten,Kota Cilegon,
+banten__kotaserang,Banten,Kota Serang,36.73
+banten__kotatangerang,Banten,Kota Tangerang,36.71
+banten__kotatangerangselatan,Banten,Kota Tangerang Selatan,36.74
+bengkulu__kabbengkulutengah,Bengkulu,Kab. Bengkulu Tengah,
+bengkulu__kabbengkuluutara,Bengkulu,Kab. Bengkulu Utara,17.03
+bengkulu__kabkepahiang,Bengkulu,Kab. Kepahiang,17.08
+bengkulu__kablebong,Bengkulu,Kab. Lebong,17.07
+bengkulu__kabmukomuko,Bengkulu,Kab. Muko Muko,17.06
+bengkulu__kabrejanglebong,Bengkulu,Kab. Rejang Lebong,17.02
+bengkulu__kabseluma,Bengkulu,Kab. Seluma,
+bengkulu__kotabengkulu,Bengkulu,Kota Bengkulu,17.71
+dkijakarta__kabadmkepseribu,DKI Jakarta,Kab. Adm. Kep. Seribu,31.01
+dkijakarta__kotaadmjakartabarat,DKI Jakarta,Kota Adm. Jakarta Barat,31.73
+dkijakarta__kotaadmjakartapusat,DKI Jakarta,Kota Adm. Jakarta Pusat,31.71
+dkijakarta__kotaadmjakartaselatan,DKI Jakarta,Kota Adm. Jakarta Selatan,31.74
+dkijakarta__kotaadmjakartatimur,DKI Jakarta,Kota Adm. Jakarta Timur,31.75
+dkijakarta__kotaadmjakartautara,DKI Jakarta,Kota Adm. Jakarta Utara,31.72
+daerahistimewayogyakarta__kabbantul,Daerah Istimewa Yogyakarta,Kab. Bantul,34.02
+daerahistimewayogyakarta__kabgunungkidul,Daerah Istimewa Yogyakarta,Kab. Gunungkidul,34.03
+daerahistimewayogyakarta__kabkulonprogo,Daerah Istimewa Yogyakarta,Kab. Kulon Progo,34.01
+daerahistimewayogyakarta__kabsleman,Daerah Istimewa Yogyakarta,Kab. Sleman,34.04
+daerahistimewayogyakarta__kotayogyakarta,Daerah Istimewa Yogyakarta,Kota Yogyakarta,34.71
+gorontalo__kabboalemo,Gorontalo,Kab. Boalemo,75.02
+gorontalo__kabbonebolango,Gorontalo,Kab. Bone Bolango,75.03
+gorontalo__kabgorontalo,Gorontalo,Kab. Gorontalo,75.01
+gorontalo__kabgorontaloutara,Gorontalo,Kab. Gorontalo Utara,75.05
+gorontalo__kabpohuwato,Gorontalo,Kab. Pohuwato,75.04
+gorontalo__kotagorontalo,Gorontalo,Kota Gorontalo,75.71
+jambi__kabbatanghari,Jambi,Kab. Batanghari,15.04
+jambi__kabbungo,Jambi,Kab. Bungo,15.08
+jambi__kabkerinci,Jambi,Kab. Kerinci,15.01
+jambi__kabmerangin,Jambi,Kab. Merangin,15.02
+jambi__kabmuarojambi,Jambi,Kab. Muaro Jambi,
+jambi__kabsarolangun,Jambi,Kab. Sarolangun,15.03
+jambi__kabtanjungjabungbarat,Jambi,Kab. Tanjung Jabung Barat,
+jambi__kabtebo,Jambi,Kab. Tebo,15.09
+jambi__kotajambi,Jambi,Kota Jambi,15.71
+jambi__kotasungaipenuh,Jambi,Kota Sungai Penuh,
+jawabarat__kabbandung,Jawa Barat,Kab. Bandung,32.04
+jawabarat__kabbandungbarat,Jawa Barat,Kab. Bandung Barat,
+jawabarat__kabbekasi,Jawa Barat,Kab. Bekasi,
+jawabarat__kabbogor,Jawa Barat,Kab. Bogor,32.01
+jawabarat__kabciamis,Jawa Barat,Kab. Ciamis,32.07
+jawabarat__kabcianjur,Jawa Barat,Kab. Cianjur,32.03
+jawabarat__kabcirebon,Jawa Barat,Kab. Cirebon,32.09
+jawabarat__kabgarut,Jawa Barat,Kab. Garut,32.05
+jawabarat__kabindramayu,Jawa Barat,Kab. Indramayu,32.12
+jawabarat__kabkarawang,Jawa Barat,Kab. Karawang,32.15
+jawabarat__kabkuningan,Jawa Barat,Kab. Kuningan,32.08
+jawabarat__kabmajalengka,Jawa Barat,Kab. Majalengka,32.10
+jawabarat__kabpangandaran,Jawa Barat,Kab. Pangandaran,32.18
+jawabarat__kabpurwakarta,Jawa Barat,Kab. Purwakarta,
+jawabarat__kabsumedang,Jawa Barat,Kab. Sumedang,32.11
+jawabarat__kabtasikmalaya,Jawa Barat,Kab. Tasikmalaya,32.06
+jawabarat__kotabandung,Jawa Barat,Kota Bandung,32.73
+jawabarat__kotabanjar,Jawa Barat,Kota Banjar,32.79
+jawabarat__kotabekasi,Jawa Barat,Kota Bekasi,32.75
+jawabarat__kotabogor,Jawa Barat,Kota Bogor,32.71
+jawabarat__kotacimahi,Jawa Barat,Kota Cimahi,32.77
+jawabarat__kotacirebon,Jawa Barat,Kota Cirebon,32.74
+jawabarat__kotadepok,Jawa Barat,Kota Depok,32.76
+jawabarat__kotasukabumi,Jawa Barat,Kota Sukabumi,32.72
+jawabarat__kotatasikmalaya,Jawa Barat,Kota Tasikmalaya,32.78
+jawatengah__kabbanjarnegara,Jawa Tengah,Kab. Banjarnegara,33.04
+jawatengah__kabbanyumas,Jawa Tengah,Kab. Banyumas,33.02
+jawatengah__kabbatang,Jawa Tengah,Kab. Batang,33.25
+jawatengah__kabblora,Jawa Tengah,Kab. Blora,33.16
+jawatengah__kabboyolali,Jawa Tengah,Kab. Boyolali,33.09
+jawatengah__kabbrebes,Jawa Tengah,Kab. Brebes,33.29
+jawatengah__kabcilacap,Jawa Tengah,Kab. Cilacap,33.01
+jawatengah__kabdemak,Jawa Tengah,Kab. Demak,33.21
+jawatengah__kabgrobogan,Jawa Tengah,Kab. Grobogan,33.15
+jawatengah__kabjepara,Jawa Tengah,Kab. Jepara,33.20
+jawatengah__kabkaranganyar,Jawa Tengah,Kab. Karanganyar,33.13
+jawatengah__kabkebumen,Jawa Tengah,Kab. Kebumen,33.05
+jawatengah__kabkendal,Jawa Tengah,Kab. Kendal,33.24
+jawatengah__kabklaten,Jawa Tengah,Kab. Klaten,33.10
+jawatengah__kabkudus,Jawa Tengah,Kab. Kudus,33.19
+jawatengah__kabmagelang,Jawa Tengah,Kab. Magelang,33.08
+jawatengah__kabpati,Jawa Tengah,Kab. Pati,33.18
+jawatengah__kabpekalongan,Jawa Tengah,Kab. Pekalongan,33.26
+jawatengah__kabpemalang,Jawa Tengah,Kab. Pemalang,33.27
+jawatengah__kabpurbalingga,Jawa Tengah,Kab. Purbalingga,33.03
+jawatengah__kabpurworejo,Jawa Tengah,Kab. Purworejo,33.06
+jawatengah__kabrembang,Jawa Tengah,Kab. Rembang,33.17
+jawatengah__kabsemarang,Jawa Tengah,Kab. Semarang,33.22
+jawatengah__kabsragen,Jawa Tengah,Kab. Sragen,33.14
+jawatengah__kabsukoharjo,Jawa Tengah,Kab. Sukoharjo,33.11
+jawatengah__kabtegal,Jawa Tengah,Kab. Tegal,33.28
+jawatengah__kabtemanggung,Jawa Tengah,Kab. Temanggung,33.23
+jawatengah__kabwonogiri,Jawa Tengah,Kab. Wonogiri,33.12
+jawatengah__kabwonosobo,Jawa Tengah,Kab. Wonosobo,33.07
+jawatengah__kotamagelang,Jawa Tengah,Kota Magelang,33.71
+jawatengah__kotapekalongan,Jawa Tengah,Kota Pekalongan,33.75
+jawatengah__kotasalatiga,Jawa Tengah,Kota Salatiga,33.73
+jawatengah__kotasemarang,Jawa Tengah,Kota Semarang,33.74
+jawatengah__kotasurakarta,Jawa Tengah,Kota Surakarta,
+jawatengah__kotategal,Jawa Tengah,Kota Tegal,33.76
+jawatimur__kabbangkalan,Jawa Timur,Kab. Bangkalan,35.26
+jawatimur__kabbanyuwangi,Jawa Timur,Kab. Banyuwangi,35.10
+jawatimur__kabblitar,Jawa Timur,Kab. Blitar,35.05
+jawatimur__kabbojonegoro,Jawa Timur,Kab. Bojonegoro,35.22
+jawatimur__kabbondowoso,Jawa Timur,Kab. Bondowoso,35.11
+jawatimur__kabgresik,Jawa Timur,Kab. Gresik,35.25
+jawatimur__kabjember,Jawa Timur,Kab. Jember,35.09
+jawatimur__kabjombang,Jawa Timur,Kab. Jombang,35.17
+jawatimur__kabkediri,Jawa Timur,Kab. Kediri,35.06
+jawatimur__kablamongan,Jawa Timur,Kab. Lamongan,35.24
+jawatimur__kablumajang,Jawa Timur,Kab. Lumajang,35.08
+jawatimur__kabmadiun,Jawa Timur,Kab. Madiun,35.19
+jawatimur__kabmagetan,Jawa Timur,Kab. Magetan,35.20
+jawatimur__kabmalang,Jawa Timur,Kab. Malang,35.07
+jawatimur__kabmojokerto,Jawa Timur,Kab. Mojokerto,35.16
+jawatimur__kabnganjuk,Jawa Timur,Kab. Nganjuk,35.18
+jawatimur__kabngawi,Jawa Timur,Kab. Ngawi,35.21
+jawatimur__kabpacitan,Jawa Timur,Kab. Pacitan,35.01
+jawatimur__kabpamekasan,Jawa Timur,Kab. Pamekasan,35.28
+jawatimur__kabpasuruan,Jawa Timur,Kab. Pasuruan,35.14
+jawatimur__kabponorogo,Jawa Timur,Kab. Ponorogo,35.02
+jawatimur__kabprobolinggo,Jawa Timur,Kab. Probolinggo,35.13
+jawatimur__kabsampang,Jawa Timur,Kab. Sampang,35.27
+jawatimur__kabsidoarjo,Jawa Timur,Kab. Sidoarjo,35.15
+jawatimur__kabsitubondo,Jawa Timur,Kab. Situbondo,35.12
+jawatimur__kabsumenep,Jawa Timur,Kab. Sumenep,35.29
+jawatimur__kabtrenggalek,Jawa Timur,Kab. Trenggalek,35.03
+jawatimur__kabtuban,Jawa Timur,Kab. Tuban,35.23
+jawatimur__kabtulungagung,Jawa Timur,Kab. Tulungagung,35.04
+jawatimur__kotabatu,Jawa Timur,Kota Batu,35.79
+jawatimur__kotablitar,Jawa Timur,Kota Blitar,35.72
+jawatimur__kotakediri,Jawa Timur,Kota Kediri,35.71
+jawatimur__kotamadiun,Jawa Timur,Kota Madiun,35.77
+jawatimur__kotamalang,Jawa Timur,Kota Malang,35.73
+jawatimur__kotamojokerto,Jawa Timur,Kota Mojokerto,35.76
+jawatimur__kotapasuruan,Jawa Timur,Kota Pasuruan,35.75
+jawatimur__kotaprobolinggo,Jawa Timur,Kota Probolinggo,35.74
+jawatimur__kotasurabaya,Jawa Timur,Kota Surabaya,35.78
+kalimantanbarat__kabbengkayang,Kalimantan Barat,Kab. Bengkayang,61.07
+kalimantanbarat__kabkapuashulu,Kalimantan Barat,Kab. Kapuas Hulu,
+kalimantanbarat__kabkayongutara,Kalimantan Barat,Kab. Kayong Utara,61.11
+kalimantanbarat__kabketapang,Kalimantan Barat,Kab. Ketapang,61.04
+kalimantanbarat__kabkuburaya,Kalimantan Barat,Kab. Kubu Raya,
+kalimantanbarat__kablandak,Kalimantan Barat,Kab. Landak,61.08
+kalimantanbarat__kabmelawi,Kalimantan Barat,Kab. Melawi,
+kalimantanbarat__kabmempawah,Kalimantan Barat,Kab. Mempawah,61.02
+kalimantanbarat__kabsambas,Kalimantan Barat,Kab. Sambas,61.01
+kalimantanbarat__kabsanggau,Kalimantan Barat,Kab. Sanggau,61.03
+kalimantanbarat__kabsekadau,Kalimantan Barat,Kab. Sekadau,61.09
+kalimantanbarat__kabsintang,Kalimantan Barat,Kab. Sintang,
+kalimantanbarat__kotapontianak,Kalimantan Barat,Kota Pontianak,61.71
+kalimantanbarat__kotasingkawang,Kalimantan Barat,Kota Singkawang,61.72
+kalimantanselatan__kabbalangan,Kalimantan Selatan,Kab. Balangan,63.11
+kalimantanselatan__kabbanjar,Kalimantan Selatan,Kab. Banjar,63.03
+kalimantanselatan__kabbaritokuala,Kalimantan Selatan,Kab. Barito Kuala,63.04
+kalimantanselatan__kabhulusungaiselatan,Kalimantan Selatan,Kab. Hulu Sungai Selatan,63.06
+kalimantanselatan__kabhulusungaitengah,Kalimantan Selatan,Kab. Hulu Sungai Tengah,63.07
+kalimantanselatan__kabhulusungaiutara,Kalimantan Selatan,Kab. Hulu Sungai Utara,63.08
+kalimantanselatan__kabkotabaru,Kalimantan Selatan,Kab. Kotabaru,63.02
+kalimantanselatan__kabtabalong,Kalimantan Selatan,Kab. Tabalong,63.09
+kalimantanselatan__kabtanahbumbu,Kalimantan Selatan,Kab. Tanah Bumbu,63.10
+kalimantanselatan__kabtanahlaut,Kalimantan Selatan,Kab. Tanah Laut,63.01
+kalimantanselatan__kabtapin,Kalimantan Selatan,Kab. Tapin,63.05
+kalimantanselatan__kotabanjarbaru,Kalimantan Selatan,Kota Banjarbaru,63.72
+kalimantanselatan__kotabanjarmasin,Kalimantan Selatan,Kota Banjarmasin,63.71
+kalimantantengah__kabbaritoselatan,Kalimantan Tengah,Kab. Barito Selatan,
+kalimantantengah__kabbaritotimur,Kalimantan Tengah,Kab. Barito Timur,62.13
+kalimantantengah__kabbaritoutara,Kalimantan Tengah,Kab. Barito Utara,62.05
+kalimantantengah__kabgunungmas,Kalimantan Tengah,Kab. Gunung Mas,62.10
+kalimantantengah__kabkapuas,Kalimantan Tengah,Kab. Kapuas,62.03
+kalimantantengah__kabkatingan,Kalimantan Tengah,Kab. Katingan,62.06
+kalimantantengah__kabkotawaringinbarat,Kalimantan Tengah,Kab. Kotawaringin Barat,62.01
+kalimantantengah__kabkotawaringintimur,Kalimantan Tengah,Kab. Kotawaringin Timur,
+kalimantantengah__kablamandau,Kalimantan Tengah,Kab. Lamandau,62.09
+kalimantantengah__kabmurungraya,Kalimantan Tengah,Kab. Murung Raya,62.12
+kalimantantengah__kabpulangpisau,Kalimantan Tengah,Kab. Pulang Pisau,62.11
+kalimantantengah__kabseruyan,Kalimantan Tengah,Kab. Seruyan,62.07
+kalimantantengah__kabsukamara,Kalimantan Tengah,Kab. Sukamara,62.08
+kalimantantengah__kotapalangkaraya,Kalimantan Tengah,Kota Palangkaraya,62.71
+kalimantantimur__kabberau,Kalimantan Timur,Kab. Berau,64.03
+kalimantantimur__kabkutaibarat,Kalimantan Timur,Kab. Kutai Barat,
+kalimantantimur__kabkutaikartanegara,Kalimantan Timur,Kab. Kutai Kartanegara,64.02
+kalimantantimur__kabkutaitimur,Kalimantan Timur,Kab. Kutai Timur,64.08
+kalimantantimur__kabmahakamulu,Kalimantan Timur,Kab. Mahakam Ulu,
+kalimantantimur__kabpaser,Kalimantan Timur,Kab. Paser,64.01
+kalimantantimur__kabpenajampaserutara,Kalimantan Timur,Kab. Penajam Paser Utara,64.09
+kalimantantimur__kotabalikpapan,Kalimantan Timur,Kota Balikpapan,64.71
+kalimantantimur__kotabontang,Kalimantan Timur,Kota Bontang,64.74
+kalimantantimur__kotasamarinda,Kalimantan Timur,Kota Samarinda,64.72
+kalimantanutara__kabbulungan,Kalimantan Utara,Kab. Bulungan,65.01
+kalimantanutara__kabmalinau,Kalimantan Utara,Kab. Malinau,65.02
+kalimantanutara__kabnunukan,Kalimantan Utara,Kab. Nunukan,65.03
+kalimantanutara__kabtanatidung,Kalimantan Utara,Kab. Tana Tidung,65.04
+kalimantanutara__kotatarakan,Kalimantan Utara,Kota Tarakan,65.71
+kepulauanbangkabelitung__kabbangka,Kepulauan Bangka Belitung,Kab. Bangka,19.01
+kepulauanbangkabelitung__kabbangkabarat,Kepulauan Bangka Belitung,Kab. Bangka Barat,19.05
+kepulauanbangkabelitung__kabbangkaselatan,Kepulauan Bangka Belitung,Kab. Bangka Selatan,19.03
+kepulauanbangkabelitung__kabbangkatengah,Kepulauan Bangka Belitung,Kab. Bangka Tengah,19.04
+kepulauanbangkabelitung__kabbelitung,Kepulauan Bangka Belitung,Kab. Belitung,19.02
+kepulauanbangkabelitung__kabbelitungtimur,Kepulauan Bangka Belitung,Kab. Belitung Timur,
+kepulauanbangkabelitung__kotapangkalpinang,Kepulauan Bangka Belitung,Kota Pangkal Pinang,
+kepulauanriau__kabbintan,Kepulauan Riau,Kab. Bintan,21.01
+kepulauanriau__kabkarimun,Kepulauan Riau,Kab. Karimun,21.02
+kepulauanriau__kabkepulauananambas,Kepulauan Riau,Kab. Kepulauan Anambas,21.05
+kepulauanriau__kablingga,Kepulauan Riau,Kab. Lingga,21.04
+kepulauanriau__kabnatuna,Kepulauan Riau,Kab. Natuna,21.03
+kepulauanriau__kotabatam,Kepulauan Riau,Kota Batam,21.71
+kepulauanriau__kotatanjungpinang,Kepulauan Riau,Kota Tanjung Pinang,21.72
+lampung__kablampungbarat,Lampung,Kab. Lampung Barat,18.04
+lampung__kablampungselatan,Lampung,Kab. Lampung Selatan,18.01
+lampung__kablampungtengah,Lampung,Kab. Lampung Tengah,18.02
+lampung__kablampungtimur,Lampung,Kab. Lampung Timur,18.07
+lampung__kablampungutara,Lampung,Kab. Lampung Utara,
+lampung__kabmesuji,Lampung,Kab. Mesuji,18.11
+lampung__kabpesawaran,Lampung,Kab. Pesawaran,18.09
+lampung__kabpesisirbarat,Lampung,Kab. Pesisir Barat,
+lampung__kabpringsewu,Lampung,Kab. Pringsewu,18.10
+lampung__kabtanggamus,Lampung,Kab. Tanggamus,18.06
+lampung__kabtulangbawang,Lampung,Kab. Tulang Bawang,18.05
+lampung__kabtulangbawangbarat,Lampung,Kab. Tulang Bawang Barat,18.12
+lampung__kabwaykanan,Lampung,Kab. Way Kanan,18.08
+lampung__kotabandarlampung,Lampung,Kota Bandar Lampung,18.71
+lampung__kotametro,Lampung,Kota Metro,18.72
+maluku__kabburu,Maluku,Kab. Buru,
+maluku__kabburuselatan,Maluku,Kab. Buru Selatan,
+maluku__kabkepulauanaru,Maluku,Kab. Kepulauan Aru,
+maluku__kabkepulauantanimbar,Maluku,Kab. Kepulauan Tanimbar,
+maluku__kabmalukubaratdaya,Maluku,Kab. Maluku Barat Daya,81.08
+maluku__kabmalukutengah,Maluku,Kab. Maluku Tengah,81.01
+maluku__kabmalukutenggara,Maluku,Kab. Maluku Tenggara,81.02
+maluku__kabserambagianbarat,Maluku,Kab. Seram Bagian Barat,
+maluku__kabserambagiantimur,Maluku,Kab. Seram Bagian Timur,81.05
+maluku__kotaambon,Maluku,Kota Ambon,81.71
+maluku__kotatual,Maluku,Kota Tual,81.72
+malukuutara__kabhalmaheraselatan,Maluku Utara,Kab. Halmahera Selatan,
+malukuutara__kabhalmaheratengah,Maluku Utara,Kab. Halmahera Tengah,
+malukuutara__kabhalmaheratimur,Maluku Utara,Kab. Halmahera Timur,
+malukuutara__kabhalmaherautara,Maluku Utara,Kab. Halmahera Utara,82.03
+malukuutara__kabkepulauansula,Maluku Utara,Kab. Kepulauan Sula,
+malukuutara__kabpulaumorotai,Maluku Utara,Kab. Pulau Morotai,82.07
+malukuutara__kabpulautaliabu,Maluku Utara,Kab. Pulau Taliabu,
+malukuutara__kotaternate,Maluku Utara,Kota Ternate,82.71
+malukuutara__kotatidorekepulauan,Maluku Utara,Kota Tidore Kepulauan,82.72
+nusatenggarabarat__kabbima,Nusa Tenggara Barat,Kab. Bima,52.06
+nusatenggarabarat__kablombokbarat,Nusa Tenggara Barat,Kab. Lombok Barat,52.01
+nusatenggarabarat__kablomboktengah,Nusa Tenggara Barat,Kab. Lombok Tengah,
+nusatenggarabarat__kablomboktimur,Nusa Tenggara Barat,Kab. Lombok Timur,52.03
+nusatenggarabarat__kablombokutara,Nusa Tenggara Barat,Kab. Lombok Utara,52.08
+nusatenggarabarat__kabsumbawa,Nusa Tenggara Barat,Kab. Sumbawa,52.04
+nusatenggarabarat__kabsumbawabarat,Nusa Tenggara Barat,Kab. Sumbawa Barat,52.07
+nusatenggarabarat__kotabima,Nusa Tenggara Barat,Kota Bima,52.72
+nusatenggarabarat__kotamataram,Nusa Tenggara Barat,Kota Mataram,52.71
+nusatenggaratimur__kabalor,Nusa Tenggara Timur,Kab. Alor,53.05
+nusatenggaratimur__kabbelu,Nusa Tenggara Timur,Kab. Belu,
+nusatenggaratimur__kabende,Nusa Tenggara Timur,Kab. Ende,
+nusatenggaratimur__kabflorestimur,Nusa Tenggara Timur,Kab. Flores Timur,
+nusatenggaratimur__kabkupang,Nusa Tenggara Timur,Kab. Kupang,53.01
+nusatenggaratimur__kablembata,Nusa Tenggara Timur,Kab. Lembata,
+nusatenggaratimur__kabmalaka,Nusa Tenggara Timur,Kab. Malaka,
+nusatenggaratimur__kabmanggarai,Nusa Tenggara Timur,Kab. Manggarai,
+nusatenggaratimur__kabmanggaraibarat,Nusa Tenggara Timur,Kab. Manggarai Barat,53.15
+nusatenggaratimur__kabmanggaraitimur,Nusa Tenggara Timur,Kab. Manggarai Timur,
+nusatenggaratimur__kabnagekeo,Nusa Tenggara Timur,Kab. Nagekeo,53.16
+nusatenggaratimur__kabngada,Nusa Tenggara Timur,Kab. Ngada,
+nusatenggaratimur__kabrotendao,Nusa Tenggara Timur,Kab. Rote Ndao,
+nusatenggaratimur__kabsaburaijua,Nusa Tenggara Timur,Kab. Sabu Raijua,
+nusatenggaratimur__kabsikka,Nusa Tenggara Timur,Kab. Sikka,
+nusatenggaratimur__kabsumbabarat,Nusa Tenggara Timur,Kab. Sumba Barat,
+nusatenggaratimur__kabsumbabaratdaya,Nusa Tenggara Timur,Kab. Sumba Barat Daya,
+nusatenggaratimur__kabsumbatengah,Nusa Tenggara Timur,Kab. Sumba Tengah,53.17
+nusatenggaratimur__kabsumbatimur,Nusa Tenggara Timur,Kab. Sumba Timur,53.11
+nusatenggaratimur__kabtimortengahselatan,Nusa Tenggara Timur,Kab. Timor Tengah Selatan,53.02
+nusatenggaratimur__kabtimortengahutara,Nusa Tenggara Timur,Kab. Timor Tengah Utara,
+nusatenggaratimur__kotakupang,Nusa Tenggara Timur,Kota Kupang,53.71
+papua__kabbiaknumfor,Papua,Kab. Biak Numfor,91.06
+papua__kabjayapura,Papua,Kab. Jayapura,91.03
+papua__kabkeerom,Papua,Kab. Keerom,
+papua__kabkepulauanyapen,Papua,Kab. Kepulauan Yapen,91.05
+papua__kabsarmi,Papua,Kab. Sarmi,
+papua__kabwaropen,Papua,Kab. Waropen,
+papua__kotajayapura,Papua,Kota Jayapura,91.71
+papuabarat__kabfakfak,Papua Barat,Kab. Fak Fak,92.03
+papuabarat__kabkaimana,Papua Barat,Kab. Kaimana,
+papuabarat__kabmanokwari,Papua Barat,Kab. Manokwari,
+papuabarat__kabtelukwondama,Papua Barat,Kab. Teluk Wondama,
+papuabaratdaya__kabrajaampat,Papua Barat Daya,Kab. Raja Ampat,96.05
+papuabaratdaya__kabsorong,Papua Barat Daya,Kab. Sorong,
+papuabaratdaya__kabsorongselatan,Papua Barat Daya,Kab. Sorong Selatan,96.04
+papuabaratdaya__kabtambrauw,Papua Barat Daya,Kab. Tambrauw,
+papuabaratdaya__kotasorong,Papua Barat Daya,Kota Sorong,
+papuapegunungan__kabjayawijaya,Papua Pegunungan,Kab. Jayawijaya,
+papuapegunungan__kablannyjaya,Papua Pegunungan,Kab. Lanny Jaya,
+papuaselatan__kabasmat,Papua Selatan,Kab. Asmat,
+papuaselatan__kabbovendigoel,Papua Selatan,Kab. Boven Digoel,
+papuaselatan__kabmerauke,Papua Selatan,Kab. Merauke,
+papuatengah__kabdogiyai,Papua Tengah,Kab. Dogiyai,94.06
+papuatengah__kabmimika,Papua Tengah,Kab. Mimika,
+papuatengah__kabnabire,Papua Tengah,Kab. Nabire,94.01
+riau__kabbengkalis,Riau,Kab. Bengkalis,14.03
+riau__kabindragirihilir,Riau,Kab. Indragiri Hilir,
+riau__kabindragirihulu,Riau,Kab. Indragiri Hulu,14.02
+riau__kabkampar,Riau,Kab. Kampar,14.01
+riau__kabkepulauanmeranti,Riau,Kab. Kepulauan Meranti,14.10
+riau__kabkuantansingingi,Riau,Kab. Kuantan Singingi,14.09
+riau__kabpelalawan,Riau,Kab. Pelalawan,14.05
+riau__kabrokanhilir,Riau,Kab. Rokan Hilir,14.07
+riau__kabrokanhulu,Riau,Kab. Rokan Hulu,14.06
+riau__kabsiak,Riau,Kab. Siak,14.08
+riau__kotadumai,Riau,Kota Dumai,14.72
+riau__kotapekanbaru,Riau,Kota Pekanbaru,14.71
+sulawesibarat__kabmajene,Sulawesi Barat,Kab. Majene,
+sulawesibarat__kabmamuju,Sulawesi Barat,Kab. Mamuju,
+sulawesibarat__kabmamujutengah,Sulawesi Barat,Kab. Mamuju Tengah,76.06
+sulawesibarat__kabpasangkayu,Sulawesi Barat,Kab. Pasangkayu,76.01
+sulawesibarat__kabpolewalimandar,Sulawesi Barat,Kab. Polewali Mandar,76.04
+sulawesiselatan__kabbantaeng,Sulawesi Selatan,Kab. Bantaeng,73.03
+sulawesiselatan__kabbarru,Sulawesi Selatan,Kab. Barru,73.11
+sulawesiselatan__kabbone,Sulawesi Selatan,Kab. Bone,73.08
+sulawesiselatan__kabbulukumba,Sulawesi Selatan,Kab. Bulukumba,73.02
+sulawesiselatan__kabenrekang,Sulawesi Selatan,Kab. Enrekang,73.16
+sulawesiselatan__kabgowa,Sulawesi Selatan,Kab. Gowa,73.06
+sulawesiselatan__kabjeneponto,Sulawesi Selatan,Kab. Jeneponto,73.04
+sulawesiselatan__kabkepulauanselayar,Sulawesi Selatan,Kab. Kepulauan Selayar,73.01
+sulawesiselatan__kabluwu,Sulawesi Selatan,Kab. Luwu,73.17
+sulawesiselatan__kabluwutimur,Sulawesi Selatan,Kab. Luwu Timur,73.24
+sulawesiselatan__kabluwuutara,Sulawesi Selatan,Kab. Luwu Utara,73.22
+sulawesiselatan__kabmaros,Sulawesi Selatan,Kab. Maros,73.09
+sulawesiselatan__kabpangkajenekepulauan,Sulawesi Selatan,Kab. Pangkajene Kepulauan,
+sulawesiselatan__kabpangkajenedankepulauan,Sulawesi Selatan,Kab. Pangkajene dan Kepulauan,73.10
+sulawesiselatan__kabpinrang,Sulawesi Selatan,Kab. Pinrang,73.15
+sulawesiselatan__kabsidenrengrappang,Sulawesi Selatan,Kab. Sidenreng Rappang,73.14
+sulawesiselatan__kabsinjai,Sulawesi Selatan,Kab. Sinjai,73.07
+sulawesiselatan__kabsoppeng,Sulawesi Selatan,Kab. Soppeng,73.12
+sulawesiselatan__kabtakalar,Sulawesi Selatan,Kab. Takalar,
+sulawesiselatan__kabtanatoraja,Sulawesi Selatan,Kab. Tana Toraja,
+sulawesiselatan__kabtorajautara,Sulawesi Selatan,Kab. Toraja Utara,73.26
+sulawesiselatan__kabwajo,Sulawesi Selatan,Kab. Wajo,73.13
+sulawesiselatan__kotamakassar,Sulawesi Selatan,Kota Makassar,73.71
+sulawesiselatan__kotapalopo,Sulawesi Selatan,Kota Palopo,73.73
+sulawesiselatan__kotaparepare,Sulawesi Selatan,Kota Parepare,73.72
+sulawesitengah__kabbanggai,Sulawesi Tengah,Kab. Banggai,72.01
+sulawesitengah__kabbanggaikepulauan,Sulawesi Tengah,Kab. Banggai Kepulauan,72.07
+sulawesitengah__kabbanggailaut,Sulawesi Tengah,Kab. Banggai Laut,72.11
+sulawesitengah__kabbuol,Sulawesi Tengah,Kab. Buol,
+sulawesitengah__kabdonggala,Sulawesi Tengah,Kab. Donggala,72.03
+sulawesitengah__kabmorowali,Sulawesi Tengah,Kab. Morowali,72.06
+sulawesitengah__kabmorowaliutara,Sulawesi Tengah,Kab. Morowali Utara,72.12
+sulawesitengah__kabparigimoutong,Sulawesi Tengah,Kab. Parigi Moutong,72.08
+sulawesitengah__kabposo,Sulawesi Tengah,Kab. Poso,72.02
+sulawesitengah__kabsigi,Sulawesi Tengah,Kab. Sigi,72.10
+sulawesitengah__kabtolitoli,Sulawesi Tengah,Kab. Toli Toli,72.04
+sulawesitengah__kotapalu,Sulawesi Tengah,Kota Palu,72.71
+sulawesitenggara__kabbombana,Sulawesi Tenggara,Kab. Bombana,74.06
+sulawesitenggara__kabbuton,Sulawesi Tenggara,Kab. Buton,
+sulawesitenggara__kabbutonselatan,Sulawesi Tenggara,Kab. Buton Selatan,
+sulawesitenggara__kabbutontengah,Sulawesi Tenggara,Kab. Buton Tengah,
+sulawesitenggara__kabbutonutara,Sulawesi Tenggara,Kab. Buton Utara,74.10
+sulawesitenggara__kabkolaka,Sulawesi Tenggara,Kab. Kolaka,74.01
+sulawesitenggara__kabkolakatimur,Sulawesi Tenggara,Kab. Kolaka Timur,
+sulawesitenggara__kabkolakautara,Sulawesi Tenggara,Kab. Kolaka Utara,74.08
+sulawesitenggara__kabkonawe,Sulawesi Tenggara,Kab. Konawe,74.02
+sulawesitenggara__kabkonaweselatan,Sulawesi Tenggara,Kab. Konawe Selatan,
+sulawesitenggara__kabkonaweutara,Sulawesi Tenggara,Kab. Konawe Utara,
+sulawesitenggara__kabmuna,Sulawesi Tenggara,Kab. Muna,74.03
+sulawesitenggara__kabmunabarat,Sulawesi Tenggara,Kab. Muna Barat,
+sulawesitenggara__kabwakatobi,Sulawesi Tenggara,Kab. Wakatobi,74.07
+sulawesitenggara__kotabaubau,Sulawesi Tenggara,Kota Bau Bau,74.72
+sulawesitenggara__kotakendari,Sulawesi Tenggara,Kota Kendari,74.71
+sulawesiutara__kabbolaangmongondow,Sulawesi Utara,Kab. Bolaang Mongondow,
+sulawesiutara__kabbolaangmongondowselatan,Sulawesi Utara,Kab. Bolaang Mongondow Selatan,
+sulawesiutara__kabbolaangmongondowtimur,Sulawesi Utara,Kab. Bolaang Mongondow Timur,71.10
+sulawesiutara__kabbolaangmongondowutara,Sulawesi Utara,Kab. Bolaang Mongondow Utara,71.08
+sulawesiutara__kabkepsiautagulandangbiaro,Sulawesi Utara,Kab. Kep. Siau Tagulandang Biaro,71.09
+sulawesiutara__kabkepulauansangihe,Sulawesi Utara,Kab. Kepulauan Sangihe,71.03
+sulawesiutara__kabkepulauantalaud,Sulawesi Utara,Kab. Kepulauan Talaud,71.04
+sulawesiutara__kabminahasa,Sulawesi Utara,Kab. Minahasa,71.02
+sulawesiutara__kabminahasaselatan,Sulawesi Utara,Kab. Minahasa Selatan,71.05
+sulawesiutara__kabminahasatenggara,Sulawesi Utara,Kab. Minahasa Tenggara,71.07
+sulawesiutara__kabminahasautara,Sulawesi Utara,Kab. Minahasa Utara,71.06
+sulawesiutara__kotabitung,Sulawesi Utara,Kota Bitung,71.72
+sulawesiutara__kotakotamobagu,Sulawesi Utara,Kota Kotamobagu,71.74
+sulawesiutara__kotamanado,Sulawesi Utara,Kota Manado,71.71
+sulawesiutara__kotatomohon,Sulawesi Utara,Kota Tomohon,71.73
+sumaterabarat__kabagam,Sumatera Barat,Kab. Agam,13.06
+sumaterabarat__kabdharmasraya,Sumatera Barat,Kab. Dharmasraya,13.10
+sumaterabarat__kablimapuluhkota,Sumatera Barat,Kab. Lima Puluh Kota,13.07
+sumaterabarat__kabpadangpariaman,Sumatera Barat,Kab. Padang Pariaman,13.05
+sumaterabarat__kabpasaman,Sumatera Barat,Kab. Pasaman,13.08
+sumaterabarat__kabpasamanbarat,Sumatera Barat,Kab. Pasaman Barat,13.12
+sumaterabarat__kabpesisirselatan,Sumatera Barat,Kab. Pesisir Selatan,13.01
+sumaterabarat__kabsijunjung,Sumatera Barat,Kab. Sijunjung,13.03
+sumaterabarat__kabsolok,Sumatera Barat,Kab. Solok,13.02
+sumaterabarat__kabsolokselatan,Sumatera Barat,Kab. Solok Selatan,13.11
+sumaterabarat__kabtanahdatar,Sumatera Barat,Kab. Tanah Datar,13.04
+sumaterabarat__kotabukittinggi,Sumatera Barat,Kota Bukittinggi,13.75
+sumaterabarat__kotapadang,Sumatera Barat,Kota Padang,13.71
+sumaterabarat__kotapadangpanjang,Sumatera Barat,Kota Padang Panjang,13.74
+sumaterabarat__kotapariaman,Sumatera Barat,Kota Pariaman,13.77
+sumaterabarat__kotapayakumbuh,Sumatera Barat,Kota Payakumbuh,13.76
+sumaterabarat__kotasawahlunto,Sumatera Barat,Kota Sawahlunto,13.73
+sumaterabarat__kotasolok,Sumatera Barat,Kota Solok,13.72
+sumateraselatan__kabbanyuasin,Sumatera Selatan,Kab. Banyuasin,16.07
+sumateraselatan__kabempatlawang,Sumatera Selatan,Kab. Empat Lawang,
+sumateraselatan__kablahat,Sumatera Selatan,Kab. Lahat,16.04
+sumateraselatan__kabmuaraenim,Sumatera Selatan,Kab. Muara Enim,16.03
+sumateraselatan__kabmusibanyuasin,Sumatera Selatan,Kab. Musi Banyuasin,16.06
+sumateraselatan__kabmusirawas,Sumatera Selatan,Kab. Musi Rawas,16.05
+sumateraselatan__kabmusirawasutara,Sumatera Selatan,Kab. Musi Rawas Utara,
+sumateraselatan__kaboganilir,Sumatera Selatan,Kab. Ogan Ilir,16.10
+sumateraselatan__kabogankomeringulu,Sumatera Selatan,Kab. Ogan Komering Ulu,16.01
+sumateraselatan__kabogankomeringulutimur,Sumatera Selatan,Kab. Ogan Komering Ulu Timur,16.08
+sumateraselatan__kabpenukalabablematangilir,Sumatera Selatan,Kab. Penukal Abab Lematang Ilir,16.12
+sumateraselatan__kotapagaralam,Sumatera Selatan,Kota Pagar Alam,16.72
+sumateraselatan__kotapalembang,Sumatera Selatan,Kota Palembang,16.71
+sumateraselatan__kotaprabumulih,Sumatera Selatan,Kota Prabumulih,16.74
+sumaterautara__kabasahan,Sumatera Utara,Kab. Asahan,12.09
+sumaterautara__kabdairi,Sumatera Utara,Kab. Dairi,
+sumaterautara__kabdeliserdang,Sumatera Utara,Kab. Deli Serdang,12.07
+sumaterautara__kabhumbanghasundutan,Sumatera Utara,Kab. Humbang Hasundutan,12.16
+sumaterautara__kabkaro,Sumatera Utara,Kab. Karo,12.06
+sumaterautara__kablabuhanbatu,Sumatera Utara,Kab. Labuhanbatu,12.10
+sumaterautara__kablangkat,Sumatera Utara,Kab. Langkat,12.05
+sumaterautara__kabmandailingnatal,Sumatera Utara,Kab. Mandailing Natal,
+sumaterautara__kabnias,Sumatera Utara,Kab. Nias,
+sumaterautara__kabniasselatan,Sumatera Utara,Kab. Nias Selatan,12.14
+sumaterautara__kabpakpakbharat,Sumatera Utara,Kab. Pakpak Bharat,
+sumaterautara__kabsamosir,Sumatera Utara,Kab. Samosir,
+sumaterautara__kabserdangbedagai,Sumatera Utara,Kab. Serdang Bedagai,12.18
+sumaterautara__kabsimalungun,Sumatera Utara,Kab. Simalungun,12.08
+sumaterautara__kabtapanuliselatan,Sumatera Utara,Kab. Tapanuli Selatan,12.03
+sumaterautara__kabtapanulitengah,Sumatera Utara,Kab. Tapanuli Tengah,12.01
+sumaterautara__kabtapanuliutara,Sumatera Utara,Kab. Tapanuli Utara,12.02
+sumaterautara__kabtoba,Sumatera Utara,Kab. Toba,
+sumaterautara__kotabinjai,Sumatera Utara,Kota Binjai,12.75
+sumaterautara__kotamedan,Sumatera Utara,Kota Medan,12.71
+sumaterautara__kotapadangsidimpuan,Sumatera Utara,Kota Padangsidimpuan,
+sumaterautara__kotapematangsiantar,Sumatera Utara,Kota Pematangsiantar,12.72
+sumaterautara__kotasibolga,Sumatera Utara,Kota Sibolga,12.73
+sumaterautara__kotatanjungbalai,Sumatera Utara,Kota Tanjung Balai,12.74
+sumaterautara__kotatebingtinggi,Sumatera Utara,Kota Tebing Tinggi,12.76

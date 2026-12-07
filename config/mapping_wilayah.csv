@@ -1,0 +1,481 @@
+provinsi_raw,kabkota_raw,provinsi_bersih,kabkota_bersih,key,id_kabkota,id_district,tahun_awal,tahun_akhir,n_tahun,perlu_review
+Aceh,Kab. Aceh Barat,Aceh,Kab. Aceh Barat,kabacehbarat,aceh__kabacehbarat,11.05,2021,2024,4,False
+Aceh,Kab. Aceh Barat Daya,Aceh,Kab. Aceh Barat Daya,kabacehbaratdaya,aceh__kabacehbaratdaya,11.12,2021,2024,4,False
+Aceh,Kab. Aceh Besar,Aceh,Kab. Aceh Besar,kabacehbesar,aceh__kabacehbesar,11.06,2021,2024,3,False
+Aceh,Kab. Aceh Jaya,Aceh,Kab. Aceh Jaya,kabacehjaya,aceh__kabacehjaya,11.14,2020,2024,5,False
+Aceh,Kab. Aceh Selatan,Aceh,Kab. Aceh Selatan,kabacehselatan,aceh__kabacehselatan,,2021,2024,4,False
+Aceh,Kab. Aceh Singkil,Aceh,Kab. Aceh Singkil,kabacehsingkil,aceh__kabacehsingkil,11.10,2021,2024,4,False
+Aceh,Kab. Aceh Tamiang,Aceh,Kab. Aceh Tamiang,kabacehtamiang,aceh__kabacehtamiang,,2022,2024,3,False
+Aceh,Kab. Aceh Tengah,Aceh,Kab. Aceh Tengah,kabacehtengah,aceh__kabacehtengah,,2020,2024,3,False
+Aceh,Kab. Aceh Tenggara,Aceh,Kab. Aceh Tenggara,kabacehtenggara,aceh__kabacehtenggara,11.02,2022,2024,3,False
+Aceh,Kab. Aceh Timur,Aceh,Kab. Aceh Timur,kabacehtimur,aceh__kabacehtimur,11.03,2020,2024,4,False
+Aceh,Kab. Aceh Utara,Aceh,Kab. Aceh Utara,kabacehutara,aceh__kabacehutara,11.08,2022,2024,3,False
+Aceh,Kab. Bener Meriah,Aceh,Kab. Bener Meriah,kabbenermeriah,aceh__kabbenermeriah,11.17,2020,2024,4,False
+Aceh,Kab. Bireuen,Aceh,Kab. Bireuen,kabbireuen,aceh__kabbireuen,11.11,2022,2024,3,False
+Aceh,Kab. Gayo Lues,Aceh,Kab. Gayo Lues,kabgayolues,aceh__kabgayolues,11.13,2021,2024,4,False
+Aceh,Kab. Nagan Raya,Aceh,Kab. Nagan Raya,kabnaganraya,aceh__kabnaganraya,11.15,2022,2024,3,False
+Aceh,Kab. Pidie,Aceh,Kab. Pidie,kabpidie,aceh__kabpidie,11.07,2021,2024,4,False
+Aceh,Kab. Pidie Jaya,Aceh,Kab. Pidie Jaya,kabpidiejaya,aceh__kabpidiejaya,11.18,2020,2024,4,False
+Aceh,Kab. Simeulue,Aceh,Kab. Simeulue,kabsimeulue,aceh__kabsimeulue,11.09,2020,2024,4,False
+Aceh,Kota Banda Aceh,Aceh,Kota Banda Aceh,kotabandaaceh,aceh__kotabandaaceh,11.71,2020,2024,5,False
+Aceh,Kota Langsa,Aceh,Kota Langsa,kotalangsa,aceh__kotalangsa,11.74,2020,2024,5,False
+Aceh,Kota Lhokseumawe,Aceh,Kota Lhokseumawe,kotalhokseumawe,aceh__kotalhokseumawe,11.73,2023,2024,2,False
+Aceh,Kota Sabang,Aceh,Kota Sabang,kotasabang,aceh__kotasabang,11.72,2020,2024,5,False
+Aceh,Kota Subulussalam,Aceh,Kota Subulussalam,kotasubulussalam,aceh__kotasubulussalam,11.75,2021,2024,4,False
+Bali,Kab. Badung,Bali,Kab. Badung,kabbadung,bali__kabbadung,51.03,2020,2024,5,False
+Bali,Kab. Bangli,Bali,Kab. Bangli,kabbangli,bali__kabbangli,51.06,2020,2024,5,False
+Bali,Kab. Buleleng,Bali,Kab. Buleleng,kabbuleleng,bali__kabbuleleng,51.08,2020,2024,5,False
+Bali,Kab. Gianyar,Bali,Kab. Gianyar,kabgianyar,bali__kabgianyar,51.04,2020,2024,5,False
+Bali,Kab. Jembrana,Bali,Kab. Jembrana,kabjembrana,bali__kabjembrana,51.01,2020,2024,5,False
+Bali,Kab. Karangasem,Bali,Kab. Karangasem,kabkarangasem,bali__kabkarangasem,51.07,2020,2024,5,False
+Bali,Kab. Klungkung,Bali,Kab. Klungkung,kabklungkung,bali__kabklungkung,51.05,2020,2024,5,False
+Bali,Kab. Tabanan,Bali,Kab. Tabanan,kabtabanan,bali__kabtabanan,51.02,2020,2024,5,False
+Bali,Kota Denpasar,Bali,Kota Denpasar,kotadenpasar,bali__kotadenpasar,51.71,2020,2024,5,False
+Banten,Kab. Lebak,Banten,Kab. Lebak,kablebak,banten__kablebak,36.02,2020,2024,5,False
+Banten,Kab. Pandeglang,Banten,Kab. Pandeglang,kabpandeglang,banten__kabpandeglang,36.01,2023,2024,2,False
+Banten,Kab. Serang,Banten,Kab. Serang,kabserang,banten__kabserang,,2020,2024,5,False
+Banten,Kab. Tangerang,Banten,Kab. Tangerang,kabtangerang,banten__kabtangerang,,2022,2022,1,False
+Banten,Kota Cilegon,Banten,Kota Cilegon,kotacilegon,banten__kotacilegon,,2020,2024,5,False
+Banten,Kota Serang,Banten,Kota Serang,kotaserang,banten__kotaserang,36.73,2020,2024,5,False
+Banten,Kota Tangerang,Banten,Kota Tangerang,kotatangerang,banten__kotatangerang,36.71,2020,2024,4,False
+Banten,Kota Tangerang Selatan,Banten,Kota Tangerang Selatan,kotatangerangselatan,banten__kotatangerangselatan,36.74,2020,2024,5,False
+Bengkulu,Kab. Bengkulu Tengah,Bengkulu,Kab. Bengkulu Tengah,kabbengkulutengah,bengkulu__kabbengkulutengah,,2023,2024,2,False
+Bengkulu,Kab. Bengkulu Utara,Bengkulu,Kab. Bengkulu Utara,kabbengkuluutara,bengkulu__kabbengkuluutara,17.03,2021,2024,4,False
+Bengkulu,Kab. Kepahiang,Bengkulu,Kab. Kepahiang,kabkepahiang,bengkulu__kabkepahiang,17.08,2020,2023,4,False
+Bengkulu,Kab. Lebong,Bengkulu,Kab. Lebong,kablebong,bengkulu__kablebong,17.07,2020,2024,5,False
+Bengkulu,Kab. Muko Muko,Bengkulu,Kab. Muko Muko,kabmukomuko,bengkulu__kabmukomuko,17.06,2024,2024,1,False
+Bengkulu,Kab. Rejang Lebong,Bengkulu,Kab. Rejang Lebong,kabrejanglebong,bengkulu__kabrejanglebong,17.02,2023,2024,2,False
+Bengkulu,Kab. Seluma,Bengkulu,Kab. Seluma,kabseluma,bengkulu__kabseluma,,2021,2024,4,False
+Bengkulu,Kota Bengkulu,Bengkulu,Kota Bengkulu,kotabengkulu,bengkulu__kotabengkulu,17.71,2022,2024,3,False
+DKI Jakarta,Kab. Adm. Kep. Seribu,DKI Jakarta,Kab. Adm. Kep. Seribu,kabadmkepseribu,dkijakarta__kabadmkepseribu,31.01,2020,2024,5,False
+DKI Jakarta,Kota Adm. Jakarta Barat,DKI Jakarta,Kota Adm. Jakarta Barat,kotaadmjakartabarat,dkijakarta__kotaadmjakartabarat,31.73,2020,2023,4,False
+DKI Jakarta,Kota Adm. Jakarta Pusat,DKI Jakarta,Kota Adm. Jakarta Pusat,kotaadmjakartapusat,dkijakarta__kotaadmjakartapusat,31.71,2020,2024,5,False
+DKI Jakarta,Kota Adm. Jakarta Selatan,DKI Jakarta,Kota Adm. Jakarta Selatan,kotaadmjakartaselatan,dkijakarta__kotaadmjakartaselatan,31.74,2020,2024,5,False
+DKI Jakarta,Kota Adm. Jakarta Timur,DKI Jakarta,Kota Adm. Jakarta Timur,kotaadmjakartatimur,dkijakarta__kotaadmjakartatimur,31.75,2020,2024,5,False
+DKI Jakarta,Kota Adm. Jakarta Utara,DKI Jakarta,Kota Adm. Jakarta Utara,kotaadmjakartautara,dkijakarta__kotaadmjakartautara,31.72,2020,2024,5,False
+Daerah Istimewa Yogyakarta,Kab. Bantul,Daerah Istimewa Yogyakarta,Kab. Bantul,kabbantul,daerahistimewayogyakarta__kabbantul,34.02,2020,2024,5,False
+D.I. Yogyakarta,Kab. Gunungkidul,Daerah Istimewa Yogyakarta,Kab. Gunungkidul,kabgunungkidul,daerahistimewayogyakarta__kabgunungkidul,34.03,2020,2024,5,False
+Daerah Istimewa Yogyakarta,Kab. Gunungkidul,Daerah Istimewa Yogyakarta,Kab. Gunungkidul,kabgunungkidul,daerahistimewayogyakarta__kabgunungkidul,34.03,2020,2024,5,False
+D.I. Yogyakarta,Kab. Kulon Progo,Daerah Istimewa Yogyakarta,Kab. Kulon Progo,kabkulonprogo,daerahistimewayogyakarta__kabkulonprogo,34.01,2020,2024,5,False
+Daerah Istimewa Yogyakarta,Kab. Kulon Progo,Daerah Istimewa Yogyakarta,Kab. Kulon Progo,kabkulonprogo,daerahistimewayogyakarta__kabkulonprogo,34.01,2020,2024,5,False
+D.I. Yogyakarta,Kab. Sleman,Daerah Istimewa Yogyakarta,Kab. Sleman,kabsleman,daerahistimewayogyakarta__kabsleman,34.04,2020,2024,5,False
+Daerah Istimewa Yogyakarta,Kab. Sleman,Daerah Istimewa Yogyakarta,Kab. Sleman,kabsleman,daerahistimewayogyakarta__kabsleman,34.04,2020,2024,5,False
+D.I. Yogyakarta,Kota Yogyakarta,Daerah Istimewa Yogyakarta,Kota Yogyakarta,kotayogyakarta,daerahistimewayogyakarta__kotayogyakarta,34.71,2020,2024,5,False
+Daerah Istimewa Yogyakarta,Kota Yogyakarta,Daerah Istimewa Yogyakarta,Kota Yogyakarta,kotayogyakarta,daerahistimewayogyakarta__kotayogyakarta,34.71,2020,2024,5,False
+Gorontalo,Kab. Boalemo,Gorontalo,Kab. Boalemo,kabboalemo,gorontalo__kabboalemo,75.02,2021,2022,2,False
+Gorontalo,Kab. Bone Bolango,Gorontalo,Kab. Bone Bolango,kabbonebolango,gorontalo__kabbonebolango,75.03,2022,2024,3,False
+Gorontalo,Kab. Gorontalo,Gorontalo,Kab. Gorontalo,kabgorontalo,gorontalo__kabgorontalo,75.01,2020,2023,3,False
+Gorontalo,Kab. Gorontalo Utara,Gorontalo,Kab. Gorontalo Utara,kabgorontaloutara,gorontalo__kabgorontaloutara,75.05,2022,2022,1,False
+Gorontalo,Kab. Pohuwato,Gorontalo,Kab. Pohuwato,kabpohuwato,gorontalo__kabpohuwato,75.04,2020,2024,5,False
+Gorontalo,Kota Gorontalo,Gorontalo,Kota Gorontalo,kotagorontalo,gorontalo__kotagorontalo,75.71,2021,2024,4,False
+Jambi,Kab. Batanghari,Jambi,Kab. Batanghari,kabbatanghari,jambi__kabbatanghari,15.04,2020,2024,3,False
+Jambi,Kab. Bungo,Jambi,Kab. Bungo,kabbungo,jambi__kabbungo,15.08,2020,2024,5,False
+Jambi,Kab. Kerinci,Jambi,Kab. Kerinci,kabkerinci,jambi__kabkerinci,15.01,2023,2023,1,False
+Jambi,Kab. Merangin,Jambi,Kab. Merangin,kabmerangin,jambi__kabmerangin,15.02,2020,2024,5,False
+Jambi,Kab. Muaro Jambi,Jambi,Kab. Muaro Jambi,kabmuarojambi,jambi__kabmuarojambi,,2020,2020,1,False
+Jambi,Kab. Sarolangun,Jambi,Kab. Sarolangun,kabsarolangun,jambi__kabsarolangun,15.03,2020,2023,4,False
+Jambi,Kab. Tanjung Jabung Barat,Jambi,Kab. Tanjung Jabung Barat,kabtanjungjabungbarat,jambi__kabtanjungjabungbarat,,2020,2020,1,False
+Jambi,Kab. Tebo,Jambi,Kab. Tebo,kabtebo,jambi__kabtebo,15.09,2020,2023,2,False
+Jambi,Kota Jambi,Jambi,Kota Jambi,kotajambi,jambi__kotajambi,15.71,2020,2024,5,False
+Jambi,Kota Sungai Penuh,Jambi,Kota Sungai Penuh,kotasungaipenuh,jambi__kotasungaipenuh,,2020,2024,4,False
+Jawa Barat,Kab. Bandung,Jawa Barat,Kab. Bandung,kabbandung,jawabarat__kabbandung,32.04,2020,2024,5,False
+Jawa Barat,Kab. Bandung Barat,Jawa Barat,Kab. Bandung Barat,kabbandungbarat,jawabarat__kabbandungbarat,,2023,2024,2,False
+Jawa Barat,Kab. Bekasi,Jawa Barat,Kab. Bekasi,kabbekasi,jawabarat__kabbekasi,,2020,2024,4,False
+Jawa Barat,Kab. Bogor,Jawa Barat,Kab. Bogor,kabbogor,jawabarat__kabbogor,32.01,2023,2024,2,False
+Jawa Barat,Kab. Ciamis,Jawa Barat,Kab. Ciamis,kabciamis,jawabarat__kabciamis,32.07,2020,2024,5,False
+Jawa Barat,Kab. Cianjur,Jawa Barat,Kab. Cianjur,kabcianjur,jawabarat__kabcianjur,32.03,2023,2024,2,False
+Jawa Barat,Kab. Cirebon,Jawa Barat,Kab. Cirebon,kabcirebon,jawabarat__kabcirebon,32.09,2020,2024,5,False
+Jawa Barat,Kab. Garut,Jawa Barat,Kab. Garut,kabgarut,jawabarat__kabgarut,32.05,2021,2024,4,False
+Jawa Barat,Kab. Indramayu,Jawa Barat,Kab. Indramayu,kabindramayu,jawabarat__kabindramayu,32.12,2021,2024,4,False
+Jawa Barat,Kab. Karawang,Jawa Barat,Kab. Karawang,kabkarawang,jawabarat__kabkarawang,32.15,2022,2024,3,False
+Jawa Barat,Kab. Kuningan,Jawa Barat,Kab. Kuningan,kabkuningan,jawabarat__kabkuningan,32.08,2021,2024,4,False
+Jawa Barat,Kab. Majalengka,Jawa Barat,Kab. Majalengka,kabmajalengka,jawabarat__kabmajalengka,32.10,2023,2024,2,False
+Jawa Barat,Kab. Pangandaran,Jawa Barat,Kab. Pangandaran,kabpangandaran,jawabarat__kabpangandaran,32.18,2020,2024,3,False
+Jawa Barat,Kab. Purwakarta,Jawa Barat,Kab. Purwakarta,kabpurwakarta,jawabarat__kabpurwakarta,,2024,2024,1,False
+Jawa Barat,Kab. Sumedang,Jawa Barat,Kab. Sumedang,kabsumedang,jawabarat__kabsumedang,32.11,2020,2024,5,False
+Jawa Barat,Kab. Tasikmalaya,Jawa Barat,Kab. Tasikmalaya,kabtasikmalaya,jawabarat__kabtasikmalaya,32.06,2023,2024,2,False
+Jawa Barat,Kota Bandung,Jawa Barat,Kota Bandung,kotabandung,jawabarat__kotabandung,32.73,2020,2024,5,False
+Jawa Barat,Kota Banjar,Jawa Barat,Kota Banjar,kotabanjar,jawabarat__kotabanjar,32.79,2020,2024,4,False
+Jawa Barat,Kota Bekasi,Jawa Barat,Kota Bekasi,kotabekasi,jawabarat__kotabekasi,32.75,2020,2024,5,False
+Jawa Barat,Kota Bogor,Jawa Barat,Kota Bogor,kotabogor,jawabarat__kotabogor,32.71,2020,2024,5,False
+Jawa Barat,Kota Cimahi,Jawa Barat,Kota Cimahi,kotacimahi,jawabarat__kotacimahi,32.77,2020,2023,4,False
+Jawa Barat,Kota Cirebon,Jawa Barat,Kota Cirebon,kotacirebon,jawabarat__kotacirebon,32.74,2021,2024,4,False
+Jawa Barat,Kota Depok,Jawa Barat,Kota Depok,kotadepok,jawabarat__kotadepok,32.76,2020,2024,5,False
+Jawa Barat,Kota Sukabumi,Jawa Barat,Kota Sukabumi,kotasukabumi,jawabarat__kotasukabumi,32.72,2020,2023,4,False
+Jawa Barat,Kota Tasikmalaya,Jawa Barat,Kota Tasikmalaya,kotatasikmalaya,jawabarat__kotatasikmalaya,32.78,2020,2024,4,False
+Jawa Tengah,Kab. Banjarnegara,Jawa Tengah,Kab. Banjarnegara,kabbanjarnegara,jawatengah__kabbanjarnegara,33.04,2021,2024,4,False
+Jawa Tengah,Kab. Banyumas,Jawa Tengah,Kab. Banyumas,kabbanyumas,jawatengah__kabbanyumas,33.02,2021,2024,4,False
+Jawa Tengah,Kab. Batang,Jawa Tengah,Kab. Batang,kabbatang,jawatengah__kabbatang,33.25,2020,2024,5,False
+Jawa Tengah,Kab. Blora,Jawa Tengah,Kab. Blora,kabblora,jawatengah__kabblora,33.16,2020,2024,5,False
+Jawa Tengah,Kab. Boyolali,Jawa Tengah,Kab. Boyolali,kabboyolali,jawatengah__kabboyolali,33.09,2020,2024,5,False
+Jawa Tengah,Kab. Brebes,Jawa Tengah,Kab. Brebes,kabbrebes,jawatengah__kabbrebes,33.29,2020,2024,5,False
+Jawa Tengah,Kab. Cilacap,Jawa Tengah,Kab. Cilacap,kabcilacap,jawatengah__kabcilacap,33.01,2020,2024,5,False
+Jawa Tengah,Kab. Demak,Jawa Tengah,Kab. Demak,kabdemak,jawatengah__kabdemak,33.21,2021,2024,4,False
+Jawa Tengah,Kab. Grobogan,Jawa Tengah,Kab. Grobogan,kabgrobogan,jawatengah__kabgrobogan,33.15,2020,2024,4,False
+Jawa Tengah,Kab. Jepara,Jawa Tengah,Kab. Jepara,kabjepara,jawatengah__kabjepara,33.20,2020,2024,5,False
+Jawa Tengah,Kab. Karanganyar,Jawa Tengah,Kab. Karanganyar,kabkaranganyar,jawatengah__kabkaranganyar,33.13,2021,2024,4,False
+Jawa Tengah,Kab. Kebumen,Jawa Tengah,Kab. Kebumen,kabkebumen,jawatengah__kabkebumen,33.05,2021,2024,4,False
+Jawa Tengah,Kab. Kendal,Jawa Tengah,Kab. Kendal,kabkendal,jawatengah__kabkendal,33.24,2020,2024,5,False
+Jawa Tengah,Kab. Klaten,Jawa Tengah,Kab. Klaten,kabklaten,jawatengah__kabklaten,33.10,2020,2024,5,False
+Jawa Tengah,Kab. Kudus,Jawa Tengah,Kab. Kudus,kabkudus,jawatengah__kabkudus,33.19,2020,2024,4,False
+Jawa Tengah,Kab. Magelang,Jawa Tengah,Kab. Magelang,kabmagelang,jawatengah__kabmagelang,33.08,2020,2024,5,False
+Jawa Tengah,Kab. Pati,Jawa Tengah,Kab. Pati,kabpati,jawatengah__kabpati,33.18,2020,2024,5,False
+Jawa Tengah,Kab. Pekalongan,Jawa Tengah,Kab. Pekalongan,kabpekalongan,jawatengah__kabpekalongan,33.26,2021,2024,4,False
+Jawa Tengah,Kab. Pemalang,Jawa Tengah,Kab. Pemalang,kabpemalang,jawatengah__kabpemalang,33.27,2020,2024,5,False
+Jawa Tengah,Kab. Purbalingga,Jawa Tengah,Kab. Purbalingga,kabpurbalingga,jawatengah__kabpurbalingga,33.03,2021,2024,3,False
+Jawa Tengah,Kab. Purworejo,Jawa Tengah,Kab. Purworejo,kabpurworejo,jawatengah__kabpurworejo,33.06,2020,2024,5,False
+Jawa Tengah,Kab. Rembang,Jawa Tengah,Kab. Rembang,kabrembang,jawatengah__kabrembang,33.17,2020,2024,5,False
+Jawa Tengah,Kab. Semarang,Jawa Tengah,Kab. Semarang,kabsemarang,jawatengah__kabsemarang,33.22,2020,2024,5,False
+Jawa Tengah,Kab. Sragen,Jawa Tengah,Kab. Sragen,kabsragen,jawatengah__kabsragen,33.14,2020,2024,5,False
+Jawa Tengah,Kab. Sukoharjo,Jawa Tengah,Kab. Sukoharjo,kabsukoharjo,jawatengah__kabsukoharjo,33.11,2020,2024,5,False
+Jawa Tengah,Kab. Tegal,Jawa Tengah,Kab. Tegal,kabtegal,jawatengah__kabtegal,33.28,2020,2024,5,False
+Jawa Tengah,Kab. Temanggung,Jawa Tengah,Kab. Temanggung,kabtemanggung,jawatengah__kabtemanggung,33.23,2020,2024,5,False
+Jawa Tengah,Kab. Wonogiri,Jawa Tengah,Kab. Wonogiri,kabwonogiri,jawatengah__kabwonogiri,33.12,2020,2024,5,False
+Jawa Tengah,Kab. Wonosobo,Jawa Tengah,Kab. Wonosobo,kabwonosobo,jawatengah__kabwonosobo,33.07,2020,2024,5,False
+Jawa Tengah,Kota Magelang,Jawa Tengah,Kota Magelang,kotamagelang,jawatengah__kotamagelang,33.71,2020,2024,5,False
+Jawa Tengah,Kota Pekalongan,Jawa Tengah,Kota Pekalongan,kotapekalongan,jawatengah__kotapekalongan,33.75,2024,2024,1,False
+Jawa Tengah,Kota Salatiga,Jawa Tengah,Kota Salatiga,kotasalatiga,jawatengah__kotasalatiga,33.73,2020,2024,5,False
+Jawa Tengah,Kota Semarang,Jawa Tengah,Kota Semarang,kotasemarang,jawatengah__kotasemarang,33.74,2020,2024,5,False
+Jawa Tengah,Kota Surakarta,Jawa Tengah,Kota Surakarta,kotasurakarta,jawatengah__kotasurakarta,,2022,2024,3,False
+Jawa Tengah,Kota Tegal,Jawa Tengah,Kota Tegal,kotategal,jawatengah__kotategal,33.76,2020,2023,4,False
+Jawa Timur,Kab. Bangkalan,Jawa Timur,Kab. Bangkalan,kabbangkalan,jawatimur__kabbangkalan,35.26,2022,2024,3,False
+Jawa Timur,Kab. Banyuwangi,Jawa Timur,Kab. Banyuwangi,kabbanyuwangi,jawatimur__kabbanyuwangi,35.10,2020,2024,5,False
+Jawa Timur,Kab. Blitar,Jawa Timur,Kab. Blitar,kabblitar,jawatimur__kabblitar,35.05,2020,2024,5,False
+Jawa Timur,Kab. Bojonegoro,Jawa Timur,Kab. Bojonegoro,kabbojonegoro,jawatimur__kabbojonegoro,35.22,2020,2024,5,False
+Jawa Timur,Kab. Bondowoso,Jawa Timur,Kab. Bondowoso,kabbondowoso,jawatimur__kabbondowoso,35.11,2020,2024,2,False
+Jawa Timur,Kab. Gresik,Jawa Timur,Kab. Gresik,kabgresik,jawatimur__kabgresik,35.25,2020,2024,5,False
+Jawa Timur,Kab. Jember,Jawa Timur,Kab. Jember,kabjember,jawatimur__kabjember,35.09,2022,2024,3,False
+Jawa Timur,Kab. Jombang,Jawa Timur,Kab. Jombang,kabjombang,jawatimur__kabjombang,35.17,2020,2024,5,False
+Jawa Timur,Kab. Kediri,Jawa Timur,Kab. Kediri,kabkediri,jawatimur__kabkediri,35.06,2021,2024,4,False
+Jawa Timur,Kab. Lamongan,Jawa Timur,Kab. Lamongan,kablamongan,jawatimur__kablamongan,35.24,2021,2024,4,False
+Jawa Timur,Kab. Lumajang,Jawa Timur,Kab. Lumajang,kablumajang,jawatimur__kablumajang,35.08,2020,2024,5,False
+Jawa Timur,Kab. Madiun,Jawa Timur,Kab. Madiun,kabmadiun,jawatimur__kabmadiun,35.19,2020,2024,5,False
+Jawa Timur,Kab. Magetan,Jawa Timur,Kab. Magetan,kabmagetan,jawatimur__kabmagetan,35.20,2020,2024,5,False
+Jawa Timur,Kab. Malang,Jawa Timur,Kab. Malang,kabmalang,jawatimur__kabmalang,35.07,2021,2024,4,False
+Jawa Timur,Kab. Mojokerto,Jawa Timur,Kab. Mojokerto,kabmojokerto,jawatimur__kabmojokerto,35.16,2022,2024,3,False
+Jawa Timur,Kab. Nganjuk,Jawa Timur,Kab. Nganjuk,kabnganjuk,jawatimur__kabnganjuk,35.18,2020,2024,5,False
+Jawa Timur,Kab. Ngawi,Jawa Timur,Kab. Ngawi,kabngawi,jawatimur__kabngawi,35.21,2020,2024,5,False
+Jawa Timur,Kab. Pacitan,Jawa Timur,Kab. Pacitan,kabpacitan,jawatimur__kabpacitan,35.01,2020,2024,5,False
+Jawa Timur,Kab. Pamekasan,Jawa Timur,Kab. Pamekasan,kabpamekasan,jawatimur__kabpamekasan,35.28,2020,2024,5,False
+Jawa Timur,Kab. Pasuruan,Jawa Timur,Kab. Pasuruan,kabpasuruan,jawatimur__kabpasuruan,35.14,2021,2024,2,False
+Jawa Timur,Kab. Ponorogo,Jawa Timur,Kab. Ponorogo,kabponorogo,jawatimur__kabponorogo,35.02,2020,2024,5,False
+Jawa Timur,Kab. Probolinggo,Jawa Timur,Kab. Probolinggo,kabprobolinggo,jawatimur__kabprobolinggo,35.13,2020,2024,4,False
+Jawa Timur,Kab. Sampang,Jawa Timur,Kab. Sampang,kabsampang,jawatimur__kabsampang,35.27,2021,2024,4,False
+Jawa Timur,Kab. Sidoarjo,Jawa Timur,Kab. Sidoarjo,kabsidoarjo,jawatimur__kabsidoarjo,35.15,2020,2024,5,False
+Jawa Timur,Kab. Situbondo,Jawa Timur,Kab. Situbondo,kabsitubondo,jawatimur__kabsitubondo,35.12,2020,2024,5,False
+Jawa Timur,Kab. Sumenep,Jawa Timur,Kab. Sumenep,kabsumenep,jawatimur__kabsumenep,35.29,2020,2024,5,False
+Jawa Timur,Kab. Trenggalek,Jawa Timur,Kab. Trenggalek,kabtrenggalek,jawatimur__kabtrenggalek,35.03,2020,2024,5,False
+Jawa Timur,Kab. Tuban,Jawa Timur,Kab. Tuban,kabtuban,jawatimur__kabtuban,35.23,2020,2024,5,False
+Jawa Timur,Kab. Tulungagung,Jawa Timur,Kab. Tulungagung,kabtulungagung,jawatimur__kabtulungagung,35.04,2020,2024,5,False
+Jawa Timur,Kota Batu,Jawa Timur,Kota Batu,kotabatu,jawatimur__kotabatu,35.79,2021,2024,4,False
+Jawa Timur,Kota Blitar,Jawa Timur,Kota Blitar,kotablitar,jawatimur__kotablitar,35.72,2020,2024,5,False
+Jawa Timur,Kota Kediri,Jawa Timur,Kota Kediri,kotakediri,jawatimur__kotakediri,35.71,2020,2024,5,False
+Jawa Timur,Kota Madiun,Jawa Timur,Kota Madiun,kotamadiun,jawatimur__kotamadiun,35.77,2020,2024,5,False
+Jawa Timur,Kota Malang,Jawa Timur,Kota Malang,kotamalang,jawatimur__kotamalang,35.73,2020,2024,5,False
+Jawa Timur,Kota Mojokerto,Jawa Timur,Kota Mojokerto,kotamojokerto,jawatimur__kotamojokerto,35.76,2020,2024,5,False
+Jawa Timur,Kota Pasuruan,Jawa Timur,Kota Pasuruan,kotapasuruan,jawatimur__kotapasuruan,35.75,2020,2024,5,False
+Jawa Timur,Kota Probolinggo,Jawa Timur,Kota Probolinggo,kotaprobolinggo,jawatimur__kotaprobolinggo,35.74,2020,2024,5,False
+Jawa Timur,Kota Surabaya,Jawa Timur,Kota Surabaya,kotasurabaya,jawatimur__kotasurabaya,35.78,2020,2024,5,False
+Kalimantan Barat,Kab. Bengkayang,Kalimantan Barat,Kab. Bengkayang,kabbengkayang,kalimantanbarat__kabbengkayang,61.07,2020,2024,4,False
+Kalimantan Barat,Kab. Kapuas Hulu,Kalimantan Barat,Kab. Kapuas Hulu,kabkapuashulu,kalimantanbarat__kabkapuashulu,,2022,2024,3,False
+Kalimantan Barat,Kab. Kayong Utara,Kalimantan Barat,Kab. Kayong Utara,kabkayongutara,kalimantanbarat__kabkayongutara,61.11,2023,2024,2,False
+Kalimantan Barat,Kab. Ketapang,Kalimantan Barat,Kab. Ketapang,kabketapang,kalimantanbarat__kabketapang,61.04,2020,2023,3,False
+Kalimantan Barat,Kab. Kubu Raya,Kalimantan Barat,Kab. Kubu Raya,kabkuburaya,kalimantanbarat__kabkuburaya,,2023,2024,2,False
+Kalimantan Barat,Kab. Landak,Kalimantan Barat,Kab. Landak,kablandak,kalimantanbarat__kablandak,61.08,2021,2024,4,False
+Kalimantan Barat,Kab. Melawi,Kalimantan Barat,Kab. Melawi,kabmelawi,kalimantanbarat__kabmelawi,,2020,2024,4,False
+Kalimantan Barat,Kab. Mempawah,Kalimantan Barat,Kab. Mempawah,kabmempawah,kalimantanbarat__kabmempawah,61.02,2020,2024,5,False
+Kalimantan Barat,Kab. Sambas,Kalimantan Barat,Kab. Sambas,kabsambas,kalimantanbarat__kabsambas,61.01,2020,2024,5,False
+Kalimantan Barat,Kab. Sanggau,Kalimantan Barat,Kab. Sanggau,kabsanggau,kalimantanbarat__kabsanggau,61.03,2020,2024,5,False
+Kalimantan Barat,Kab. Sekadau,Kalimantan Barat,Kab. Sekadau,kabsekadau,kalimantanbarat__kabsekadau,61.09,2023,2024,2,False
+Kalimantan Barat,Kab. Sintang,Kalimantan Barat,Kab. Sintang,kabsintang,kalimantanbarat__kabsintang,,2023,2023,1,False
+Kalimantan Barat,Kota Pontianak,Kalimantan Barat,Kota Pontianak,kotapontianak,kalimantanbarat__kotapontianak,61.71,2020,2024,5,False
+Kalimantan Barat,Kota Singkawang,Kalimantan Barat,Kota Singkawang,kotasingkawang,kalimantanbarat__kotasingkawang,61.72,2020,2024,5,False
+Kalimantan Selatan,Kab. Balangan,Kalimantan Selatan,Kab. Balangan,kabbalangan,kalimantanselatan__kabbalangan,63.11,2020,2024,5,False
+Kalimantan Selatan,Kab. Banjar,Kalimantan Selatan,Kab. Banjar,kabbanjar,kalimantanselatan__kabbanjar,63.03,2020,2024,5,False
+Kalimantan Selatan,Kab. Barito Kuala,Kalimantan Selatan,Kab. Barito Kuala,kabbaritokuala,kalimantanselatan__kabbaritokuala,63.04,2020,2024,5,False
+Kalimantan Selatan,Kab. Hulu Sungai Selatan,Kalimantan Selatan,Kab. Hulu Sungai Selatan,kabhulusungaiselatan,kalimantanselatan__kabhulusungaiselatan,63.06,2020,2024,5,False
+Kalimantan Selatan,Kab. Hulu Sungai Tengah,Kalimantan Selatan,Kab. Hulu Sungai Tengah,kabhulusungaitengah,kalimantanselatan__kabhulusungaitengah,63.07,2020,2024,5,False
+Kalimantan Selatan,Kab. Hulu Sungai Utara,Kalimantan Selatan,Kab. Hulu Sungai Utara,kabhulusungaiutara,kalimantanselatan__kabhulusungaiutara,63.08,2020,2024,5,False
+Kalimantan Selatan,Kab. Kotabaru,Kalimantan Selatan,Kab. Kotabaru,kabkotabaru,kalimantanselatan__kabkotabaru,63.02,2021,2024,4,False
+Kalimantan Selatan,Kab. Tabalong,Kalimantan Selatan,Kab. Tabalong,kabtabalong,kalimantanselatan__kabtabalong,63.09,2020,2024,5,False
+Kalimantan Selatan,Kab. Tanah Bumbu,Kalimantan Selatan,Kab. Tanah Bumbu,kabtanahbumbu,kalimantanselatan__kabtanahbumbu,63.10,2021,2024,4,False
+Kalimantan Selatan,Kab. Tanah Laut,Kalimantan Selatan,Kab. Tanah Laut,kabtanahlaut,kalimantanselatan__kabtanahlaut,63.01,2020,2024,4,False
+Kalimantan Selatan,Kab. Tapin,Kalimantan Selatan,Kab. Tapin,kabtapin,kalimantanselatan__kabtapin,63.05,2020,2024,5,False
+Kalimantan Selatan,Kota Banjarbaru,Kalimantan Selatan,Kota Banjarbaru,kotabanjarbaru,kalimantanselatan__kotabanjarbaru,63.72,2020,2024,5,False
+Kalimantan Selatan,Kota Banjarmasin,Kalimantan Selatan,Kota Banjarmasin,kotabanjarmasin,kalimantanselatan__kotabanjarmasin,63.71,2020,2024,5,False
+Kalimantan Tengah,Kab. Barito Selatan,Kalimantan Tengah,Kab. Barito Selatan,kabbaritoselatan,kalimantantengah__kabbaritoselatan,,2022,2024,3,False
+Kalimantan Tengah,Kab. Barito Timur,Kalimantan Tengah,Kab. Barito Timur,kabbaritotimur,kalimantantengah__kabbaritotimur,62.13,2020,2024,5,False
+Kalimantan Tengah,Kab. Barito Utara,Kalimantan Tengah,Kab. Barito Utara,kabbaritoutara,kalimantantengah__kabbaritoutara,62.05,2020,2024,5,False
+Kalimantan Tengah,Kab. Gunung Mas,Kalimantan Tengah,Kab. Gunung Mas,kabgunungmas,kalimantantengah__kabgunungmas,62.10,2021,2024,4,False
+Kalimantan Tengah,Kab. Kapuas,Kalimantan Tengah,Kab. Kapuas,kabkapuas,kalimantantengah__kabkapuas,62.03,2020,2024,5,False
+Kalimantan Tengah,Kab. Katingan,Kalimantan Tengah,Kab. Katingan,kabkatingan,kalimantantengah__kabkatingan,62.06,2020,2024,3,False
+Kalimantan Tengah,Kab. Kotawaringin Barat,Kalimantan Tengah,Kab. Kotawaringin Barat,kabkotawaringinbarat,kalimantantengah__kabkotawaringinbarat,62.01,2020,2024,4,False
+Kalimantan Tengah,Kab. Kotawaringin Timur,Kalimantan Tengah,Kab. Kotawaringin Timur,kabkotawaringintimur,kalimantantengah__kabkotawaringintimur,,2020,2024,3,False
+Kalimantan Tengah,Kab. Lamandau,Kalimantan Tengah,Kab. Lamandau,kablamandau,kalimantantengah__kablamandau,62.09,2020,2022,3,False
+Kalimantan Tengah,Kab. Murung Raya,Kalimantan Tengah,Kab. Murung Raya,kabmurungraya,kalimantantengah__kabmurungraya,62.12,2020,2024,5,False
+Kalimantan Tengah,Kab. Pulang Pisau,Kalimantan Tengah,Kab. Pulang Pisau,kabpulangpisau,kalimantantengah__kabpulangpisau,62.11,2020,2024,5,False
+Kalimantan Tengah,Kab. Seruyan,Kalimantan Tengah,Kab. Seruyan,kabseruyan,kalimantantengah__kabseruyan,62.07,2021,2024,4,False
+Kalimantan Tengah,Kab. Sukamara,Kalimantan Tengah,Kab. Sukamara,kabsukamara,kalimantantengah__kabsukamara,62.08,2020,2024,3,False
+Kalimantan Tengah,Kota Palangkaraya,Kalimantan Tengah,Kota Palangkaraya,kotapalangkaraya,kalimantantengah__kotapalangkaraya,62.71,2020,2024,5,False
+Kalimantan Timur,Kab. Berau,Kalimantan Timur,Kab. Berau,kabberau,kalimantantimur__kabberau,64.03,2020,2024,5,False
+Kalimantan Timur,Kab. Kutai Barat,Kalimantan Timur,Kab. Kutai Barat,kabkutaibarat,kalimantantimur__kabkutaibarat,,2022,2024,3,False
+Kalimantan Timur,Kab. Kutai Kartanegara,Kalimantan Timur,Kab. Kutai Kartanegara,kabkutaikartanegara,kalimantantimur__kabkutaikartanegara,64.02,2020,2024,5,False
+Kalimantan Timur,Kab. Kutai Timur,Kalimantan Timur,Kab. Kutai Timur,kabkutaitimur,kalimantantimur__kabkutaitimur,64.08,2020,2024,5,False
+Kalimantan Timur,Kab. Mahakam Ulu,Kalimantan Timur,Kab. Mahakam Ulu,kabmahakamulu,kalimantantimur__kabmahakamulu,,2022,2024,3,False
+Kalimantan Timur,Kab. Paser,Kalimantan Timur,Kab. Paser,kabpaser,kalimantantimur__kabpaser,64.01,2020,2024,5,False
+Kalimantan Timur,Kab. Penajam Paser Utara,Kalimantan Timur,Kab. Penajam Paser Utara,kabpenajampaserutara,kalimantantimur__kabpenajampaserutara,64.09,2020,2024,5,False
+Kalimantan Timur,Kota Balikpapan,Kalimantan Timur,Kota Balikpapan,kotabalikpapan,kalimantantimur__kotabalikpapan,64.71,2020,2024,5,False
+Kalimantan Timur,Kota Bontang,Kalimantan Timur,Kota Bontang,kotabontang,kalimantantimur__kotabontang,64.74,2020,2024,5,False
+Kalimantan Timur,Kota Samarinda,Kalimantan Timur,Kota Samarinda,kotasamarinda,kalimantantimur__kotasamarinda,64.72,2020,2024,5,False
+Kalimantan Utara,Kab. Bulungan,Kalimantan Utara,Kab. Bulungan,kabbulungan,kalimantanutara__kabbulungan,65.01,2022,2024,3,False
+Kalimantan Utara,Kab. Malinau,Kalimantan Utara,Kab. Malinau,kabmalinau,kalimantanutara__kabmalinau,65.02,2023,2024,2,False
+Kalimantan Utara,Kab. Nunukan,Kalimantan Utara,Kab. Nunukan,kabnunukan,kalimantanutara__kabnunukan,65.03,2020,2024,5,False
+Kalimantan Utara,Kab. Tana Tidung,Kalimantan Utara,Kab. Tana Tidung,kabtanatidung,kalimantanutara__kabtanatidung,65.04,2021,2024,4,False
+Kalimantan Utara,Kota Tarakan,Kalimantan Utara,Kota Tarakan,kotatarakan,kalimantanutara__kotatarakan,65.71,2020,2023,2,False
+Kepulauan Bangka Belitung,Kab. Bangka,Kepulauan Bangka Belitung,Kab. Bangka,kabbangka,kepulauanbangkabelitung__kabbangka,19.01,2020,2023,4,False
+Kepulauan Bangka Belitung,Kab. Bangka Barat,Kepulauan Bangka Belitung,Kab. Bangka Barat,kabbangkabarat,kepulauanbangkabelitung__kabbangkabarat,19.05,2020,2024,3,False
+Kepulauan Bangka Belitung,Kab. Bangka Selatan,Kepulauan Bangka Belitung,Kab. Bangka Selatan,kabbangkaselatan,kepulauanbangkabelitung__kabbangkaselatan,19.03,2021,2024,4,False
+Kepulauan Bangka Belitung,Kab. Bangka Tengah,Kepulauan Bangka Belitung,Kab. Bangka Tengah,kabbangkatengah,kepulauanbangkabelitung__kabbangkatengah,19.04,2020,2024,5,False
+Kepulauan Bangka Belitung,Kab. Belitung,Kepulauan Bangka Belitung,Kab. Belitung,kabbelitung,kepulauanbangkabelitung__kabbelitung,19.02,2020,2024,5,False
+Kepulauan Bangka Belitung,Kab. Belitung Timur,Kepulauan Bangka Belitung,Kab. Belitung Timur,kabbelitungtimur,kepulauanbangkabelitung__kabbelitungtimur,,2020,2024,4,False
+Kepulauan Bangka Belitung,Kota Pangkal Pinang,Kepulauan Bangka Belitung,Kota Pangkal Pinang,kotapangkalpinang,kepulauanbangkabelitung__kotapangkalpinang,,2020,2021,2,False
+Kepulauan Riau,Kab. Bintan,Kepulauan Riau,Kab. Bintan,kabbintan,kepulauanriau__kabbintan,21.01,2020,2024,5,False
+Kepulauan Riau,Kab. Karimun,Kepulauan Riau,Kab. Karimun,kabkarimun,kepulauanriau__kabkarimun,21.02,2020,2024,5,False
+Kepulauan Riau,Kab. Kepulauan Anambas,Kepulauan Riau,Kab. Kepulauan Anambas,kabkepulauananambas,kepulauanriau__kabkepulauananambas,21.05,2020,2023,4,False
+Kepulauan Riau,Kab. Lingga,Kepulauan Riau,Kab. Lingga,kablingga,kepulauanriau__kablingga,21.04,2020,2024,4,False
+Kepulauan Riau,Kab. Natuna,Kepulauan Riau,Kab. Natuna,kabnatuna,kepulauanriau__kabnatuna,21.03,2020,2024,4,False
+Kepulauan Riau,Kota Batam,Kepulauan Riau,Kota Batam,kotabatam,kepulauanriau__kotabatam,21.71,2020,2023,4,False
+Kepulauan Riau,Kota Tanjung Pinang,Kepulauan Riau,Kota Tanjung Pinang,kotatanjungpinang,kepulauanriau__kotatanjungpinang,21.72,2020,2024,5,False
+Lampung,Kab. Lampung Barat,Lampung,Kab. Lampung Barat,kablampungbarat,lampung__kablampungbarat,18.04,2020,2024,5,False
+Lampung,Kab. Lampung Selatan,Lampung,Kab. Lampung Selatan,kablampungselatan,lampung__kablampungselatan,18.01,2023,2023,1,False
+Lampung,Kab. Lampung Tengah,Lampung,Kab. Lampung Tengah,kablampungtengah,lampung__kablampungtengah,18.02,2021,2023,2,False
+Lampung,Kab. Lampung Timur,Lampung,Kab. Lampung Timur,kablampungtimur,lampung__kablampungtimur,18.07,2023,2024,2,False
+Lampung,Kab. Lampung Utara,Lampung,Kab. Lampung Utara,kablampungutara,lampung__kablampungutara,,2024,2024,1,False
+Lampung,Kab. Mesuji,Lampung,Kab. Mesuji,kabmesuji,lampung__kabmesuji,18.11,2020,2024,5,False
+Lampung,Kab. Pesawaran,Lampung,Kab. Pesawaran,kabpesawaran,lampung__kabpesawaran,18.09,2020,2024,4,False
+Lampung,Kab. Pesisir Barat,Lampung,Kab. Pesisir Barat,kabpesisirbarat,lampung__kabpesisirbarat,,2023,2024,2,False
+Lampung,Kab. Pringsewu,Lampung,Kab. Pringsewu,kabpringsewu,lampung__kabpringsewu,18.10,2020,2024,5,False
+Lampung,Kab. Tanggamus,Lampung,Kab. Tanggamus,kabtanggamus,lampung__kabtanggamus,18.06,2021,2024,4,False
+Lampung,Kab. Tulang Bawang,Lampung,Kab. Tulang Bawang,kabtulangbawang,lampung__kabtulangbawang,18.05,2023,2024,2,False
+Lampung,Kab. Tulang Bawang Barat,Lampung,Kab. Tulang Bawang Barat,kabtulangbawangbarat,lampung__kabtulangbawangbarat,18.12,2022,2024,3,False
+Lampung,Kab. Way Kanan,Lampung,Kab. Way Kanan,kabwaykanan,lampung__kabwaykanan,18.08,2021,2024,4,False
+Lampung,Kota Bandar Lampung,Lampung,Kota Bandar Lampung,kotabandarlampung,lampung__kotabandarlampung,18.71,2020,2024,5,False
+Lampung,Kota Metro,Lampung,Kota Metro,kotametro,lampung__kotametro,18.72,2022,2023,2,False
+Maluku,Kab. Buru,Maluku,Kab. Buru,kabburu,maluku__kabburu,,2023,2024,2,False
+Maluku,Kab. Buru Selatan,Maluku,Kab. Buru Selatan,kabburuselatan,maluku__kabburuselatan,,2020,2022,3,False
+Maluku,Kab. Kepulauan Aru,Maluku,Kab. Kepulauan Aru,kabkepulauanaru,maluku__kabkepulauanaru,,2023,2024,2,False
+Maluku,Kab. Kepulauan Tanimbar,Maluku,Kab. Kepulauan Tanimbar,kabkepulauantanimbar,maluku__kabkepulauantanimbar,,2023,2023,1,False
+Maluku,Kab. Maluku Barat Daya,Maluku,Kab. Maluku Barat Daya,kabmalukubaratdaya,maluku__kabmalukubaratdaya,81.08,2020,2024,5,False
+Maluku,Kab. Maluku Tengah,Maluku,Kab. Maluku Tengah,kabmalukutengah,maluku__kabmalukutengah,81.01,2021,2024,4,False
+Maluku,Kab. Maluku Tenggara,Maluku,Kab. Maluku Tenggara,kabmalukutenggara,maluku__kabmalukutenggara,81.02,2020,2023,2,False
+Maluku,Kab. Seram Bagian Barat,Maluku,Kab. Seram Bagian Barat,kabserambagianbarat,maluku__kabserambagianbarat,,2023,2024,2,False
+Maluku,Kab. Seram Bagian Timur,Maluku,Kab. Seram Bagian Timur,kabserambagiantimur,maluku__kabserambagiantimur,81.05,2021,2024,3,False
+Maluku,Kota Ambon,Maluku,Kota Ambon,kotaambon,maluku__kotaambon,81.71,2020,2024,4,False
+Maluku,Kota Tual,Maluku,Kota Tual,kotatual,maluku__kotatual,81.72,2021,2023,3,False
+Maluku Utara,Kab. Halmahera Selatan,Maluku Utara,Kab. Halmahera Selatan,kabhalmaheraselatan,malukuutara__kabhalmaheraselatan,,2023,2023,1,False
+Maluku Utara,Kab. Halmahera Tengah,Maluku Utara,Kab. Halmahera Tengah,kabhalmaheratengah,malukuutara__kabhalmaheratengah,,2023,2023,1,False
+Maluku Utara,Kab. Halmahera Timur,Maluku Utara,Kab. Halmahera Timur,kabhalmaheratimur,malukuutara__kabhalmaheratimur,,2023,2024,2,False
+Maluku Utara,Kab. Halmahera Utara,Maluku Utara,Kab. Halmahera Utara,kabhalmaherautara,malukuutara__kabhalmaherautara,82.03,2020,2022,2,False
+Maluku Utara,Kab. Kepulauan Sula,Maluku Utara,Kab. Kepulauan Sula,kabkepulauansula,malukuutara__kabkepulauansula,,2023,2023,1,False
+Maluku Utara,Kab. Pulau Morotai,Maluku Utara,Kab. Pulau Morotai,kabpulaumorotai,malukuutara__kabpulaumorotai,82.07,2020,2023,3,False
+Maluku Utara,Kab. Pulau Taliabu,Maluku Utara,Kab. Pulau Taliabu,kabpulautaliabu,malukuutara__kabpulautaliabu,,2023,2023,1,False
+Maluku Utara,Kota Ternate,Maluku Utara,Kota Ternate,kotaternate,malukuutara__kotaternate,82.71,2020,2021,2,False
+Maluku Utara,Kota Tidore Kepulauan,Maluku Utara,Kota Tidore Kepulauan,kotatidorekepulauan,malukuutara__kotatidorekepulauan,82.72,2020,2023,4,False
+Nusa Tenggara Barat,Kab. Bima,Nusa Tenggara Barat,Kab. Bima,kabbima,nusatenggarabarat__kabbima,52.06,2022,2022,1,False
+Nusa Tenggara Barat,Kab. Lombok Barat,Nusa Tenggara Barat,Kab. Lombok Barat,kablombokbarat,nusatenggarabarat__kablombokbarat,52.01,2021,2024,4,False
+Nusa Tenggara Barat,Kab. Lombok Tengah,Nusa Tenggara Barat,Kab. Lombok Tengah,kablomboktengah,nusatenggarabarat__kablomboktengah,,2022,2023,2,False
+Nusa Tenggara Barat,Kab. Lombok Timur,Nusa Tenggara Barat,Kab. Lombok Timur,kablomboktimur,nusatenggarabarat__kablomboktimur,52.03,2020,2024,4,False
+Nusa Tenggara Barat,Kab. Lombok Utara,Nusa Tenggara Barat,Kab. Lombok Utara,kablombokutara,nusatenggarabarat__kablombokutara,52.08,2020,2024,4,False
+Nusa Tenggara Barat,Kab. Sumbawa,Nusa Tenggara Barat,Kab. Sumbawa,kabsumbawa,nusatenggarabarat__kabsumbawa,52.04,2021,2024,4,False
+Nusa Tenggara Barat,Kab. Sumbawa Barat,Nusa Tenggara Barat,Kab. Sumbawa Barat,kabsumbawabarat,nusatenggarabarat__kabsumbawabarat,52.07,2022,2024,3,False
+Nusa Tenggara Barat,Kota Bima,Nusa Tenggara Barat,Kota Bima,kotabima,nusatenggarabarat__kotabima,52.72,2022,2024,2,False
+Nusa Tenggara Barat,Kota Mataram,Nusa Tenggara Barat,Kota Mataram,kotamataram,nusatenggarabarat__kotamataram,52.71,2021,2024,4,False
+Nusa Tenggara Timur,Kab. Alor,Nusa Tenggara Timur,Kab. Alor,kabalor,nusatenggaratimur__kabalor,53.05,2021,2024,4,False
+Nusa Tenggara Timur,Kab. Belu,Nusa Tenggara Timur,Kab. Belu,kabbelu,nusatenggaratimur__kabbelu,,2023,2024,2,False
+Nusa Tenggara Timur,Kab. Ende,Nusa Tenggara Timur,Kab. Ende,kabende,nusatenggaratimur__kabende,,2024,2024,1,False
+Nusa Tenggara Timur,Kab. Flores Timur,Nusa Tenggara Timur,Kab. Flores Timur,kabflorestimur,nusatenggaratimur__kabflorestimur,,2023,2024,2,False
+Nusa Tenggara Timur,Kab. Kupang,Nusa Tenggara Timur,Kab. Kupang,kabkupang,nusatenggaratimur__kabkupang,53.01,2023,2024,2,False
+Nusa Tenggara Timur,Kab. Lembata,Nusa Tenggara Timur,Kab. Lembata,kablembata,nusatenggaratimur__kablembata,,2023,2024,2,False
+Nusa Tenggara Timur,Kab. Malaka,Nusa Tenggara Timur,Kab. Malaka,kabmalaka,nusatenggaratimur__kabmalaka,,2023,2024,2,False
+Nusa Tenggara Timur,Kab. Manggarai,Nusa Tenggara Timur,Kab. Manggarai,kabmanggarai,nusatenggaratimur__kabmanggarai,,2024,2024,1,False
+Nusa Tenggara Timur,Kab. Manggarai Barat,Nusa Tenggara Timur,Kab. Manggarai Barat,kabmanggaraibarat,nusatenggaratimur__kabmanggaraibarat,53.15,2021,2024,4,False
+Nusa Tenggara Timur,Kab. Manggarai Timur,Nusa Tenggara Timur,Kab. Manggarai Timur,kabmanggaraitimur,nusatenggaratimur__kabmanggaraitimur,,2024,2024,1,False
+Nusa Tenggara Timur,Kab. Nagekeo,Nusa Tenggara Timur,Kab. Nagekeo,kabnagekeo,nusatenggaratimur__kabnagekeo,53.16,2020,2024,5,False
+Nusa Tenggara Timur,Kab. Ngada,Nusa Tenggara Timur,Kab. Ngada,kabngada,nusatenggaratimur__kabngada,,2023,2024,2,False
+Nusa Tenggara Timur,Kab. Rote Ndao,Nusa Tenggara Timur,Kab. Rote Ndao,kabrotendao,nusatenggaratimur__kabrotendao,,2022,2024,3,False
+Nusa Tenggara Timur,Kab. Sabu Raijua,Nusa Tenggara Timur,Kab. Sabu Raijua,kabsaburaijua,nusatenggaratimur__kabsaburaijua,,2024,2024,1,False
+Nusa Tenggara Timur,Kab. Sikka,Nusa Tenggara Timur,Kab. Sikka,kabsikka,nusatenggaratimur__kabsikka,,2023,2024,2,False
+Nusa Tenggara Timur,Kab. Sumba Barat,Nusa Tenggara Timur,Kab. Sumba Barat,kabsumbabarat,nusatenggaratimur__kabsumbabarat,,2024,2024,1,False
+Nusa Tenggara Timur,Kab. Sumba Barat Daya,Nusa Tenggara Timur,Kab. Sumba Barat Daya,kabsumbabaratdaya,nusatenggaratimur__kabsumbabaratdaya,,2023,2024,2,False
+Nusa Tenggara Timur,Kab. Sumba Tengah,Nusa Tenggara Timur,Kab. Sumba Tengah,kabsumbatengah,nusatenggaratimur__kabsumbatengah,53.17,2020,2024,5,False
+Nusa Tenggara Timur,Kab. Sumba Timur,Nusa Tenggara Timur,Kab. Sumba Timur,kabsumbatimur,nusatenggaratimur__kabsumbatimur,53.11,2023,2024,2,False
+Nusa Tenggara Timur,Kab. Timor Tengah Selatan,Nusa Tenggara Timur,Kab. Timor Tengah Selatan,kabtimortengahselatan,nusatenggaratimur__kabtimortengahselatan,53.02,2024,2024,1,False
+Nusa Tenggara Timur,Kab. Timor Tengah Utara,Nusa Tenggara Timur,Kab. Timor Tengah Utara,kabtimortengahutara,nusatenggaratimur__kabtimortengahutara,,2023,2024,2,False
+Nusa Tenggara Timur,Kota Kupang,Nusa Tenggara Timur,Kota Kupang,kotakupang,nusatenggaratimur__kotakupang,53.71,2020,2024,5,False
+Papua,Kab. Biak Numfor,Papua,Kab. Biak Numfor,kabbiaknumfor,papua__kabbiaknumfor,91.06,2020,2023,4,False
+Papua,Kab. Jayapura,Papua,Kab. Jayapura,kabjayapura,papua__kabjayapura,91.03,2021,2024,4,False
+Papua,Kab. Keerom,Papua,Kab. Keerom,kabkeerom,papua__kabkeerom,,2020,2024,5,False
+Papua,Kab. Kepulauan Yapen,Papua,Kab. Kepulauan Yapen,kabkepulauanyapen,papua__kabkepulauanyapen,91.05,2021,2024,4,False
+Papua,Kab. Sarmi,Papua,Kab. Sarmi,kabsarmi,papua__kabsarmi,,2022,2024,3,False
+Papua,Kab. Waropen,Papua,Kab. Waropen,kabwaropen,papua__kabwaropen,,2022,2022,1,False
+Papua,Kota Jayapura,Papua,Kota Jayapura,kotajayapura,papua__kotajayapura,91.71,2020,2024,5,False
+Papua Barat,Kab. Fak Fak,Papua Barat,Kab. Fak Fak,kabfakfak,papuabarat__kabfakfak,92.03,2023,2023,1,False
+Papua Barat,Kab. Kaimana,Papua Barat,Kab. Kaimana,kabkaimana,papuabarat__kabkaimana,,2022,2023,2,False
+Papua Barat,Kab. Manokwari,Papua Barat,Kab. Manokwari,kabmanokwari,papuabarat__kabmanokwari,,2020,2024,5,False
+Papua Barat,Kab. Teluk Wondama,Papua Barat,Kab. Teluk Wondama,kabtelukwondama,papuabarat__kabtelukwondama,,2022,2024,3,False
+Papua Barat Daya,Kab. Raja Ampat,Papua Barat Daya,Kab. Raja Ampat,kabrajaampat,papuabaratdaya__kabrajaampat,96.05,2020,2024,4,False
+Papua Barat Daya,Kab. Sorong,Papua Barat Daya,Kab. Sorong,kabsorong,papuabaratdaya__kabsorong,,2022,2024,3,False
+Papua Barat Daya,Kab. Sorong Selatan,Papua Barat Daya,Kab. Sorong Selatan,kabsorongselatan,papuabaratdaya__kabsorongselatan,96.04,2020,2023,3,False
+Papua Barat Daya,Kab. Tambrauw,Papua Barat Daya,Kab. Tambrauw,kabtambrauw,papuabaratdaya__kabtambrauw,,2021,2021,1,False
+Papua Barat Daya,Kota Sorong,Papua Barat Daya,Kota Sorong,kotasorong,papuabaratdaya__kotasorong,,2023,2023,1,False
+Papua Pegunungan,Kab. Jayawijaya,Papua Pegunungan,Kab. Jayawijaya,kabjayawijaya,papuapegunungan__kabjayawijaya,,2023,2023,1,False
+Papua Pegunungan,Kab. Lanny Jaya,Papua Pegunungan,Kab. Lanny Jaya,kablannyjaya,papuapegunungan__kablannyjaya,,2021,2021,1,False
+Papua Selatan,Kab. Asmat,Papua Selatan,Kab. Asmat,kabasmat,papuaselatan__kabasmat,,2020,2024,5,False
+Papua Selatan,Kab. Boven Digoel,Papua Selatan,Kab. Boven Digoel,kabbovendigoel,papuaselatan__kabbovendigoel,,2022,2023,2,False
+Papua Selatan,Kab. Merauke,Papua Selatan,Kab. Merauke,kabmerauke,papuaselatan__kabmerauke,,2022,2022,1,False
+Papua Tengah,Kab. Dogiyai,Papua Tengah,Kab. Dogiyai,kabdogiyai,papuatengah__kabdogiyai,94.06,2023,2024,2,False
+Papua Tengah,Kab. Mimika,Papua Tengah,Kab. Mimika,kabmimika,papuatengah__kabmimika,,2022,2024,3,False
+Papua Tengah,Kab. Nabire,Papua Tengah,Kab. Nabire,kabnabire,papuatengah__kabnabire,94.01,2021,2021,1,False
+Riau,Kab. Bengkalis,Riau,Kab. Bengkalis,kabbengkalis,riau__kabbengkalis,14.03,2020,2024,5,False
+Riau,Kab. Indragiri Hilir,Riau,Kab. Indragiri Hilir,kabindragirihilir,riau__kabindragirihilir,,2020,2021,2,False
+Riau,Kab. Indragiri Hulu,Riau,Kab. Indragiri Hulu,kabindragirihulu,riau__kabindragirihulu,14.02,2021,2023,3,False
+Riau,Kab. Kampar,Riau,Kab. Kampar,kabkampar,riau__kabkampar,14.01,2020,2021,2,False
+Riau,Kab. Kepulauan Meranti,Riau,Kab. Kepulauan Meranti,kabkepulauanmeranti,riau__kabkepulauanmeranti,14.10,2022,2024,3,False
+Riau,Kab. Kuantan Singingi,Riau,Kab. Kuantan Singingi,kabkuantansingingi,riau__kabkuantansingingi,14.09,2020,2024,5,False
+Riau,Kab. Pelalawan,Riau,Kab. Pelalawan,kabpelalawan,riau__kabpelalawan,14.05,2020,2023,2,False
+Riau,Kab. Rokan Hilir,Riau,Kab. Rokan Hilir,kabrokanhilir,riau__kabrokanhilir,14.07,2021,2024,4,False
+Riau,Kab. Rokan Hulu,Riau,Kab. Rokan Hulu,kabrokanhulu,riau__kabrokanhulu,14.06,2021,2024,4,False
+Riau,Kab. Siak,Riau,Kab. Siak,kabsiak,riau__kabsiak,14.08,2020,2024,5,False
+Riau,Kota Dumai,Riau,Kota Dumai,kotadumai,riau__kotadumai,14.72,2020,2024,5,False
+Riau,Kota Pekanbaru,Riau,Kota Pekanbaru,kotapekanbaru,riau__kotapekanbaru,14.71,2020,2024,5,False
+Sulawesi Barat,Kab. Majene,Sulawesi Barat,Kab. Majene,kabmajene,sulawesibarat__kabmajene,,2021,2024,4,False
+Sulawesi Barat,Kab. Mamuju,Sulawesi Barat,Kab. Mamuju,kabmamuju,sulawesibarat__kabmamuju,,2023,2024,2,False
+Sulawesi Barat,Kab. Mamuju Tengah,Sulawesi Barat,Kab. Mamuju Tengah,kabmamujutengah,sulawesibarat__kabmamujutengah,76.06,2021,2023,3,False
+Sulawesi Barat,Kab. Pasangkayu,Sulawesi Barat,Kab. Pasangkayu,kabpasangkayu,sulawesibarat__kabpasangkayu,76.01,2020,2023,4,False
+Sulawesi Barat,Kab. Polewali Mandar,Sulawesi Barat,Kab. Polewali Mandar,kabpolewalimandar,sulawesibarat__kabpolewalimandar,76.04,2020,2022,3,False
+Sulawesi Selatan,Kab. Bantaeng,Sulawesi Selatan,Kab. Bantaeng,kabbantaeng,sulawesiselatan__kabbantaeng,73.03,2020,2024,5,False
+Sulawesi Selatan,Kab. Barru,Sulawesi Selatan,Kab. Barru,kabbarru,sulawesiselatan__kabbarru,73.11,2020,2024,5,False
+Sulawesi Selatan,Kab. Bone,Sulawesi Selatan,Kab. Bone,kabbone,sulawesiselatan__kabbone,73.08,2020,2024,5,False
+Sulawesi Selatan,Kab. Bulukumba,Sulawesi Selatan,Kab. Bulukumba,kabbulukumba,sulawesiselatan__kabbulukumba,73.02,2020,2024,5,False
+Sulawesi Selatan,Kab. Enrekang,Sulawesi Selatan,Kab. Enrekang,kabenrekang,sulawesiselatan__kabenrekang,73.16,2020,2024,5,False
+Sulawesi Selatan,Kab. Gowa,Sulawesi Selatan,Kab. Gowa,kabgowa,sulawesiselatan__kabgowa,73.06,2021,2023,3,False
+Sulawesi Selatan,Kab. Jeneponto,Sulawesi Selatan,Kab. Jeneponto,kabjeneponto,sulawesiselatan__kabjeneponto,73.04,2021,2024,4,False
+Sulawesi Selatan,Kab. Kepulauan Selayar,Sulawesi Selatan,Kab. Kepulauan Selayar,kabkepulauanselayar,sulawesiselatan__kabkepulauanselayar,73.01,2020,2024,5,False
+Sulawesi Selatan,Kab. Luwu,Sulawesi Selatan,Kab. Luwu,kabluwu,sulawesiselatan__kabluwu,73.17,2020,2024,4,False
+Sulawesi Selatan,Kab. Luwu Timur,Sulawesi Selatan,Kab. Luwu Timur,kabluwutimur,sulawesiselatan__kabluwutimur,73.24,2020,2024,5,False
+Sulawesi Selatan,Kab. Luwu Utara,Sulawesi Selatan,Kab. Luwu Utara,kabluwuutara,sulawesiselatan__kabluwuutara,73.22,2020,2024,4,False
+Sulawesi Selatan,Kab. Maros,Sulawesi Selatan,Kab. Maros,kabmaros,sulawesiselatan__kabmaros,73.09,2020,2024,5,False
+Sulawesi Selatan,Kab. Pangkajene Kepulauan,Sulawesi Selatan,Kab. Pangkajene Kepulauan,kabpangkajenekepulauan,sulawesiselatan__kabpangkajenekepulauan,,2020,2021,2,False
+Sulawesi Selatan,Kab. Pangkajene dan Kepulauan,Sulawesi Selatan,Kab. Pangkajene dan Kepulauan,kabpangkajenedankepulauan,sulawesiselatan__kabpangkajenedankepulauan,73.10,2020,2024,5,False
+Sulawesi Selatan,Kab. Pinrang,Sulawesi Selatan,Kab. Pinrang,kabpinrang,sulawesiselatan__kabpinrang,73.15,2021,2024,4,False
+Sulawesi Selatan,Kab. Sidenreng Rappang,Sulawesi Selatan,Kab. Sidenreng Rappang,kabsidenrengrappang,sulawesiselatan__kabsidenrengrappang,73.14,2020,2024,5,False
+Sulawesi Selatan,Kab. Sinjai,Sulawesi Selatan,Kab. Sinjai,kabsinjai,sulawesiselatan__kabsinjai,73.07,2021,2024,4,False
+Sulawesi Selatan,Kab. Soppeng,Sulawesi Selatan,Kab. Soppeng,kabsoppeng,sulawesiselatan__kabsoppeng,73.12,2020,2024,5,False
+Sulawesi Selatan,Kab. Takalar,Sulawesi Selatan,Kab. Takalar,kabtakalar,sulawesiselatan__kabtakalar,,2023,2023,1,False
+Sulawesi Selatan,Kab. Tana Toraja,Sulawesi Selatan,Kab. Tana Toraja,kabtanatoraja,sulawesiselatan__kabtanatoraja,,2022,2024,3,False
+Sulawesi Selatan,Kab. Toraja Utara,Sulawesi Selatan,Kab. Toraja Utara,kabtorajautara,sulawesiselatan__kabtorajautara,73.26,2022,2024,3,False
+Sulawesi Selatan,Kab. Wajo,Sulawesi Selatan,Kab. Wajo,kabwajo,sulawesiselatan__kabwajo,73.13,2020,2023,4,False
+Sulawesi Selatan,Kota Makassar,Sulawesi Selatan,Kota Makassar,kotamakassar,sulawesiselatan__kotamakassar,73.71,2020,2024,5,False
+Sulawesi Selatan,Kota Palopo,Sulawesi Selatan,Kota Palopo,kotapalopo,sulawesiselatan__kotapalopo,73.73,2020,2024,5,False
+Sulawesi Selatan,Kota Parepare,Sulawesi Selatan,Kota Parepare,kotaparepare,sulawesiselatan__kotaparepare,73.72,2020,2024,5,False
+Sulawesi Tengah,Kab. Banggai,Sulawesi Tengah,Kab. Banggai,kabbanggai,sulawesitengah__kabbanggai,72.01,2020,2023,4,False
+Sulawesi Tengah,Kab. Banggai Kepulauan,Sulawesi Tengah,Kab. Banggai Kepulauan,kabbanggaikepulauan,sulawesitengah__kabbanggaikepulauan,72.07,2021,2024,4,False
+Sulawesi Tengah,Kab. Banggai Laut,Sulawesi Tengah,Kab. Banggai Laut,kabbanggailaut,sulawesitengah__kabbanggailaut,72.11,2020,2024,5,False
+Sulawesi Tengah,Kab. Buol,Sulawesi Tengah,Kab. Buol,kabbuol,sulawesitengah__kabbuol,,2023,2023,1,False
+Sulawesi Tengah,Kab. Donggala,Sulawesi Tengah,Kab. Donggala,kabdonggala,sulawesitengah__kabdonggala,72.03,2020,2024,5,False
+Sulawesi Tengah,Kab. Morowali,Sulawesi Tengah,Kab. Morowali,kabmorowali,sulawesitengah__kabmorowali,72.06,2022,2024,3,False
+Sulawesi Tengah,Kab. Morowali Utara,Sulawesi Tengah,Kab. Morowali Utara,kabmorowaliutara,sulawesitengah__kabmorowaliutara,72.12,2020,2024,4,False
+Sulawesi Tengah,Kab. Parigi Moutong,Sulawesi Tengah,Kab. Parigi Moutong,kabparigimoutong,sulawesitengah__kabparigimoutong,72.08,2020,2024,5,False
+Sulawesi Tengah,Kab. Poso,Sulawesi Tengah,Kab. Poso,kabposo,sulawesitengah__kabposo,72.02,2021,2024,3,False
+Sulawesi Tengah,Kab. Sigi,Sulawesi Tengah,Kab. Sigi,kabsigi,sulawesitengah__kabsigi,72.10,2021,2023,3,False
+Sulawesi Tengah,Kab. Toli Toli,Sulawesi Tengah,Kab. Toli Toli,kabtolitoli,sulawesitengah__kabtolitoli,72.04,2022,2022,1,False
+Sulawesi Tengah,Kota Palu,Sulawesi Tengah,Kota Palu,kotapalu,sulawesitengah__kotapalu,72.71,2020,2024,5,False
+Sulawesi Tenggara,Kab. Bombana,Sulawesi Tenggara,Kab. Bombana,kabbombana,sulawesitenggara__kabbombana,74.06,2023,2024,2,False
+Sulawesi Tenggara,Kab. Buton,Sulawesi Tenggara,Kab. Buton,kabbuton,sulawesitenggara__kabbuton,,2020,2024,3,False
+Sulawesi Tenggara,Kab. Buton Selatan,Sulawesi Tenggara,Kab. Buton Selatan,kabbutonselatan,sulawesitenggara__kabbutonselatan,,2022,2023,2,False
+Sulawesi Tenggara,Kab. Buton Tengah,Sulawesi Tenggara,Kab. Buton Tengah,kabbutontengah,sulawesitenggara__kabbutontengah,,2023,2023,1,False
+Sulawesi Tenggara,Kab. Buton Utara,Sulawesi Tenggara,Kab. Buton Utara,kabbutonutara,sulawesitenggara__kabbutonutara,74.10,2023,2023,1,False
+Sulawesi Tenggara,Kab. Kolaka,Sulawesi Tenggara,Kab. Kolaka,kabkolaka,sulawesitenggara__kabkolaka,74.01,2020,2024,5,False
+Sulawesi Tenggara,Kab. Kolaka Timur,Sulawesi Tenggara,Kab. Kolaka Timur,kabkolakatimur,sulawesitenggara__kabkolakatimur,,2023,2024,2,False
+Sulawesi Tenggara,Kab. Kolaka Utara,Sulawesi Tenggara,Kab. Kolaka Utara,kabkolakautara,sulawesitenggara__kabkolakautara,74.08,2020,2024,5,False
+Sulawesi Tenggara,Kab. Konawe,Sulawesi Tenggara,Kab. Konawe,kabkonawe,sulawesitenggara__kabkonawe,74.02,2023,2024,2,False
+Sulawesi Tenggara,Kab. Konawe Selatan,Sulawesi Tenggara,Kab. Konawe Selatan,kabkonaweselatan,sulawesitenggara__kabkonaweselatan,,2023,2023,1,False
+Sulawesi Tenggara,Kab. Konawe Utara,Sulawesi Tenggara,Kab. Konawe Utara,kabkonaweutara,sulawesitenggara__kabkonaweutara,,2023,2024,2,False
+Sulawesi Tenggara,Kab. Muna,Sulawesi Tenggara,Kab. Muna,kabmuna,sulawesitenggara__kabmuna,74.03,2022,2024,3,False
+Sulawesi Tenggara,Kab. Muna Barat,Sulawesi Tenggara,Kab. Muna Barat,kabmunabarat,sulawesitenggara__kabmunabarat,,2023,2023,1,False
+Sulawesi Tenggara,Kab. Wakatobi,Sulawesi Tenggara,Kab. Wakatobi,kabwakatobi,sulawesitenggara__kabwakatobi,74.07,2021,2023,3,False
+Sulawesi Tenggara,Kota Bau Bau,Sulawesi Tenggara,Kota Bau Bau,kotabaubau,sulawesitenggara__kotabaubau,74.72,2022,2024,3,False
+Sulawesi Tenggara,Kota Kendari,Sulawesi Tenggara,Kota Kendari,kotakendari,sulawesitenggara__kotakendari,74.71,2021,2024,4,False
+Sulawesi Utara,Kab. Bolaang Mongondow,Sulawesi Utara,Kab. Bolaang Mongondow,kabbolaangmongondow,sulawesiutara__kabbolaangmongondow,,2022,2024,3,False
+Sulawesi Utara,Kab. Bolaang Mongondow Selatan,Sulawesi Utara,Kab. Bolaang Mongondow Selatan,kabbolaangmongondowselatan,sulawesiutara__kabbolaangmongondowselatan,,2020,2024,5,False
+Sulawesi Utara,Kab. Bolaang Mongondow Timur,Sulawesi Utara,Kab. Bolaang Mongondow Timur,kabbolaangmongondowtimur,sulawesiutara__kabbolaangmongondowtimur,71.10,2022,2024,2,False
+Sulawesi Utara,Kab. Bolaang Mongondow Utara,Sulawesi Utara,Kab. Bolaang Mongondow Utara,kabbolaangmongondowutara,sulawesiutara__kabbolaangmongondowutara,71.08,2020,2024,5,False
+Sulawesi Utara,Kab. Kep. Siau Tagulandang Biaro,Sulawesi Utara,Kab. Kep. Siau Tagulandang Biaro,kabkepsiautagulandangbiaro,sulawesiutara__kabkepsiautagulandangbiaro,71.09,2020,2024,4,False
+Sulawesi Utara,Kab. Kepulauan Sangihe,Sulawesi Utara,Kab. Kepulauan Sangihe,kabkepulauansangihe,sulawesiutara__kabkepulauansangihe,71.03,2020,2024,5,False
+Sulawesi Utara,Kab. Kepulauan Talaud,Sulawesi Utara,Kab. Kepulauan Talaud,kabkepulauantalaud,sulawesiutara__kabkepulauantalaud,71.04,2020,2024,4,False
+Sulawesi Utara,Kab. Minahasa,Sulawesi Utara,Kab. Minahasa,kabminahasa,sulawesiutara__kabminahasa,71.02,2020,2024,5,False
+Sulawesi Utara,Kab. Minahasa Selatan,Sulawesi Utara,Kab. Minahasa Selatan,kabminahasaselatan,sulawesiutara__kabminahasaselatan,71.05,2020,2024,5,False
+Sulawesi Utara,Kab. Minahasa Tenggara,Sulawesi Utara,Kab. Minahasa Tenggara,kabminahasatenggara,sulawesiutara__kabminahasatenggara,71.07,2020,2024,5,False
+Sulawesi Utara,Kab. Minahasa Utara,Sulawesi Utara,Kab. Minahasa Utara,kabminahasautara,sulawesiutara__kabminahasautara,71.06,2020,2024,5,False
+Sulawesi Utara,Kota Bitung,Sulawesi Utara,Kota Bitung,kotabitung,sulawesiutara__kotabitung,71.72,2020,2024,5,False
+Sulawesi Utara,Kota Kotamobagu,Sulawesi Utara,Kota Kotamobagu,kotakotamobagu,sulawesiutara__kotakotamobagu,71.74,2020,2024,5,False
+Sulawesi Utara,Kota Manado,Sulawesi Utara,Kota Manado,kotamanado,sulawesiutara__kotamanado,71.71,2021,2024,4,False
+Sulawesi Utara,Kota Tomohon,Sulawesi Utara,Kota Tomohon,kotatomohon,sulawesiutara__kotatomohon,71.73,2020,2024,5,False
+Sumatera Barat,Kab. Agam,Sumatera Barat,Kab. Agam,kabagam,sumaterabarat__kabagam,13.06,2020,2024,5,False
+Sumatera Barat,Kab. Dharmasraya,Sumatera Barat,Kab. Dharmasraya,kabdharmasraya,sumaterabarat__kabdharmasraya,13.10,2020,2024,5,False
+Sumatera Barat,Kab. Lima Puluh Kota,Sumatera Barat,Kab. Lima Puluh Kota,kablimapuluhkota,sumaterabarat__kablimapuluhkota,13.07,2020,2024,5,False
+Sumatera Barat,Kab. Padang Pariaman,Sumatera Barat,Kab. Padang Pariaman,kabpadangpariaman,sumaterabarat__kabpadangpariaman,13.05,2022,2024,3,False
+Sumatera Barat,Kab. Pasaman,Sumatera Barat,Kab. Pasaman,kabpasaman,sumaterabarat__kabpasaman,13.08,2020,2024,5,False
+Sumatera Barat,Kab. Pasaman Barat,Sumatera Barat,Kab. Pasaman Barat,kabpasamanbarat,sumaterabarat__kabpasamanbarat,13.12,2020,2023,4,False
+Sumatera Barat,Kab. Pesisir Selatan,Sumatera Barat,Kab. Pesisir Selatan,kabpesisirselatan,sumaterabarat__kabpesisirselatan,13.01,2020,2024,5,False
+Sumatera Barat,Kab. Sijunjung,Sumatera Barat,Kab. Sijunjung,kabsijunjung,sumaterabarat__kabsijunjung,13.03,2020,2024,5,False
+Sumatera Barat,Kab. Solok,Sumatera Barat,Kab. Solok,kabsolok,sumaterabarat__kabsolok,13.02,2020,2024,5,False
+Sumatera Barat,Kab. Solok Selatan,Sumatera Barat,Kab. Solok Selatan,kabsolokselatan,sumaterabarat__kabsolokselatan,13.11,2020,2024,5,False
+Sumatera Barat,Kab. Tanah Datar,Sumatera Barat,Kab. Tanah Datar,kabtanahdatar,sumaterabarat__kabtanahdatar,13.04,2020,2024,5,False
+Sumatera Barat,Kota Bukittinggi,Sumatera Barat,Kota Bukittinggi,kotabukittinggi,sumaterabarat__kotabukittinggi,13.75,2020,2024,5,False
+Sumatera Barat,Kota Padang,Sumatera Barat,Kota Padang,kotapadang,sumaterabarat__kotapadang,13.71,2020,2024,5,False
+Sumatera Barat,Kota Padang Panjang,Sumatera Barat,Kota Padang Panjang,kotapadangpanjang,sumaterabarat__kotapadangpanjang,13.74,2020,2024,5,False
+Sumatera Barat,Kota Pariaman,Sumatera Barat,Kota Pariaman,kotapariaman,sumaterabarat__kotapariaman,13.77,2021,2024,4,False
+Sumatera Barat,Kota Payakumbuh,Sumatera Barat,Kota Payakumbuh,kotapayakumbuh,sumaterabarat__kotapayakumbuh,13.76,2020,2024,5,False
+Sumatera Barat,Kota Sawahlunto,Sumatera Barat,Kota Sawahlunto,kotasawahlunto,sumaterabarat__kotasawahlunto,13.73,2020,2024,5,False
+Sumatera Barat,Kota Solok,Sumatera Barat,Kota Solok,kotasolok,sumaterabarat__kotasolok,13.72,2020,2024,5,False
+Sumatera Selatan,Kab. Banyuasin,Sumatera Selatan,Kab. Banyuasin,kabbanyuasin,sumateraselatan__kabbanyuasin,16.07,2020,2022,3,False
+Sumatera Selatan,Kab. Empat Lawang,Sumatera Selatan,Kab. Empat Lawang,kabempatlawang,sumateraselatan__kabempatlawang,,2020,2020,1,False
+Sumatera Selatan,Kab. Lahat,Sumatera Selatan,Kab. Lahat,kablahat,sumateraselatan__kablahat,16.04,2021,2024,4,False
+Sumatera Selatan,Kab. Muara Enim,Sumatera Selatan,Kab. Muara Enim,kabmuaraenim,sumateraselatan__kabmuaraenim,16.03,2020,2024,5,False
+Sumatera Selatan,Kab. Musi Banyuasin,Sumatera Selatan,Kab. Musi Banyuasin,kabmusibanyuasin,sumateraselatan__kabmusibanyuasin,16.06,2020,2024,5,False
+Sumatera Selatan,Kab. Musi Rawas,Sumatera Selatan,Kab. Musi Rawas,kabmusirawas,sumateraselatan__kabmusirawas,16.05,2020,2024,3,False
+Sumatera Selatan,Kab. Musi Rawas Utara,Sumatera Selatan,Kab. Musi Rawas Utara,kabmusirawasutara,sumateraselatan__kabmusirawasutara,,2023,2023,1,False
+Sumatera Selatan,Kab. Ogan Ilir,Sumatera Selatan,Kab. Ogan Ilir,kaboganilir,sumateraselatan__kaboganilir,16.10,2020,2023,4,False
+Sumatera Selatan,Kab. Ogan Komering Ulu,Sumatera Selatan,Kab. Ogan Komering Ulu,kabogankomeringulu,sumateraselatan__kabogankomeringulu,16.01,2020,2024,5,False
+Sumatera Selatan,Kab. Ogan Komering Ulu Timur,Sumatera Selatan,Kab. Ogan Komering Ulu Timur,kabogankomeringulutimur,sumateraselatan__kabogankomeringulutimur,16.08,2020,2024,5,False
+Sumatera Selatan,Kab. Penukal Abab Lematang Ilir,Sumatera Selatan,Kab. Penukal Abab Lematang Ilir,kabpenukalabablematangilir,sumateraselatan__kabpenukalabablematangilir,16.12,2022,2024,3,False
+Sumatera Selatan,Kota Pagar Alam,Sumatera Selatan,Kota Pagar Alam,kotapagaralam,sumateraselatan__kotapagaralam,16.72,2023,2024,2,False
+Sumatera Selatan,Kota Palembang,Sumatera Selatan,Kota Palembang,kotapalembang,sumateraselatan__kotapalembang,16.71,2020,2024,5,False
+Sumatera Selatan,Kota Prabumulih,Sumatera Selatan,Kota Prabumulih,kotaprabumulih,sumateraselatan__kotaprabumulih,16.74,2020,2024,5,False
+Sumatera Utara,Kab. Asahan,Sumatera Utara,Kab. Asahan,kabasahan,sumaterautara__kabasahan,12.09,2021,2023,3,False
+Sumatera Utara,Kab. Dairi,Sumatera Utara,Kab. Dairi,kabdairi,sumaterautara__kabdairi,,2020,2024,2,False
+Sumatera Utara,Kab. Deli Serdang,Sumatera Utara,Kab. Deli Serdang,kabdeliserdang,sumaterautara__kabdeliserdang,12.07,2020,2024,5,False
+Sumatera Utara,Kab. Humbang Hasundutan,Sumatera Utara,Kab. Humbang Hasundutan,kabhumbanghasundutan,sumaterautara__kabhumbanghasundutan,12.16,2020,2024,4,False
+Sumatera Utara,Kab. Karo,Sumatera Utara,Kab. Karo,kabkaro,sumaterautara__kabkaro,12.06,2021,2022,2,False
+Sumatera Utara,Kab. Labuhanbatu,Sumatera Utara,Kab. Labuhanbatu,kablabuhanbatu,sumaterautara__kablabuhanbatu,12.10,2021,2024,4,False
+Sumatera Utara,Kab. Langkat,Sumatera Utara,Kab. Langkat,kablangkat,sumaterautara__kablangkat,12.05,2020,2024,5,False
+Sumatera Utara,Kab. Mandailing Natal,Sumatera Utara,Kab. Mandailing Natal,kabmandailingnatal,sumaterautara__kabmandailingnatal,,2023,2023,1,False
+Sumatera Utara,Kab. Nias,Sumatera Utara,Kab. Nias,kabnias,sumaterautara__kabnias,,2022,2024,3,False
+Sumatera Utara,Kab. Nias Selatan,Sumatera Utara,Kab. Nias Selatan,kabniasselatan,sumaterautara__kabniasselatan,12.14,2020,2020,1,False
+Sumatera Utara,Kab. Pakpak Bharat,Sumatera Utara,Kab. Pakpak Bharat,kabpakpakbharat,sumaterautara__kabpakpakbharat,,2023,2024,2,False
+Sumatera Utara,Kab. Samosir,Sumatera Utara,Kab. Samosir,kabsamosir,sumaterautara__kabsamosir,,2020,2024,3,False
+Sumatera Utara,Kab. Serdang Bedagai,Sumatera Utara,Kab. Serdang Bedagai,kabserdangbedagai,sumaterautara__kabserdangbedagai,12.18,2023,2023,1,False
+Sumatera Utara,Kab. Simalungun,Sumatera Utara,Kab. Simalungun,kabsimalungun,sumaterautara__kabsimalungun,12.08,2021,2024,4,False
+Sumatera Utara,Kab. Tapanuli Selatan,Sumatera Utara,Kab. Tapanuli Selatan,kabtapanuliselatan,sumaterautara__kabtapanuliselatan,12.03,2021,2024,2,False
+Sumatera Utara,Kab. Tapanuli Tengah,Sumatera Utara,Kab. Tapanuli Tengah,kabtapanulitengah,sumaterautara__kabtapanulitengah,12.01,2021,2022,2,False
+Sumatera Utara,Kab. Tapanuli Utara,Sumatera Utara,Kab. Tapanuli Utara,kabtapanuliutara,sumaterautara__kabtapanuliutara,12.02,2021,2022,2,False
+Sumatera Utara,Kab. Toba,Sumatera Utara,Kab. Toba,kabtoba,sumaterautara__kabtoba,,2021,2024,4,False
+Sumatera Utara,Kota Binjai,Sumatera Utara,Kota Binjai,kotabinjai,sumaterautara__kotabinjai,12.75,2024,2024,1,False
+Sumatera Utara,Kota Medan,Sumatera Utara,Kota Medan,kotamedan,sumaterautara__kotamedan,12.71,2020,2024,5,False
+Sumatera Utara,Kota Padangsidimpuan,Sumatera Utara,Kota Padangsidimpuan,kotapadangsidimpuan,sumaterautara__kotapadangsidimpuan,,2022,2023,2,False
+Sumatera Utara,Kota Pematang Siantar,Sumatera Utara,Kota Pematangsiantar,kotapematangsiantar,sumaterautara__kotapematangsiantar,12.72,2020,2024,5,True
+Sumatera Utara,Kota Pematangsiantar,Sumatera Utara,Kota Pematangsiantar,kotapematangsiantar,sumaterautara__kotapematangsiantar,12.72,2020,2024,5,True
+Sumatera Utara,Kota Sibolga,Sumatera Utara,Kota Sibolga,kotasibolga,sumaterautara__kotasibolga,12.73,2020,2024,5,False
+Sumatera Utara,Kota Tanjung Balai,Sumatera Utara,Kota Tanjung Balai,kotatanjungbalai,sumaterautara__kotatanjungbalai,12.74,2021,2024,4,False
+Sumatera Utara,Kota Tebing Tinggi,Sumatera Utara,Kota Tebing Tinggi,kotatebingtinggi,sumaterautara__kotatebingtinggi,12.76,2020,2023,4,False
