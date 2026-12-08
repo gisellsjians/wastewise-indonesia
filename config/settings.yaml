@@ -7,5 +7,12 @@ excel:
   header_row: 0
 expected:
   n_files: 25
-  n_rows_slide: 7415   # klaim di slide; hanya dibandingkan, tidak dipaksakan
+  n_rows_slide: 7415
 seed: 42
+cluster:
+  tahun: 2024
+  k_range: [3, 6]
+  ...
+ranking:
+  min_daerah_provinsi: 5
+  bootstrap_n: 1000
