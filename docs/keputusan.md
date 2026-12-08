@@ -130,3 +130,18 @@ Perubahan aturan klaster, peringkat, atau skenario sesudah pembekuan: belum ada.
 | Pasangan wilayah-tahun tanpa baris Komposisi | 824 |
 | Baris Sumber terisi, baris RTH | 1.060 dan 1.223 |
 | Catatan anomali | komposisi di luar rentang 33; persen di luar 0-100 20 (Capaian 12, RTH 8); RTH tidak valid 24; TPA nol 15; sentinel 9 (RTH 4, Sumber 5); lonjakan timbulan 85 |
+
+### 2026-12-08, verifikasi gold terhadap Excel asli (tanpa mengubah aturan)
+- `scripts/check_gold_vs_excel.py` membandingkan 1.545 baris Capaian (5 tahun) antara Excel asli dan
+  `fact_capaian` untuk semua kolom nilai. Hasil: seluruh kunci cocok, dan satu-satunya perbedaan adalah
+  kolom TPA 2020-2022 (797 baris per kolom) yang sengaja dikosongkan. Perbedaan tak terduga: 0.
+- Cakupan: hanya tabel Capaian. Komposisi, RTH, dan Sumber belum diperiksa dengan cara yang sama.
+
+### 2026-12-08, catatan tentang aturan `lonjakan_timbulan` (tanpa mengubah aturan)
+- Batas efektif robust z > 3,5 pada rasio timbulan antartahun: 2021 = 0,92-1,10; 2022 = 0,97-1,05;
+  2023 = 0,97-1,06; 2024 = 0,96-1,06. Sebabnya 44-66% daerah berubah kurang dari 2% per tahun, sehingga
+  MAD kecil dan batasnya sempit. Akibatnya 85 catatan (16% dari 532 pasangan daerah-tahun).
+- Ayunan besar pada daerah yang paling sering terbendera (misalnya Kab. Tegal, Kota Cilegon, Kota
+  Denpasar) tercatat sama di Excel asli, jadi berasal dari data sumber.
+- Aturan ini hanya bendera "perlu dilihat". Di dashboard diberi label "perubahan timbulan di luar kisaran
+  umum panel", bukan "lonjakan". Tidak dipakai untuk membuang atau menyaring daerah.
