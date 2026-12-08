@@ -173,6 +173,10 @@ def build_anomali(T: dict[str, pd.DataFrame], panel: set, cfg: dict) -> pd.DataF
     parts.append(rows(t, "capaian", "jml_sampah_tpa_sanitary_control; jml_sampah_tpa_open_dumping",
                       np.nan, "tpa_nol", "bendera tpa_nol (clean.py): nol dipertahankan, belum tentu nol nyata"))
 
+    z = cap[cap["persen_kelola"] == 0]
+    parts.append(rows(z, "capaian", "persen_kelola", z["persen_kelola"], "persen_kelola_nol",
+                      "persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata"))
+
     r = rth[~rth["rth_valid"].astype(bool)]
     parts.append(rows(r, "rth", "persen_luas_rth", r["persen_luas_rth"], "rth_tidak_valid",
                       "tidak lolos aturan rth_valid di clean.py"))

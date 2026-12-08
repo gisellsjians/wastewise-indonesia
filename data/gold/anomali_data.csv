@@ -100,13 +100,19 @@ tahun,provinsi,kabkota,id_kabkota,tabel,kolom,aturan,nilai,keterangan
 2022,Sulawesi Utara,Kab. Bolaang Mongondow Selatan,sulawesiutara__kabbolaangmongondowselatan,capaian,jml_timbulan_tahun,lonjakan_timbulan,0.8285767505838851,"timbulan x0,83 dibanding tahun sebelumnya (robust z = -15,8, ambang 3,5)"
 2022,Sulawesi Utara,Kab. Kepulauan Sangihe,sulawesiutara__kabkepulauansangihe,rth,persen_luas_rth,rth_tidak_valid,,tidak lolos aturan rth_valid di clean.py
 2022,Sumatera Utara,Kab. Simalungun,sumaterautara__kabsimalungun,rth,persen_luas_rth,rth_tidak_valid,,tidak lolos aturan rth_valid di clean.py
+2023,Aceh,Kab. Aceh Tenggara,aceh__kabacehtenggara,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Aceh,Kab. Pidie Jaya,aceh__kabpidiejaya,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Aceh,Kota Sabang,aceh__kotasabang,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2023,Bali,Kab. Badung,bali__kabbadung,capaian,jml_timbulan_tahun,lonjakan_timbulan,1.634008530768281,"timbulan x1,63 dibanding tahun sebelumnya (robust z = 37,1, ambang 3,5)"
 2023,Bali,Kota Denpasar,bali__kotadenpasar,capaian,jml_timbulan_tahun,lonjakan_timbulan,1.1317432293649983,"timbulan x1,13 dibanding tahun sebelumnya (robust z = 8,7, ambang 3,5)"
 2023,Banten,Kota Cilegon,banten__kotacilegon,capaian,jml_timbulan_tahun,lonjakan_timbulan,1.223685544444957,"timbulan x1,22 dibanding tahun sebelumnya (robust z = 14,7, ambang 3,5)"
+2023,Bengkulu,Kab. Lebong,bengkulu__kablebong,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Bengkulu,Kab. Seluma,bengkulu__kabseluma,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2023,Daerah Istimewa Yogyakarta,Kab. Gunungkidul,daerahistimewayogyakarta__kabgunungkidul,komposisi,jumlah 9 jenis,komposisi_jumlah_di_luar_rentang,90.22,"jumlah 9 jenis = 90,22; rentang sah 95-105"
 2023,Daerah Istimewa Yogyakarta,Kab. Kulon Progo,daerahistimewayogyakarta__kabkulonprogo,capaian,jml_timbulan_tahun,lonjakan_timbulan,1.23641327502283,"timbulan x1,24 dibanding tahun sebelumnya (robust z = 15,5, ambang 3,5)"
 2023,Daerah Istimewa Yogyakarta,Kab. Sleman,daerahistimewayogyakarta__kabsleman,rth,persen_luas_rth,persen_di_luar_0_100,126.87,"persen di luar 0-100; nilai asli dipertahankan, hanya diberi bendera"
 2023,Daerah Istimewa Yogyakarta,Kab. Sleman,daerahistimewayogyakarta__kabsleman,rth,persen_luas_rth,rth_tidak_valid,126.87,tidak lolos aturan rth_valid di clean.py
+2023,Gorontalo,Kab. Gorontalo,gorontalo__kabgorontalo,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2023,Jambi,Kota Sungai Penuh,jambi__kotasungaipenuh,komposisi,jumlah 9 jenis,komposisi_jumlah_di_luar_rentang,92.89999999999998,"jumlah 9 jenis = 92,9; rentang sah 95-105"
 2023,Jawa Barat,Kab. Sumedang,jawabarat__kabsumedang,capaian,jml_timbulan_tahun,lonjakan_timbulan,1.0817742930000607,"timbulan x1,08 dibanding tahun sebelumnya (robust z = 5,2, ambang 3,5)"
 2023,Jawa Tengah,Kab. Purworejo,jawatengah__kabpurworejo,capaian,jml_timbulan_tahun,lonjakan_timbulan,1.111062764095573,"timbulan x1,11 dibanding tahun sebelumnya (robust z = 7,3, ambang 3,5)"
@@ -117,35 +123,86 @@ tahun,provinsi,kabkota,id_kabkota,tabel,kolom,aturan,nilai,keterangan
 2023,Jawa Timur,Kab. Lumajang,jawatimur__kablumajang,rth,luas_wa_kab_kota,sentinel_99999_99,99999.99,"nilai 99999,99 (penanda, bukan data) dikosongkan di clean"
 2023,Jawa Timur,Kota Surabaya,jawatimur__kotasurabaya,rth,persen_luas_rth,persen_di_luar_0_100,410593.49,"persen di luar 0-100; nilai asli dipertahankan, hanya diberi bendera"
 2023,Jawa Timur,Kota Surabaya,jawatimur__kotasurabaya,rth,persen_luas_rth,rth_tidak_valid,410593.49,tidak lolos aturan rth_valid di clean.py
+2023,Kalimantan Barat,Kab. Bengkayang,kalimantanbarat__kabbengkayang,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2023,Kalimantan Barat,Kab. Kayong Utara,kalimantanbarat__kabkayongutara,komposisi,jumlah 9 jenis,komposisi_jumlah_di_luar_rentang,85.0,"jumlah 9 jenis = 85,0; rentang sah 95-105"
 2023,Kalimantan Barat,Kab. Kayong Utara,kalimantanbarat__kabkayongutara,rth,persen_luas_rth,rth_tidak_valid,,tidak lolos aturan rth_valid di clean.py
+2023,Kalimantan Barat,Kab. Melawi,kalimantanbarat__kabmelawi,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2023,Kalimantan Barat,Kota Pontianak,kalimantanbarat__kotapontianak,capaian,jml_timbulan_tahun,lonjakan_timbulan,1.1004778647603881,"timbulan x1,1 dibanding tahun sebelumnya (robust z = 6,5, ambang 3,5)"
 2023,Kalimantan Selatan,Kab. Tabalong,kalimantanselatan__kabtabalong,capaian,jml_timbulan_tahun,lonjakan_timbulan,1.1444737897182977,"timbulan x1,14 dibanding tahun sebelumnya (robust z = 9,6, ambang 3,5)"
 2023,Kalimantan Selatan,Kota Banjarbaru,kalimantanselatan__kotabanjarbaru,capaian,persen_penanganan,persen_di_luar_0_100,416.95,"persen di luar 0-100; nilai asli dipertahankan, hanya diberi bendera"
 2023,Kalimantan Selatan,Kota Banjarbaru,kalimantanselatan__kotabanjarbaru,capaian,persen_kelola,persen_di_luar_0_100,416.95,"persen di luar 0-100; nilai asli dipertahankan, hanya diberi bendera"
 2023,Kalimantan Selatan,Kota Banjarbaru,kalimantanselatan__kotabanjarbaru,capaian,persen_recycling_rate,persen_di_luar_0_100,343.51,"persen di luar 0-100; nilai asli dipertahankan, hanya diberi bendera"
+2023,Kalimantan Tengah,Kab. Gunung Mas,kalimantantengah__kabgunungmas,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Kalimantan Tengah,Kab. Katingan,kalimantantengah__kabkatingan,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Kalimantan Timur,Kab. Mahakam Ulu,kalimantantimur__kabmahakamulu,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2023,Lampung,Kab. Lampung Selatan,lampung__kablampungselatan,rth,persen_luas_rth,rth_tidak_valid,,tidak lolos aturan rth_valid di clean.py
+2023,Lampung,Kab. Lampung Timur,lampung__kablampungtimur,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Lampung,Kab. Tulang Bawang,lampung__kabtulangbawang,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2023,Maluku,Kab. Kepulauan Tanimbar,maluku__kabkepulauantanimbar,komposisi,jumlah 9 jenis,komposisi_jumlah_di_luar_rentang,440.0,"jumlah 9 jenis = 440,0; rentang sah 95-105"
+2023,Maluku,Kab. Kepulauan Tanimbar,maluku__kabkepulauantanimbar,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Maluku,Kab. Maluku Tenggara,maluku__kabmalukutenggara,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Maluku,Kab. Seram Bagian Barat,maluku__kabserambagianbarat,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Maluku,Kota Tual,maluku__kotatual,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Maluku Utara,Kab. Halmahera Tengah,malukuutara__kabhalmaheratengah,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Maluku Utara,Kab. Kepulauan Sula,malukuutara__kabkepulauansula,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Maluku Utara,Kab. Pulau Morotai,malukuutara__kabpulaumorotai,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Maluku Utara,Kab. Pulau Taliabu,malukuutara__kabpulautaliabu,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2023,Nusa Tenggara Barat,Kab. Lombok Barat,nusatenggarabarat__kablombokbarat,komposisi,jumlah 9 jenis,komposisi_jumlah_di_luar_rentang,78.17999999999999,"jumlah 9 jenis = 78,18; rentang sah 95-105"
+2023,Nusa Tenggara Timur,Kab. Belu,nusatenggaratimur__kabbelu,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Nusa Tenggara Timur,Kab. Flores Timur,nusatenggaratimur__kabflorestimur,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Nusa Tenggara Timur,Kab. Lembata,nusatenggaratimur__kablembata,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Nusa Tenggara Timur,Kab. Malaka,nusatenggaratimur__kabmalaka,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2023,Nusa Tenggara Timur,Kab. Malaka,nusatenggaratimur__kabmalaka,capaian,jml_sampah_tpa_sanitary_control; jml_sampah_tpa_open_dumping,tpa_nol,,"bendera tpa_nol (clean.py): nol dipertahankan, belum tentu nol nyata"
+2023,Nusa Tenggara Timur,Kab. Rote Ndao,nusatenggaratimur__kabrotendao,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Nusa Tenggara Timur,Kab. Sumba Barat Daya,nusatenggaratimur__kabsumbabaratdaya,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2023,Nusa Tenggara Timur,Kab. Sumba Barat Daya,nusatenggaratimur__kabsumbabaratdaya,capaian,jml_sampah_tpa_sanitary_control; jml_sampah_tpa_open_dumping,tpa_nol,,"bendera tpa_nol (clean.py): nol dipertahankan, belum tentu nol nyata"
+2023,Nusa Tenggara Timur,Kab. Timor Tengah Utara,nusatenggaratimur__kabtimortengahutara,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Papua,Kab. Sarmi,papua__kabsarmi,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2023,Papua,Kota Jayapura,papua__kotajayapura,capaian,jml_timbulan_tahun,lonjakan_timbulan,1.1100806018565683,"timbulan x1,11 dibanding tahun sebelumnya (robust z = 7,2, ambang 3,5)"
 2023,Papua Barat,Kab. Manokwari,papuabarat__kabmanokwari,capaian,jml_timbulan_tahun,lonjakan_timbulan,1.1043390309524919,"timbulan x1,1 dibanding tahun sebelumnya (robust z = 6,8, ambang 3,5)"
+2023,Papua Barat Daya,Kab. Sorong Selatan,papuabaratdaya__kabsorongselatan,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Papua Barat Daya,Kota Sorong,papuabaratdaya__kotasorong,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2023,Papua Tengah,Kab. Dogiyai,papuatengah__kabdogiyai,komposisi,jumlah 9 jenis,komposisi_jumlah_di_luar_rentang,94.5,"jumlah 9 jenis = 94,5; rentang sah 95-105"
+2023,Papua Tengah,Kab. Dogiyai,papuatengah__kabdogiyai,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2023,Papua Tengah,Kab. Dogiyai,papuatengah__kabdogiyai,capaian,jml_sampah_tpa_sanitary_control; jml_sampah_tpa_open_dumping,tpa_nol,,"bendera tpa_nol (clean.py): nol dipertahankan, belum tentu nol nyata"
+2023,Papua Tengah,Kab. Mimika,papuatengah__kabmimika,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Sulawesi Barat,Kab. Mamuju Tengah,sulawesibarat__kabmamujutengah,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2023,Sulawesi Barat,Kab. Pasangkayu,sulawesibarat__kabpasangkayu,rth,persen_luas_rth,rth_tidak_valid,,tidak lolos aturan rth_valid di clean.py
 2023,Sulawesi Selatan,Kab. Enrekang,sulawesiselatan__kabenrekang,capaian,jml_timbulan_tahun,lonjakan_timbulan,0.9101720049055271,"timbulan x0,91 dibanding tahun sebelumnya (robust z = -8,1, ambang 3,5)"
 2023,Sulawesi Selatan,Kota Makassar,sulawesiselatan__kotamakassar,komposisi,jumlah 9 jenis,komposisi_jumlah_di_luar_rentang,35.0,"jumlah 9 jenis = 35,0; rentang sah 95-105"
+2023,Sulawesi Tengah,Kab. Buol,sulawesitengah__kabbuol,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2023,Sulawesi Tengah,Kab. Morowali,sulawesitengah__kabmorowali,komposisi,jumlah 9 jenis,komposisi_jumlah_di_luar_rentang,26.380000000000003,"jumlah 9 jenis = 26,38; rentang sah 95-105"
+2023,Sulawesi Tengah,Kab. Morowali Utara,sulawesitengah__kabmorowaliutara,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2023,Sulawesi Tengah,Kota Palu,sulawesitengah__kotapalu,capaian,jml_timbulan_tahun,lonjakan_timbulan,0.9546913765789661,"timbulan x0,95 dibanding tahun sebelumnya (robust z = -4,4, ambang 3,5)"
+2023,Sulawesi Tenggara,Kab. Buton,sulawesitenggara__kabbuton,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Sulawesi Tenggara,Kab. Buton Selatan,sulawesitenggara__kabbutonselatan,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Sulawesi Tenggara,Kab. Buton Tengah,sulawesitenggara__kabbutontengah,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Sulawesi Tenggara,Kab. Konawe,sulawesitenggara__kabkonawe,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Sulawesi Tenggara,Kab. Konawe Selatan,sulawesitenggara__kabkonaweselatan,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Sulawesi Tenggara,Kab. Konawe Utara,sulawesitenggara__kabkonaweutara,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Sulawesi Tenggara,Kab. Muna Barat,sulawesitenggara__kabmunabarat,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2023,Sulawesi Tenggara,Kota Bau Bau,sulawesitenggara__kotabaubau,komposisi,jumlah 9 jenis,komposisi_jumlah_di_luar_rentang,89.06,"jumlah 9 jenis = 89,06; rentang sah 95-105"
+2023,Sulawesi Utara,Kab. Bolaang Mongondow,sulawesiutara__kabbolaangmongondow,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2023,Sulawesi Utara,Kab. Kepulauan Sangihe,sulawesiutara__kabkepulauansangihe,capaian,jml_timbulan_tahun,lonjakan_timbulan,1.1790460993561598,"timbulan x1,18 dibanding tahun sebelumnya (robust z = 11,9, ambang 3,5)"
 2023,Sumatera Barat,Kab. Dharmasraya,sumaterabarat__kabdharmasraya,capaian,jml_timbulan_tahun,lonjakan_timbulan,1.8100617123720908,"timbulan x1,81 dibanding tahun sebelumnya (robust z = 45,0, ambang 3,5)"
+2023,Sumatera Barat,Kab. Padang Pariaman,sumaterabarat__kabpadangpariaman,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2023,Sumatera Barat,Kota Payakumbuh,sumaterabarat__kotapayakumbuh,capaian,jml_timbulan_tahun,lonjakan_timbulan,0.9298743459446016,"timbulan x0,93 dibanding tahun sebelumnya (robust z = -6,5, ambang 3,5)"
+2023,Sumatera Selatan,Kab. Ogan Ilir,sumateraselatan__kaboganilir,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Sumatera Selatan,Kota Pagar Alam,sumateraselatan__kotapagaralam,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Sumatera Utara,Kab. Labuhanbatu,sumaterautara__kablabuhanbatu,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Sumatera Utara,Kab. Mandailing Natal,sumaterautara__kabmandailingnatal,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2023,Sumatera Utara,Kab. Pakpak Bharat,sumaterautara__kabpakpakbharat,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2023,Sumatera Utara,Kab. Simalungun,sumaterautara__kabsimalungun,rth,persen_luas_rth,rth_tidak_valid,,tidak lolos aturan rth_valid di clean.py
+2024,Aceh,Kab. Aceh Selatan,aceh__kabacehselatan,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2024,Aceh,Kab. Gayo Lues,aceh__kabgayolues,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2024,Aceh,Kab. Pidie Jaya,aceh__kabpidiejaya,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2024,Banten,Kota Cilegon,banten__kotacilegon,capaian,jml_timbulan_tahun,lonjakan_timbulan,1.2944094573634821,"timbulan x1,29 dibanding tahun sebelumnya (robust z = 16,7, ambang 3,5)"
 2024,Bengkulu,Kab. Bengkulu Tengah,bengkulu__kabbengkulutengah,capaian,jml_sampah_tpa_sanitary_control; jml_sampah_tpa_open_dumping,tpa_nol,,"bendera tpa_nol (clean.py): nol dipertahankan, belum tentu nol nyata"
+2024,Bengkulu,Kab. Lebong,bengkulu__kablebong,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2024,Bengkulu,Kab. Seluma,bengkulu__kabseluma,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2024,Jambi,Kab. Batanghari,jambi__kabbatanghari,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2024,Jambi,Kab. Bungo,jambi__kabbungo,capaian,jml_timbulan_tahun,lonjakan_timbulan,0.9324769957557596,"timbulan x0,93 dibanding tahun sebelumnya (robust z = -5,4, ambang 3,5)"
+2024,Jawa Barat,Kab. Majalengka,jawabarat__kabmajalengka,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2024,Jawa Barat,Kota Bandung,jawabarat__kotabandung,capaian,jml_timbulan_tahun,lonjakan_timbulan,0.9295163206968725,"timbulan x0,93 dibanding tahun sebelumnya (robust z = -5,6, ambang 3,5)"
 2024,Jawa Tengah,Kab. Pemalang,jawatengah__kabpemalang,capaian,jml_timbulan_tahun,lonjakan_timbulan,0.7868091972435194,"timbulan x0,79 dibanding tahun sebelumnya (robust z = -16,8, ambang 3,5)"
 2024,Jawa Tengah,Kab. Tegal,jawatengah__kabtegal,capaian,jml_timbulan_tahun,lonjakan_timbulan,1.0957663257750505,"timbulan x1,1 dibanding tahun sebelumnya (robust z = 5,5, ambang 3,5)"
@@ -156,30 +213,48 @@ tahun,provinsi,kabkota,id_kabkota,tabel,kolom,aturan,nilai,keterangan
 2024,Jawa Timur,Kota Probolinggo,jawatimur__kotaprobolinggo,capaian,jml_timbulan_tahun,lonjakan_timbulan,1.2458447005946678,"timbulan x1,25 dibanding tahun sebelumnya (robust z = 14,2, ambang 3,5)"
 2024,Jawa Timur,Kota Surabaya,jawatimur__kotasurabaya,rth,persen_luas_rth,persen_di_luar_0_100,358.91,"persen di luar 0-100; nilai asli dipertahankan, hanya diberi bendera"
 2024,Jawa Timur,Kota Surabaya,jawatimur__kotasurabaya,rth,persen_luas_rth,rth_tidak_valid,358.91,tidak lolos aturan rth_valid di clean.py
+2024,Kalimantan Barat,Kab. Bengkayang,kalimantanbarat__kabbengkayang,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2024,Kalimantan Barat,Kab. Kapuas Hulu,kalimantanbarat__kabkapuashulu,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2024,Kalimantan Barat,Kab. Sambas,kalimantanbarat__kabsambas,capaian,jml_timbulan_tahun,lonjakan_timbulan,1.2125555032053859,"timbulan x1,21 dibanding tahun sebelumnya (robust z = 12,3, ambang 3,5)"
 2024,Kalimantan Barat,Kota Pontianak,kalimantanbarat__kotapontianak,capaian,jml_timbulan_tahun,lonjakan_timbulan,0.9322911539445974,"timbulan x0,93 dibanding tahun sebelumnya (robust z = -5,4, ambang 3,5)"
 2024,Kalimantan Selatan,Kab. Hulu Sungai Tengah,kalimantanselatan__kabhulusungaitengah,capaian,jml_timbulan_tahun,lonjakan_timbulan,1.2751795210996675,"timbulan x1,28 dibanding tahun sebelumnya (robust z = 15,7, ambang 3,5)"
 2024,Kalimantan Selatan,Kab. Tapin,kalimantanselatan__kabtapin,capaian,jml_timbulan_tahun,lonjakan_timbulan,0.9452418595986762,"timbulan x0,95 dibanding tahun sebelumnya (robust z = -4,5, ambang 3,5)"
+2024,Kalimantan Tengah,Kab. Gunung Mas,kalimantantengah__kabgunungmas,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2024,Kalimantan Timur,Kab. Kutai Kartanegara,kalimantantimur__kabkutaikartanegara,capaian,jml_timbulan_tahun,lonjakan_timbulan,1.1617166083879968,"timbulan x1,16 dibanding tahun sebelumnya (robust z = 9,4, ambang 3,5)"
 2024,Kalimantan Timur,Kab. Mahakam Ulu,kalimantantimur__kabmahakamulu,capaian,jml_sampah_tpa_sanitary_control; jml_sampah_tpa_open_dumping,tpa_nol,,"bendera tpa_nol (clean.py): nol dipertahankan, belum tentu nol nyata"
 2024,Kepulauan Bangka Belitung,Kab. Bangka Tengah,kepulauanbangkabelitung__kabbangkatengah,capaian,jml_timbulan_tahun,lonjakan_timbulan,1.3563629424673216,"timbulan x1,36 dibanding tahun sebelumnya (robust z = 19,9, ambang 3,5)"
 2024,Kepulauan Bangka Belitung,Kab. Belitung,kepulauanbangkabelitung__kabbelitung,capaian,jml_timbulan_tahun,lonjakan_timbulan,1.2751848576542786,"timbulan x1,28 dibanding tahun sebelumnya (robust z = 15,7, ambang 3,5)"
 2024,Maluku,Kab. Maluku Barat Daya,maluku__kabmalukubaratdaya,capaian,jml_sampah_tpa_sanitary_control; jml_sampah_tpa_open_dumping,tpa_nol,,"bendera tpa_nol (clean.py): nol dipertahankan, belum tentu nol nyata"
+2024,Maluku Utara,Kab. Halmahera Timur,malukuutara__kabhalmaheratimur,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2024,Nusa Tenggara Timur,Kab. Kupang,nusatenggaratimur__kabkupang,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2024,Nusa Tenggara Timur,Kab. Kupang,nusatenggaratimur__kabkupang,capaian,jml_sampah_tpa_sanitary_control; jml_sampah_tpa_open_dumping,tpa_nol,,"bendera tpa_nol (clean.py): nol dipertahankan, belum tentu nol nyata"
+2024,Nusa Tenggara Timur,Kab. Malaka,nusatenggaratimur__kabmalaka,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2024,Nusa Tenggara Timur,Kab. Malaka,nusatenggaratimur__kabmalaka,capaian,jml_sampah_tpa_sanitary_control; jml_sampah_tpa_open_dumping,tpa_nol,,"bendera tpa_nol (clean.py): nol dipertahankan, belum tentu nol nyata"
+2024,Nusa Tenggara Timur,Kab. Manggarai,nusatenggaratimur__kabmanggarai,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2024,Nusa Tenggara Timur,Kab. Manggarai Timur,nusatenggaratimur__kabmanggaraitimur,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2024,Nusa Tenggara Timur,Kab. Nagekeo,nusatenggaratimur__kabnagekeo,capaian,jml_sampah_tpa_sanitary_control; jml_sampah_tpa_open_dumping,tpa_nol,,"bendera tpa_nol (clean.py): nol dipertahankan, belum tentu nol nyata"
 2024,Nusa Tenggara Timur,Kab. Rote Ndao,nusatenggaratimur__kabrotendao,capaian,jml_sampah_tpa_sanitary_control; jml_sampah_tpa_open_dumping,tpa_nol,,"bendera tpa_nol (clean.py): nol dipertahankan, belum tentu nol nyata"
+2024,Nusa Tenggara Timur,Kab. Sabu Raijua,nusatenggaratimur__kabsaburaijua,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2024,Nusa Tenggara Timur,Kab. Sabu Raijua,nusatenggaratimur__kabsaburaijua,capaian,jml_sampah_tpa_sanitary_control; jml_sampah_tpa_open_dumping,tpa_nol,,"bendera tpa_nol (clean.py): nol dipertahankan, belum tentu nol nyata"
+2024,Nusa Tenggara Timur,Kab. Sikka,nusatenggaratimur__kabsikka,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2024,Nusa Tenggara Timur,Kab. Sumba Barat,nusatenggaratimur__kabsumbabarat,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2024,Nusa Tenggara Timur,Kab. Sumba Barat Daya,nusatenggaratimur__kabsumbabaratdaya,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2024,Nusa Tenggara Timur,Kab. Sumba Barat Daya,nusatenggaratimur__kabsumbabaratdaya,capaian,jml_sampah_tpa_sanitary_control; jml_sampah_tpa_open_dumping,tpa_nol,,"bendera tpa_nol (clean.py): nol dipertahankan, belum tentu nol nyata"
 2024,Nusa Tenggara Timur,Kab. Timor Tengah Utara,nusatenggaratimur__kabtimortengahutara,capaian,jml_sampah_tpa_sanitary_control; jml_sampah_tpa_open_dumping,tpa_nol,,"bendera tpa_nol (clean.py): nol dipertahankan, belum tentu nol nyata"
 2024,Papua,Kab. Keerom,papua__kabkeerom,capaian,jml_timbulan_tahun,lonjakan_timbulan,0.956310898932244,"timbulan x0,96 dibanding tahun sebelumnya (robust z = -3,7, ambang 3,5)"
+2024,Papua,Kab. Kepulauan Yapen,papua__kabkepulauanyapen,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2024,Papua Barat,Kab. Manokwari,papuabarat__kabmanokwari,capaian,jml_timbulan_tahun,lonjakan_timbulan,1.1640207783403758,"timbulan x1,16 dibanding tahun sebelumnya (robust z = 9,6, ambang 3,5)"
 2024,Papua Barat Daya,Kab. Raja Ampat,papuabaratdaya__kabrajaampat,komposisi,jumlah 9 jenis,komposisi_jumlah_di_luar_rentang,91.0,"jumlah 9 jenis = 91,0; rentang sah 95-105"
+2024,Sulawesi Selatan,Kab. Luwu,sulawesiselatan__kabluwu,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2024,Sulawesi Selatan,Kab. Pinrang,sulawesiselatan__kabpinrang,komposisi,jumlah 9 jenis,komposisi_jumlah_di_luar_rentang,1.54,"jumlah 9 jenis = 1,54; rentang sah 95-105"
 2024,Sulawesi Selatan,Kota Palopo,sulawesiselatan__kotapalopo,capaian,jml_timbulan_tahun,lonjakan_timbulan,0.9301031608397458,"timbulan x0,93 dibanding tahun sebelumnya (robust z = -5,5, ambang 3,5)"
 2024,Sulawesi Tengah,Kab. Morowali,sulawesitengah__kabmorowali,komposisi,jumlah 9 jenis,komposisi_jumlah_di_luar_rentang,26.380000000000003,"jumlah 9 jenis = 26,38; rentang sah 95-105"
+2024,Sulawesi Tenggara,Kab. Konawe Utara,sulawesitenggara__kabkonaweutara,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2024,Sulawesi Utara,Kab. Bolaang Mongondow,sulawesiutara__kabbolaangmongondow,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
+2024,Sulawesi Utara,Kab. Bolaang Mongondow Timur,sulawesiutara__kabbolaangmongondowtimur,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2024,Sulawesi Utara,Kab. Bolaang Mongondow Timur,sulawesiutara__kabbolaangmongondowtimur,capaian,jml_sampah_tpa_sanitary_control; jml_sampah_tpa_open_dumping,tpa_nol,,"bendera tpa_nol (clean.py): nol dipertahankan, belum tentu nol nyata"
 2024,Sulawesi Utara,Kab. Kepulauan Sangihe,sulawesiutara__kabkepulauansangihe,capaian,jml_timbulan_tahun,lonjakan_timbulan,0.8537900981903916,"timbulan x0,85 dibanding tahun sebelumnya (robust z = -11,3, ambang 3,5)"
+2024,Sulawesi Utara,Kab. Kepulauan Talaud,sulawesiutara__kabkepulauantalaud,capaian,persen_kelola,persen_kelola_nol,0.0,persen terkelola = 0 (hanya muncul sejak 2023); belum tentu nol nyata
 2024,Sulawesi Utara,Kab. Minahasa Selatan,sulawesiutara__kabminahasaselatan,capaian,jml_timbulan_tahun,lonjakan_timbulan,0.9064327972668946,"timbulan x0,91 dibanding tahun sebelumnya (robust z = -7,3, ambang 3,5)"
 2024,Sulawesi Utara,Kota Bitung,sulawesiutara__kotabitung,capaian,jml_timbulan_tahun,lonjakan_timbulan,0.9449965232239848,"timbulan x0,94 dibanding tahun sebelumnya (robust z = -4,5, ambang 3,5)"
 2024,Sumatera Barat,Kab. Dharmasraya,sumaterabarat__kabdharmasraya,capaian,jml_timbulan_tahun,lonjakan_timbulan,0.6454762930207364,"timbulan x0,65 dibanding tahun sebelumnya (robust z = -30,2, ambang 3,5)"

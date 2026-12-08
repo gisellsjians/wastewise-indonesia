@@ -1,0 +1,1066 @@
+id_kabkota,provinsi,kabkota,tahun,rezim_definisi,jml_timbulan_tahun,persen_kelola,persen_recycling_rate,n_tahun_ada,dalam_panel_tetap,dalam_panel_longgar
+aceh__kabacehtimur,Aceh,Kab. Aceh Timur,2020,2020-2022,21023.4875,44.569699,0.434038,4,False,True
+aceh__kabsimeulue,Aceh,Kab. Simeulue,2020,2020-2022,15897.095,36.127827,2.789661,4,False,True
+aceh__kabacehjaya,Aceh,Kab. Aceh Jaya,2020,2020-2022,16876.505,68.401188,0.0,4,False,True
+aceh__kabbenermeriah,Aceh,Kab. Bener Meriah,2020,2020-2022,23597.542,21.837817,0.0,4,False,True
+aceh__kotabandaaceh,Aceh,Kota Banda Aceh,2020,2020-2022,88800.12,95.857106,12.618313,5,True,True
+aceh__kotasabang,Aceh,Kota Sabang,2020,2020-2022,9624.8219,66.289017,0.0,5,True,True
+aceh__kotalangsa,Aceh,Kota Langsa,2020,2020-2022,34737.78,73.746627,4.762803,5,True,True
+sumaterautara__kablangkat,Sumatera Utara,Kab. Langkat,2020,2020-2022,150409.492,17.475214,0.002912,5,True,True
+sumaterautara__kabdeliserdang,Sumatera Utara,Kab. Deli Serdang,2020,2020-2022,400716.8925,47.818075,9.84494,5,True,True
+sumaterautara__kabhumbanghasundutan,Sumatera Utara,Kab. Humbang Hasundutan,2020,2020-2022,20825.367,60.998532,4.693126,4,False,True
+sumaterautara__kotamedan,Sumatera Utara,Kota Medan,2020,2020-2022,622206.886,63.221748,10.423875,5,True,True
+sumaterautara__kotatebingtinggi,Sumatera Utara,Kota Tebing Tinggi,2020,2020-2022,44726.0415,92.173472,22.13114,4,False,True
+sumaterabarat__kabpesisirselatan,Sumatera Barat,Kab. Pesisir Selatan,2020,2020-2022,56034.435,38.467766,14.060106,5,True,True
+sumaterabarat__kabsijunjung,Sumatera Barat,Kab. Sijunjung,2020,2020-2022,34989.6665,29.471629,13.777065,4,False,True
+sumaterabarat__kabtanahdatar,Sumatera Barat,Kab. Tanah Datar,2020,2020-2022,43959.1583,51.68619,16.941093,5,True,True
+sumaterabarat__kabagam,Sumatera Barat,Kab. Agam,2020,2020-2022,72213.644,25.871523,2.288934,5,True,True
+sumaterabarat__kablimapuluhkota,Sumatera Barat,Kab. Lima Puluh Kota,2020,2020-2022,56536.456,12.220673,0.044636,5,True,True
+sumaterabarat__kabdharmasraya,Sumatera Barat,Kab. Dharmasraya,2020,2020-2022,35605.5576,70.662441,2.719497,5,True,True
+sumaterabarat__kotasolok,Sumatera Barat,Kota Solok,2020,2020-2022,18505.865,97.372107,8.25207,5,True,True
+sumaterabarat__kotasawahlunto,Sumatera Barat,Kota Sawahlunto,2020,2020-2022,6852.8166,96.591313,14.703436,5,True,True
+sumaterabarat__kotapadangpanjang,Sumatera Barat,Kota Padang Panjang,2020,2020-2022,17019.512,99.37096,2.587216,5,True,True
+sumaterabarat__kotabukittinggi,Sumatera Barat,Kota Bukittinggi,2020,2020-2022,45368.405,93.380808,3.04249,4,False,True
+sumaterabarat__kotapayakumbuh,Sumatera Barat,Kota Payakumbuh,2020,2020-2022,35679.042,94.46538,14.554641,5,True,True
+riau__kabkuantansingingi,Riau,Kab. Kuantan Singingi,2020,2020-2022,48784.73,2.646966,1.617464,4,False,True
+riau__kotapekanbaru,Riau,Kota Pekanbaru,2020,2020-2022,400461.5385,72.902735,0.22892,5,True,True
+riau__kotadumai,Riau,Kota Dumai,2020,2020-2022,58368.4275,3.045824,0.0,5,True,True
+jambi__kabbungo,Jambi,Kab. Bungo,2020,2020-2022,55610.378,71.920775,25.827247,5,True,True
+jambi__kotasungaipenuh,Jambi,Kota Sungai Penuh,2020,2020-2022,17916.39,66.210325,0.0,4,False,True
+sumateraselatan__kabogankomeringulu,Sumatera Selatan,Kab. Ogan Komering Ulu,2020,2020-2022,54329.958,59.027238,20.890805,4,False,True
+sumateraselatan__kabmuaraenim,Sumatera Selatan,Kab. Muara Enim,2020,2020-2022,148345.855,46.572783,9.733216,5,True,True
+sumateraselatan__kabmusibanyuasin,Sumatera Selatan,Kab. Musi Banyuasin,2020,2020-2022,94593.692,42.681921,11.071044,5,True,True
+sumateraselatan__kabogankomeringulutimur,Sumatera Selatan,Kab. Ogan Komering Ulu Timur,2020,2020-2022,176275.8375,23.039,0.939606,5,True,True
+sumateraselatan__kotaprabumulih,Sumatera Selatan,Kota Prabumulih,2020,2020-2022,34479.54,88.521039,15.916777,5,True,True
+bengkulu__kablebong,Bengkulu,Kab. Lebong,2020,2020-2022,15726.974,27.571738,0.0,4,False,True
+lampung__kotabandarlampung,Lampung,Kota Bandar Lampung,2020,2020-2022,276649.1585,97.092981,0.000447,5,True,True
+kepulauanbangkabelitung__kabbangka,Kepulauan Bangka Belitung,Kab. Bangka,2020,2020-2022,46947.32,66.309828,4.600157,4,False,True
+kepulauanbangkabelitung__kabbelitung,Kepulauan Bangka Belitung,Kab. Belitung,2020,2020-2022,25910.912,39.044896,12.219688,5,True,True
+kepulauanbangkabelitung__kabbangkatengah,Kepulauan Bangka Belitung,Kab. Bangka Tengah,2020,2020-2022,29160.142,33.829658,0.756978,5,True,True
+kepulauanbangkabelitung__kabbelitungtimur,Kepulauan Bangka Belitung,Kab. Belitung Timur,2020,2020-2022,18421.988,65.675893,0.0,4,False,True
+kepulauanriau__kabbintan,Kepulauan Riau,Kab. Bintan,2020,2020-2022,19499.6505,95.390282,1.840925,5,True,True
+kepulauanriau__kabkarimun,Kepulauan Riau,Kab. Karimun,2020,2020-2022,64677.5255,97.478392,4.444017,5,True,True
+kepulauanriau__kabnatuna,Kepulauan Riau,Kab. Natuna,2020,2020-2022,11366.7424,43.253818,0.0,4,False,True
+kepulauanriau__kotatanjungpinang,Kepulauan Riau,Kota Tanjung Pinang,2020,2020-2022,54013.0468,75.550487,0.235064,5,True,True
+dkijakarta__kabadmkepseribu,DKI Jakarta,Kab. Adm. Kep. Seribu,2020,2020-2022,6329.2424,30.273397,20.212494,4,False,True
+dkijakarta__kotaadmjakartapusat,DKI Jakarta,Kota Adm. Jakarta Pusat,2020,2020-2022,308331.2856,98.079966,17.115035,5,True,True
+dkijakarta__kotaadmjakartautara,DKI Jakarta,Kota Adm. Jakarta Utara,2020,2020-2022,489481.0298,99.004148,5.258151,5,True,True
+dkijakarta__kotaadmjakartaselatan,DKI Jakarta,Kota Adm. Jakarta Selatan,2020,2020-2022,701164.63,97.626499,10.313699,5,True,True
+dkijakarta__kotaadmjakartatimur,DKI Jakarta,Kota Adm. Jakarta Timur,2020,2020-2022,829738.0291,97.924463,21.913235,5,True,True
+jawabarat__kabbandung,Jawa Barat,Kab. Bandung,2020,2020-2022,482291.8923,36.042007,12.625622,5,True,True
+jawabarat__kabcirebon,Jawa Barat,Kab. Cirebon,2020,2020-2022,448368.1758,14.117471,1.90289,4,False,True
+jawabarat__kabsumedang,Jawa Barat,Kab. Sumedang,2020,2020-2022,160816.2698,2.020007,2.020007,5,True,True
+jawabarat__kabbekasi,Jawa Barat,Kab. Bekasi,2020,2020-2022,693586.505,40.968566,0.0,4,False,True
+jawabarat__kotabogor,Jawa Barat,Kota Bogor,2020,2020-2022,245922.327,95.191545,1.500389,5,True,True
+jawabarat__kotasukabumi,Jawa Barat,Kota Sukabumi,2020,2020-2022,65424.0929,96.379744,7.978761,4,False,True
+jawabarat__kotabandung,Jawa Barat,Kota Bandung,2020,2020-2022,562034.59,96.044743,9.337249,5,True,True
+jawabarat__kotadepok,Jawa Barat,Kota Depok,2020,2020-2022,472854.2333,92.574396,16.555548,4,False,True
+jawabarat__kotacimahi,Jawa Barat,Kota Cimahi,2020,2020-2022,99782.3824,97.146028,13.093413,4,False,True
+jawabarat__kotatasikmalaya,Jawa Barat,Kota Tasikmalaya,2020,2020-2022,106688.5072,86.472374,10.672832,4,False,True
+jawabarat__kotabanjar,Jawa Barat,Kota Banjar,2020,2020-2022,30566.852,93.101061,16.065352,4,False,True
+jawatengah__kabcilacap,Jawa Tengah,Kab. Cilacap,2020,2020-2022,343019.1744,77.236203,45.078465,5,True,True
+jawatengah__kabpurworejo,Jawa Tengah,Kab. Purworejo,2020,2020-2022,105146.864,41.74566,25.449336,5,True,True
+jawatengah__kabwonosobo,Jawa Tengah,Kab. Wonosobo,2020,2020-2022,128352.104,40.94603,2.018251,5,True,True
+jawatengah__kabmagelang,Jawa Tengah,Kab. Magelang,2020,2020-2022,248530.325,15.199214,3.434976,4,False,True
+jawatengah__kabboyolali,Jawa Tengah,Kab. Boyolali,2020,2020-2022,105094.61,51.075528,24.266018,5,True,True
+jawatengah__kabsukoharjo,Jawa Tengah,Kab. Sukoharjo,2020,2020-2022,132863.504,65.991621,7.845612,5,True,True
+jawatengah__kabwonogiri,Jawa Tengah,Kab. Wonogiri,2020,2020-2022,159663.848,39.178853,27.998363,5,True,True
+jawatengah__kabsragen,Jawa Tengah,Kab. Sragen,2020,2020-2022,195023.442,68.685884,6.202334,5,True,True
+jawatengah__kabblora,Jawa Tengah,Kab. Blora,2020,2020-2022,135568.2489,43.828819,0.146744,4,False,True
+jawatengah__kabpati,Jawa Tengah,Kab. Pati,2020,2020-2022,239060.5825,43.378769,2.112457,5,True,True
+jawatengah__kabkudus,Jawa Tengah,Kab. Kudus,2020,2020-2022,160924.12,61.908401,31.791712,4,False,True
+jawatengah__kabjepara,Jawa Tengah,Kab. Jepara,2020,2020-2022,254418.3043,18.576397,2.856905,5,True,True
+jawatengah__kabsemarang,Jawa Tengah,Kab. Semarang,2020,2020-2022,194690.09,32.406001,0.159881,5,True,True
+jawatengah__kabtemanggung,Jawa Tengah,Kab. Temanggung,2020,2020-2022,181143.7969,22.164712,0.0,5,True,True
+jawatengah__kabkendal,Jawa Tengah,Kab. Kendal,2020,2020-2022,148701.73,27.542583,5.757466,4,False,True
+jawatengah__kabbatang,Jawa Tengah,Kab. Batang,2020,2020-2022,87788.121,99.762903,0.241686,4,False,True
+jawatengah__kabpemalang,Jawa Tengah,Kab. Pemalang,2020,2020-2022,142970.646,80.497832,3.602327,5,True,True
+jawatengah__kabtegal,Jawa Tengah,Kab. Tegal,2020,2020-2022,371778.3055,36.754302,0.018299,5,True,True
+jawatengah__kabbrebes,Jawa Tengah,Kab. Brebes,2020,2020-2022,361123.5175,27.948999,0.000739,5,True,True
+jawatengah__kotamagelang,Jawa Tengah,Kota Magelang,2020,2020-2022,32709.11,79.273071,5.810219,5,True,True
+jawatengah__kotasalatiga,Jawa Tengah,Kota Salatiga,2020,2020-2022,41620.0083,17.831341,17.831341,5,True,True
+jawatengah__kotasemarang,Jawa Tengah,Kota Semarang,2020,2020-2022,466010.7935,96.491461,4.128754,5,True,True
+daerahistimewayogyakarta__kabkulonprogo,Daerah Istimewa Yogyakarta,Kab. Kulon Progo,2020,2020-2022,63713.67,64.72956,36.029745,5,True,True
+daerahistimewayogyakarta__kabgunungkidul,Daerah Istimewa Yogyakarta,Kab. Gunungkidul,2020,2020-2022,131671.1585,34.934073,3.93676,4,False,True
+daerahistimewayogyakarta__kabsleman,Daerah Istimewa Yogyakarta,Kab. Sleman,2020,2020-2022,256210.071,44.097375,8.230449,5,True,True
+jawatimur__kabpacitan,Jawa Timur,Kab. Pacitan,2020,2020-2022,104308.0356,21.560808,10.015555,5,True,True
+jawatimur__kabponorogo,Jawa Timur,Kab. Ponorogo,2020,2020-2022,127432.45,95.616531,21.467276,5,True,True
+jawatimur__kabtrenggalek,Jawa Timur,Kab. Trenggalek,2020,2020-2022,109536.646,68.768036,7.438561,5,True,True
+jawatimur__kabblitar,Jawa Timur,Kab. Blitar,2020,2020-2022,154237.6704,42.554724,7.246822,5,True,True
+jawatimur__kablumajang,Jawa Timur,Kab. Lumajang,2020,2020-2022,183033.37,52.046023,9.890537,5,True,True
+jawatimur__kabsitubondo,Jawa Timur,Kab. Situbondo,2020,2020-2022,94665.7613,90.299826,18.864498,5,True,True
+jawatimur__kabjombang,Jawa Timur,Kab. Jombang,2020,2020-2022,192437.052,28.09409,2.370718,5,True,True
+jawatimur__kabnganjuk,Jawa Timur,Kab. Nganjuk,2020,2020-2022,154373.538,93.154876,13.341887,5,True,True
+jawatimur__kabmagetan,Jawa Timur,Kab. Magetan,2020,2020-2022,101944.5,35.464632,12.182269,5,True,True
+jawatimur__kabngawi,Jawa Timur,Kab. Ngawi,2020,2020-2022,133778.924,38.398566,4.099716,5,True,True
+jawatimur__kabtuban,Jawa Timur,Kab. Tuban,2020,2020-2022,179991.08,50.093282,9.231307,5,True,True
+jawatimur__kabgresik,Jawa Timur,Kab. Gresik,2020,2020-2022,119648.3688,50.621442,0.133917,4,False,True
+jawatimur__kabpamekasan,Jawa Timur,Kab. Pamekasan,2020,2020-2022,99350.1165,33.701051,20.963795,5,True,True
+jawatimur__kabsumenep,Jawa Timur,Kab. Sumenep,2020,2020-2022,132788.73,11.6307,0.000271,5,True,True
+jawatimur__kotakediri,Jawa Timur,Kota Kediri,2020,2020-2022,55091.0925,94.645305,3.345343,5,True,True
+jawatimur__kotablitar,Jawa Timur,Kota Blitar,2020,2020-2022,27219.6925,92.098906,16.107723,5,True,True
+jawatimur__kotamalang,Jawa Timur,Kota Malang,2020,2020-2022,247389.189,97.557475,24.716879,5,True,True
+jawatimur__kotaprobolinggo,Jawa Timur,Kota Probolinggo,2020,2020-2022,34949.48,86.666319,7.604639,5,True,True
+jawatimur__kotapasuruan,Jawa Timur,Kota Pasuruan,2020,2020-2022,48394.7295,94.294382,27.195739,5,True,True
+jawatimur__kotamojokerto,Jawa Timur,Kota Mojokerto,2020,2020-2022,23790.335,91.93461,5.435423,4,False,True
+jawatimur__kotamadiun,Jawa Timur,Kota Madiun,2020,2020-2022,43133.5465,96.999532,10.173726,5,True,True
+jawatimur__kotasurabaya,Jawa Timur,Kota Surabaya,2020,2020-2022,811255.097,96.451947,14.029876,5,True,True
+banten__kablebak,Banten,Kab. Lebak,2020,2020-2022,187706.214,34.56875,3.779614,4,False,True
+banten__kabserang,Banten,Kab. Serang,2020,2020-2022,414581.965,7.920173,0.013257,5,True,True
+banten__kotacilegon,Banten,Kota Cilegon,2020,2020-2022,136458.0,71.1073,0.224685,5,True,True
+banten__kotaserang,Banten,Kota Serang,2020,2020-2022,190440.064,75.590549,1.614591,4,False,True
+banten__kotatangerangselatan,Banten,Kota Tangerang Selatan,2020,2020-2022,390753.8671,69.066984,11.611366,5,True,True
+bali__kabjembrana,Bali,Kab. Jembrana,2020,2020-2022,60115.3175,35.293798,15.864474,5,True,True
+bali__kabtabanan,Bali,Kab. Tabanan,2020,2020-2022,84247.475,44.923354,0.739265,4,False,True
+bali__kabbadung,Bali,Kab. Badung,2020,2020-2022,102654.1586,65.607895,12.735708,5,True,True
+bali__kabgianyar,Bali,Kab. Gianyar,2020,2020-2022,160182.075,83.199565,11.59644,5,True,True
+bali__kabbangli,Bali,Kab. Bangli,2020,2020-2022,39777.408,68.94605,6.749395,5,True,True
+bali__kabkarangasem,Bali,Kab. Karangasem,2020,2020-2022,91067.5,52.506416,3.736235,4,False,True
+bali__kabbuleleng,Bali,Kab. Buleleng,2020,2020-2022,124791.8575,50.467446,5.741851,5,True,True
+bali__kotadenpasar,Bali,Kota Denpasar,2020,2020-2022,242088.5495,54.677673,0.080512,5,True,True
+nusatenggarabarat__kablomboktimur,Nusa Tenggara Barat,Kab. Lombok Timur,2020,2020-2022,176454.724,34.824213,0.437787,4,False,True
+nusatenggaratimur__kotakupang,Nusa Tenggara Timur,Kota Kupang,2020,2020-2022,79382.39,66.900518,1.095707,5,True,True
+kalimantanbarat__kabsambas,Kalimantan Barat,Kab. Sambas,2020,2020-2022,100182.28,94.022922,3.121482,5,True,True
+kalimantanbarat__kabmempawah,Kalimantan Barat,Kab. Mempawah,2020,2020-2022,26248.4969,29.949221,0.004115,5,True,True
+kalimantanbarat__kabsanggau,Kalimantan Barat,Kab. Sanggau,2020,2020-2022,87137.3625,15.738536,0.0,5,True,True
+kalimantanbarat__kabmelawi,Kalimantan Barat,Kab. Melawi,2020,2020-2022,34184.586,38.053992,0.0,4,False,True
+kalimantanbarat__kotapontianak,Kalimantan Barat,Kota Pontianak,2020,2020-2022,140823.35,86.220369,7.985764,5,True,True
+kalimantanbarat__kotasingkawang,Kalimantan Barat,Kota Singkawang,2020,2020-2022,41331.6875,40.665112,3.469837,5,True,True
+kalimantantengah__kabkotawaringinbarat,Kalimantan Tengah,Kab. Kotawaringin Barat,2020,2020-2022,45685.006,50.995444,3.530668,4,False,True
+kalimantantengah__kabkapuas,Kalimantan Tengah,Kab. Kapuas,2020,2020-2022,75850.285,11.546566,1.280323,5,True,True
+kalimantantengah__kabbaritoutara,Kalimantan Tengah,Kab. Barito Utara,2020,2020-2022,19084.098,92.863607,5.479095,4,False,True
+kalimantantengah__kabpulangpisau,Kalimantan Tengah,Kab. Pulang Pisau,2020,2020-2022,23199.035,0.000414,0.0,5,True,True
+kalimantantengah__kabbaritotimur,Kalimantan Tengah,Kab. Barito Timur,2020,2020-2022,16531.434,28.780171,0.0,5,True,True
+kalimantantengah__kotapalangkaraya,Kalimantan Tengah,Kota Palangkaraya,2020,2020-2022,52570.7675,97.487545,19.503815,5,True,True
+kalimantanselatan__kabbaritokuala,Kalimantan Selatan,Kab. Barito Kuala,2020,2020-2022,33981.4635,72.466758,21.964852,5,True,True
+kalimantanselatan__kabtapin,Kalimantan Selatan,Kab. Tapin,2020,2020-2022,28035.942,71.863348,16.251723,5,True,True
+kalimantanselatan__kabhulusungaiselatan,Kalimantan Selatan,Kab. Hulu Sungai Selatan,2020,2020-2022,34374.094,71.99049,8.011083,5,True,True
+kalimantanselatan__kabhulusungaitengah,Kalimantan Selatan,Kab. Hulu Sungai Tengah,2020,2020-2022,39840.626,75.459825,30.568462,5,True,True
+kalimantanselatan__kabhulusungaiutara,Kalimantan Selatan,Kab. Hulu Sungai Utara,2020,2020-2022,35280.754,98.99605,13.421848,5,True,True
+kalimantanselatan__kabtabalong,Kalimantan Selatan,Kab. Tabalong,2020,2020-2022,36123.174,60.687995,5.215293,5,True,True
+kalimantanselatan__kabbalangan,Kalimantan Selatan,Kab. Balangan,2020,2020-2022,20733.5659,68.480746,14.523554,5,True,True
+kalimantanselatan__kotabanjarmasin,Kalimantan Selatan,Kota Banjarmasin,2020,2020-2022,181041.168,99.991287,0.0,5,True,True
+kalimantanselatan__kotabanjarbaru,Kalimantan Selatan,Kota Banjarbaru,2020,2020-2022,53699.7636,99.404198,15.074595,5,True,True
+kalimantantimur__kabpaser,Kalimantan Timur,Kab. Paser,2020,2020-2022,39628.926,73.377764,3.557063,5,True,True
+kalimantantimur__kabkutaikartanegara,Kalimantan Timur,Kab. Kutai Kartanegara,2020,2020-2022,77215.896,30.759855,0.0,5,True,True
+kalimantantimur__kabpenajampaserutara,Kalimantan Timur,Kab. Penajam Paser Utara,2020,2020-2022,39889.9375,59.308579,25.127332,5,True,True
+kalimantantimur__kotabalikpapan,Kalimantan Timur,Kota Balikpapan,2020,2020-2022,175865.249,22.323002,16.155802,5,True,True
+kalimantantimur__kotasamarinda,Kalimantan Timur,Kota Samarinda,2020,2020-2022,226578.933,87.317822,11.094741,5,True,True
+kalimantantimur__kotabontang,Kalimantan Timur,Kota Bontang,2020,2020-2022,37769.8496,96.865886,17.193551,5,True,True
+kalimantanutara__kabnunukan,Kalimantan Utara,Kab. Nunukan,2020,2020-2022,16794.78,71.173551,27.037164,5,True,True
+sulawesiutara__kabminahasa,Sulawesi Utara,Kab. Minahasa,2020,2020-2022,62700.43,61.193838,0.0,4,False,True
+sulawesiutara__kabkepulauansangihe,Sulawesi Utara,Kab. Kepulauan Sangihe,2020,2020-2022,25415.315,58.018953,0.0,5,True,True
+sulawesiutara__kabminahasaselatan,Sulawesi Utara,Kab. Minahasa Selatan,2020,2020-2022,34523.598,37.345753,0.165445,5,True,True
+sulawesiutara__kabminahasautara,Sulawesi Utara,Kab. Minahasa Utara,2020,2020-2022,37904.52,61.040851,0.040175,4,False,True
+sulawesiutara__kabkepsiautagulandangbiaro,Sulawesi Utara,Kab. Kep. Siau Tagulandang Biaro,2020,2020-2022,13106.6025,22.278848,0.0,4,False,True
+sulawesiutara__kabbolaangmongondowselatan,Sulawesi Utara,Kab. Bolaang Mongondow Selatan,2020,2020-2022,12736.8575,28.65699,0.0,5,True,True
+sulawesiutara__kotabitung,Sulawesi Utara,Kota Bitung,2020,2020-2022,49304.346,70.151775,0.046565,5,True,True
+sulawesiutara__kotatomohon,Sulawesi Utara,Kota Tomohon,2020,2020-2022,25699.9785,87.217054,0.0,4,False,True
+sulawesiutara__kotakotamobagu,Sulawesi Utara,Kota Kotamobagu,2020,2020-2022,31553.739,81.355623,4.502965,5,True,True
+sulawesitengah__kabdonggala,Sulawesi Tengah,Kab. Donggala,2020,2020-2022,44400.06,10.452661,2.297357,4,False,True
+sulawesitengah__kabparigimoutong,Sulawesi Tengah,Kab. Parigi Moutong,2020,2020-2022,80302.7375,6.372374,0.339988,5,True,True
+sulawesitengah__kotapalu,Sulawesi Tengah,Kota Palu,2020,2020-2022,72298.835,89.559718,0.505859,5,True,True
+sulawesiselatan__kabkepulauanselayar,Sulawesi Selatan,Kab. Kepulauan Selayar,2020,2020-2022,25015.4575,25.176253,5.035012,5,True,True
+sulawesiselatan__kabbulukumba,Sulawesi Selatan,Kab. Bulukumba,2020,2020-2022,62768.758,19.645106,2.973685,5,True,True
+sulawesiselatan__kabbantaeng,Sulawesi Selatan,Kab. Bantaeng,2020,2020-2022,29362.79,51.717013,21.983163,5,True,True
+sulawesiselatan__kabbone,Sulawesi Selatan,Kab. Bone,2020,2020-2022,139714.8825,32.863993,3.010591,5,True,True
+sulawesiselatan__kabmaros,Sulawesi Selatan,Kab. Maros,2020,2020-2022,56583.906,63.58692,5.162024,5,True,True
+sulawesiselatan__kabsoppeng,Sulawesi Selatan,Kab. Soppeng,2020,2020-2022,34951.086,77.494475,9.62574,5,True,True
+sulawesiselatan__kabwajo,Sulawesi Selatan,Kab. Wajo,2020,2020-2022,58080.844,0.632815,0.084901,4,False,True
+sulawesiselatan__kabsidenrengrappang,Sulawesi Selatan,Kab. Sidenreng Rappang,2020,2020-2022,48328.336,67.826877,18.311736,5,True,True
+sulawesiselatan__kabenrekang,Sulawesi Selatan,Kab. Enrekang,2020,2020-2022,41386.62,38.313481,25.521181,5,True,True
+sulawesiselatan__kabluwutimur,Sulawesi Selatan,Kab. Luwu Timur,2020,2020-2022,43752.258,64.669794,6.305057,5,True,True
+sulawesiselatan__kotamakassar,Sulawesi Selatan,Kota Makassar,2020,2020-2022,363800.5735,71.533945,0.712215,5,True,True
+sulawesiselatan__kotaparepare,Sulawesi Selatan,Kota Parepare,2020,2020-2022,27286.67,84.395727,0.0,5,True,True
+sulawesiselatan__kotapalopo,Sulawesi Selatan,Kota Palopo,2020,2020-2022,38823.955,52.634285,1.829355,5,True,True
+malukuutara__kotatidorekepulauan,Maluku Utara,Kota Tidore Kepulauan,2020,2020-2022,16753.208,64.245201,9.528017,4,False,True
+papua__kabbiaknumfor,Papua,Kab. Biak Numfor,2020,2020-2022,21308.992,97.000571,18.339001,4,False,True
+papua__kabkeerom,Papua,Kab. Keerom,2020,2020-2022,9305.164,32.474818,0.0,5,True,True
+papua__kotajayapura,Papua,Kota Jayapura,2020,2020-2022,92442.309,78.545418,4.42479,5,True,True
+papuabarat__kabmanokwari,Papua Barat,Kab. Manokwari,2020,2020-2022,57182.95,68.763943,0.025182,5,True,True
+papuaselatan__kabasmat,Papua Selatan,Kab. Asmat,2020,2020-2022,16075.33,17.029199,0.0,5,True,True
+aceh__kabacehselatan,Aceh,Kab. Aceh Selatan,2021,2020-2022,34527.102,37.10301,0.0,4,False,True
+aceh__kabgayolues,Aceh,Kab. Gayo Lues,2021,2020-2022,14757.242,65.627305,8.656767,4,False,True
+aceh__kotabandaaceh,Aceh,Kota Banda Aceh,2021,2020-2022,90765.864,97.833815,15.249026,5,True,True
+aceh__kotasabang,Aceh,Kota Sabang,2021,2020-2022,6141.636,95.587888,0.0,5,True,True
+aceh__kotalangsa,Aceh,Kota Langsa,2021,2020-2022,33883.315,83.144405,1.690812,5,True,True
+aceh__kotasubulussalam,Aceh,Kota Subulussalam,2021,2020-2022,16529.2075,88.328494,0.0,4,False,True
+sumaterautara__kablangkat,Sumatera Utara,Kab. Langkat,2021,2020-2022,189685.755,17.257522,1.478794,5,True,True
+sumaterautara__kabdeliserdang,Sumatera Utara,Kab. Deli Serdang,2021,2020-2022,408129.86,48.488535,10.288181,5,True,True
+sumaterautara__kabsimalungun,Sumatera Utara,Kab. Simalungun,2021,2020-2022,189456.9,64.67861,0.023273,4,False,True
+sumaterautara__kabtoba,Sumatera Utara,Kab. Toba,2021,2020-2022,39509.0574,34.949976,0.349712,4,False,True
+sumaterautara__kotamedan,Sumatera Utara,Kota Medan,2021,2020-2022,645012.5605,61.067143,8.87381,5,True,True
+sumaterautara__kotatebingtinggi,Sumatera Utara,Kota Tebing Tinggi,2021,2020-2022,45077.6095,94.076968,23.476523,4,False,True
+sumaterabarat__kabpesisirselatan,Sumatera Barat,Kab. Pesisir Selatan,2021,2020-2022,55233.771,41.11029,15.993101,5,True,True
+sumaterabarat__kabtanahdatar,Sumatera Barat,Kab. Tanah Datar,2021,2020-2022,46806.83,51.577597,16.58332,5,True,True
+sumaterabarat__kabagam,Sumatera Barat,Kab. Agam,2021,2020-2022,78412.95,26.201366,2.353227,5,True,True
+sumaterabarat__kablimapuluhkota,Sumatera Barat,Kab. Lima Puluh Kota,2021,2020-2022,56295.41,30.115045,11.158633,5,True,True
+sumaterabarat__kabpasaman,Sumatera Barat,Kab. Pasaman,2021,2020-2022,44253.038,33.872039,3.60587,4,False,True
+sumaterabarat__kabdharmasraya,Sumatera Barat,Kab. Dharmasraya,2021,2020-2022,37411.6211,90.058637,4.423226,5,True,True
+sumaterabarat__kabsolokselatan,Sumatera Barat,Kab. Solok Selatan,2021,2020-2022,26988.1,19.054774,0.0,4,False,True
+sumaterabarat__kotasolok,Sumatera Barat,Kota Solok,2021,2020-2022,19663.0245,99.642838,14.51544,5,True,True
+sumaterabarat__kotasawahlunto,Sumatera Barat,Kota Sawahlunto,2021,2020-2022,6843.5164,95.213818,14.536745,5,True,True
+sumaterabarat__kotapadangpanjang,Sumatera Barat,Kota Padang Panjang,2021,2020-2022,17519.416,96.989923,2.435735,5,True,True
+sumaterabarat__kotapayakumbuh,Sumatera Barat,Kota Payakumbuh,2021,2020-2022,36063.0585,99.593416,14.399898,5,True,True
+riau__kabsiak,Riau,Kab. Siak,2021,2020-2022,69739.82,77.347846,8.120991,4,False,True
+riau__kotapekanbaru,Riau,Kota Pekanbaru,2021,2020-2022,353133.8865,81.052385,17.966149,5,True,True
+riau__kotadumai,Riau,Kota Dumai,2021,2020-2022,59029.99,241.615688,155.509937,5,True,True
+jambi__kabbungo,Jambi,Kab. Bungo,2021,2020-2022,56722.46,71.601532,28.653631,5,True,True
+jambi__kotajambi,Jambi,Kota Jambi,2021,2020-2022,158106.977,97.272528,7.073151,4,False,True
+sumateraselatan__kabmuaraenim,Sumatera Selatan,Kab. Muara Enim,2021,2020-2022,84833.738,54.384338,19.782723,5,True,True
+sumateraselatan__kablahat,Sumatera Selatan,Kab. Lahat,2021,2020-2022,112361.746,28.983265,4.295148,4,False,True
+sumateraselatan__kabmusibanyuasin,Sumatera Selatan,Kab. Musi Banyuasin,2021,2020-2022,90842.076,42.431045,14.659977,5,True,True
+sumateraselatan__kabogankomeringulutimur,Sumatera Selatan,Kab. Ogan Komering Ulu Timur,2021,2020-2022,102228.324,43.271863,1.95913,5,True,True
+sumateraselatan__kotaprabumulih,Sumatera Selatan,Kota Prabumulih,2021,2020-2022,35426.54,88.977148,20.985266,5,True,True
+bengkulu__kabseluma,Bengkulu,Kab. Seluma,2021,2020-2022,38966.1225,3.981022,0.0,4,False,True
+lampung__kabtanggamus,Lampung,Kab. Tanggamus,2021,2020-2022,89783.284,12.266628,0.0,4,False,True
+lampung__kabwaykanan,Lampung,Kab. Way Kanan,2021,2020-2022,70036.492,6.959738,1.07748,4,False,True
+lampung__kabpringsewu,Lampung,Kab. Pringsewu,2021,2020-2022,59396.158,18.600276,2.115607,4,False,True
+lampung__kotabandarlampung,Lampung,Kota Bandar Lampung,2021,2020-2022,281129.1503,74.161845,9.425887,5,True,True
+kepulauanbangkabelitung__kabbangka,Kepulauan Bangka Belitung,Kab. Bangka,2021,2020-2022,47634.69,66.496728,4.626494,4,False,True
+kepulauanbangkabelitung__kabbelitung,Kepulauan Bangka Belitung,Kab. Belitung,2021,2020-2022,26533.31,44.094589,17.082842,5,True,True
+kepulauanbangkabelitung__kabbangkaselatan,Kepulauan Bangka Belitung,Kab. Bangka Selatan,2021,2020-2022,29247.45,62.64755,8.337521,4,False,True
+kepulauanbangkabelitung__kabbangkatengah,Kepulauan Bangka Belitung,Kab. Bangka Tengah,2021,2020-2022,29627.05,35.866147,1.105337,5,True,True
+kepulauanriau__kabbintan,Kepulauan Riau,Kab. Bintan,2021,2020-2022,20326.4193,97.640086,4.43685,5,True,True
+kepulauanriau__kabkarimun,Kepulauan Riau,Kab. Karimun,2021,2020-2022,66289.986,60.674242,11.693478,5,True,True
+kepulauanriau__kotatanjungpinang,Kepulauan Riau,Kota Tanjung Pinang,2021,2020-2022,55366.3208,79.678815,22.264194,5,True,True
+dkijakarta__kabadmkepseribu,DKI Jakarta,Kab. Adm. Kep. Seribu,2021,2020-2022,6429.4787,29.402022,26.794854,4,False,True
+dkijakarta__kotaadmjakartapusat,DKI Jakarta,Kota Adm. Jakarta Pusat,2021,2020-2022,309298.1845,99.759836,19.097609,5,True,True
+dkijakarta__kotaadmjakartautara,DKI Jakarta,Kota Adm. Jakarta Utara,2021,2020-2022,494454.8609,98.583321,7.263205,5,True,True
+dkijakarta__kotaadmjakartaselatan,DKI Jakarta,Kota Adm. Jakarta Selatan,2021,2020-2022,707201.35,99.619116,17.973214,5,True,True
+dkijakarta__kotaadmjakartatimur,DKI Jakarta,Kota Adm. Jakarta Timur,2021,2020-2022,836961.3671,24.33337,24.158408,5,True,True
+jawabarat__kabbandung,Jawa Barat,Kab. Bandung,2021,2020-2022,462939.1725,62.40052,28.270646,5,True,True
+jawabarat__kabgarut,Jawa Barat,Kab. Garut,2021,2020-2022,408821.7905,27.249331,7.306746,4,False,True
+jawabarat__kabciamis,Jawa Barat,Kab. Ciamis,2021,2020-2022,208818.252,76.200406,47.139072,4,False,True
+jawabarat__kabcirebon,Jawa Barat,Kab. Cirebon,2021,2020-2022,451549.5957,16.443253,1.889704,4,False,True
+jawabarat__kabsumedang,Jawa Barat,Kab. Sumedang,2021,2020-2022,161462.8892,4.0069,4.0069,5,True,True
+jawabarat__kabindramayu,Jawa Barat,Kab. Indramayu,2021,2020-2022,402455.2506,60.507076,3.632798,4,False,True
+jawabarat__kotabogor,Jawa Barat,Kota Bogor,2021,2020-2022,245922.327,96.042414,1.449069,5,True,True
+jawabarat__kotasukabumi,Jawa Barat,Kota Sukabumi,2021,2020-2022,65795.6483,98.307331,4.954304,4,False,True
+jawabarat__kotabandung,Jawa Barat,Kota Bandung,2021,2020-2022,581280.0273,89.296936,8.940108,5,True,True
+jawabarat__kotacirebon,Jawa Barat,Kota Cirebon,2021,2020-2022,74631.55,81.051969,0.031744,4,False,True
+jawabarat__kotabekasi,Jawa Barat,Kota Bekasi,2021,2020-2022,867236.7515,50.95851,0.033176,4,False,True
+jawabarat__kotadepok,Jawa Barat,Kota Depok,2021,2020-2022,479660.7533,96.558323,19.121312,4,False,True
+jawabarat__kotacimahi,Jawa Barat,Kota Cimahi,2021,2020-2022,100289.4221,93.998085,16.82647,4,False,True
+jawatengah__kabcilacap,Jawa Tengah,Kab. Cilacap,2021,2020-2022,344409.036,78.553221,42.547544,5,True,True
+jawatengah__kabpurworejo,Jawa Tengah,Kab. Purworejo,2021,2020-2022,105420.176,44.916097,26.554689,5,True,True
+jawatengah__kabwonosobo,Jawa Tengah,Kab. Wonosobo,2021,2020-2022,132496.46,48.885107,3.11068,5,True,True
+jawatengah__kabmagelang,Jawa Tengah,Kab. Magelang,2021,2020-2022,248800.425,16.697668,6.576564,4,False,True
+jawatengah__kabboyolali,Jawa Tengah,Kab. Boyolali,2021,2020-2022,106159.34,54.671225,25.575999,5,True,True
+jawatengah__kabklaten,Jawa Tengah,Kab. Klaten,2021,2020-2022,215458.83,42.305526,12.100533,4,False,True
+jawatengah__kabsukoharjo,Jawa Tengah,Kab. Sukoharjo,2021,2020-2022,131200.564,65.762016,11.809041,5,True,True
+jawatengah__kabwonogiri,Jawa Tengah,Kab. Wonogiri,2021,2020-2022,160369.612,40.015923,28.738359,5,True,True
+jawatengah__kabkaranganyar,Jawa Tengah,Kab. Karanganyar,2021,2020-2022,132071.892,24.000232,0.005352,4,False,True
+jawatengah__kabsragen,Jawa Tengah,Kab. Sragen,2021,2020-2022,213952.269,71.191878,20.473282,5,True,True
+jawatengah__kabblora,Jawa Tengah,Kab. Blora,2021,2020-2022,82801.5757,98.287598,3.276363,4,False,True
+jawatengah__kabrembang,Jawa Tengah,Kab. Rembang,2021,2020-2022,89666.3599,31.132742,15.940848,4,False,True
+jawatengah__kabpati,Jawa Tengah,Kab. Pati,2021,2020-2022,241664.31,43.218502,2.085176,5,True,True
+jawatengah__kabjepara,Jawa Tengah,Kab. Jepara,2021,2020-2022,146028.4007,51.767064,5.83012,5,True,True
+jawatengah__kabdemak,Jawa Tengah,Kab. Demak,2021,2020-2022,263666.364,49.190612,6.002434,4,False,True
+jawatengah__kabsemarang,Jawa Tengah,Kab. Semarang,2021,2020-2022,192189.0,49.16654,5.284268,5,True,True
+jawatengah__kabtemanggung,Jawa Tengah,Kab. Temanggung,2021,2020-2022,182562.9625,31.999123,1.061687,5,True,True
+jawatengah__kabbatang,Jawa Tengah,Kab. Batang,2021,2020-2022,118317.378,32.366906,0.000758,4,False,True
+jawatengah__kabpekalongan,Jawa Tengah,Kab. Pekalongan,2021,2020-2022,141447.866,45.625426,3.434071,4,False,True
+jawatengah__kabpemalang,Jawa Tengah,Kab. Pemalang,2021,2020-2022,214837.394,80.334869,12.251796,5,True,True
+jawatengah__kabtegal,Jawa Tengah,Kab. Tegal,2021,2020-2022,244819.4868,80.942657,11.588816,5,True,True
+jawatengah__kabbrebes,Jawa Tengah,Kab. Brebes,2021,2020-2022,358865.2625,17.706436,0.0,5,True,True
+jawatengah__kotamagelang,Jawa Tengah,Kota Magelang,2021,2020-2022,29447.9314,86.999537,8.193032,5,True,True
+jawatengah__kotasalatiga,Jawa Tengah,Kota Salatiga,2021,2020-2022,40969.2425,89.75494,17.729438,5,True,True
+jawatengah__kotasemarang,Jawa Tengah,Kota Semarang,2021,2020-2022,430749.7495,97.892124,5.990219,5,True,True
+daerahistimewayogyakarta__kabkulonprogo,Daerah Istimewa Yogyakarta,Kab. Kulon Progo,2021,2020-2022,64654.348,42.188632,27.049907,5,True,True
+daerahistimewayogyakarta__kabsleman,Daerah Istimewa Yogyakarta,Kab. Sleman,2021,2020-2022,268481.59,53.208428,2.212028,5,True,True
+daerahistimewayogyakarta__kotayogyakarta,Daerah Istimewa Yogyakarta,Kota Yogyakarta,2021,2020-2022,119501.69,99.428218,12.657565,4,False,True
+jawatimur__kabpacitan,Jawa Timur,Kab. Pacitan,2021,2020-2022,104654.8331,23.046206,11.539779,5,True,True
+jawatimur__kabponorogo,Jawa Timur,Kab. Ponorogo,2021,2020-2022,141540.576,80.005394,20.355829,5,True,True
+jawatimur__kabtrenggalek,Jawa Timur,Kab. Trenggalek,2021,2020-2022,107293.648,70.785912,7.153767,5,True,True
+jawatimur__kabtulungagung,Jawa Timur,Kab. Tulungagung,2021,2020-2022,200127.675,42.195771,21.947097,4,False,True
+jawatimur__kabblitar,Jawa Timur,Kab. Blitar,2021,2020-2022,149623.8332,74.920587,2.502627,5,True,True
+jawatimur__kabkediri,Jawa Timur,Kab. Kediri,2021,2020-2022,194845.76,25.440043,6.145481,4,False,True
+jawatimur__kablumajang,Jawa Timur,Kab. Lumajang,2021,2020-2022,183048.96,54.27204,10.384297,5,True,True
+jawatimur__kabbanyuwangi,Jawa Timur,Kab. Banyuwangi,2021,2020-2022,457297.2215,49.360906,15.449252,4,False,True
+jawatimur__kabsitubondo,Jawa Timur,Kab. Situbondo,2021,2020-2022,93865.59,79.367731,14.62314,5,True,True
+jawatimur__kabjombang,Jawa Timur,Kab. Jombang,2021,2020-2022,193583.444,36.530904,13.347607,5,True,True
+jawatimur__kabnganjuk,Jawa Timur,Kab. Nganjuk,2021,2020-2022,162013.718,50.342559,31.117686,5,True,True
+jawatimur__kabmagetan,Jawa Timur,Kab. Magetan,2021,2020-2022,97938.552,31.763412,14.9629,5,True,True
+jawatimur__kabngawi,Jawa Timur,Kab. Ngawi,2021,2020-2022,130204.03,43.400207,9.019371,5,True,True
+jawatimur__kabbojonegoro,Jawa Timur,Kab. Bojonegoro,2021,2020-2022,195823.814,30.514036,8.930833,4,False,True
+jawatimur__kabtuban,Jawa Timur,Kab. Tuban,2021,2020-2022,183655.2396,53.003061,12.807457,5,True,True
+jawatimur__kablamongan,Jawa Timur,Kab. Lamongan,2021,2020-2022,81008.1,42.130034,12.294234,4,False,True
+jawatimur__kabpamekasan,Jawa Timur,Kab. Pamekasan,2021,2020-2022,100957.248,50.166962,27.407121,5,True,True
+jawatimur__kabsumenep,Jawa Timur,Kab. Sumenep,2021,2020-2022,134116.61,14.696182,5.031524,5,True,True
+jawatimur__kotakediri,Jawa Timur,Kota Kediri,2021,2020-2022,61812.1295,94.97092,5.419847,5,True,True
+jawatimur__kotablitar,Jawa Timur,Kota Blitar,2021,2020-2022,27442.525,97.686573,18.489081,5,True,True
+jawatimur__kotamalang,Jawa Timur,Kota Malang,2021,2020-2022,247388.97,98.054884,26.342916,5,True,True
+jawatimur__kotaprobolinggo,Jawa Timur,Kota Probolinggo,2021,2020-2022,35247.76,85.342085,9.204055,5,True,True
+jawatimur__kotapasuruan,Jawa Timur,Kota Pasuruan,2021,2020-2022,49349.4235,98.701764,26.322194,5,True,True
+jawatimur__kotamadiun,Jawa Timur,Kota Madiun,2021,2020-2022,43695.245,98.026767,11.078942,5,True,True
+jawatimur__kotasurabaya,Jawa Timur,Kota Surabaya,2021,2020-2022,650614.617,98.777792,6.357141,5,True,True
+jawatimur__kotabatu,Jawa Timur,Kota Batu,2021,2020-2022,41762.47,97.29795,11.423623,4,False,True
+banten__kabserang,Banten,Kab. Serang,2021,2020-2022,424801.965,8.385361,0.014802,5,True,True
+banten__kotacilegon,Banten,Kota Cilegon,2021,2020-2022,79368.52,75.439973,0.594493,5,True,True
+banten__kotatangerangselatan,Banten,Kota Tangerang Selatan,2021,2020-2022,291659.2725,87.57267,18.17801,5,True,True
+bali__kabjembrana,Bali,Kab. Jembrana,2021,2020-2022,59395.72,52.247899,19.046214,5,True,True
+bali__kabtabanan,Bali,Kab. Tabanan,2021,2020-2022,84247.475,85.582896,12.364085,4,False,True
+bali__kabbadung,Bali,Kab. Badung,2021,2020-2022,116731.2377,92.595939,11.965037,5,True,True
+bali__kabgianyar,Bali,Kab. Gianyar,2021,2020-2022,141337.125,87.848354,14.090203,5,True,True
+bali__kabbangli,Bali,Kab. Bangli,2021,2020-2022,40479.96,71.542213,9.988309,5,True,True
+bali__kabbuleleng,Bali,Kab. Buleleng,2021,2020-2022,123771.5,65.393777,21.400489,5,True,True
+bali__kotadenpasar,Bali,Kota Denpasar,2021,2020-2022,349519.4448,93.231063,0.0,5,True,True
+nusatenggarabarat__kablomboktimur,Nusa Tenggara Barat,Kab. Lombok Timur,2021,2020-2022,176454.724,37.65879,1.047334,4,False,True
+nusatenggarabarat__kabsumbawa,Nusa Tenggara Barat,Kab. Sumbawa,2021,2020-2022,94704.1775,33.846728,0.558809,4,False,True
+nusatenggaratimur__kabmanggaraibarat,Nusa Tenggara Timur,Kab. Manggarai Barat,2021,2020-2022,29995.8387,21.626147,2.15678,4,False,True
+nusatenggaratimur__kotakupang,Nusa Tenggara Timur,Kota Kupang,2021,2020-2022,80803.335,68.767627,1.4082,5,True,True
+kalimantanbarat__kabsambas,Kalimantan Barat,Kab. Sambas,2021,2020-2022,101244.2475,25.993236,3.53736,5,True,True
+kalimantanbarat__kabmempawah,Kalimantan Barat,Kab. Mempawah,2021,2020-2022,30015.9648,29.375468,0.003598,5,True,True
+kalimantanbarat__kabsanggau,Kalimantan Barat,Kab. Sanggau,2021,2020-2022,88479.285,18.618426,0.006081,5,True,True
+kalimantanbarat__kabmelawi,Kalimantan Barat,Kab. Melawi,2021,2020-2022,30524.074,44.141525,0.0,4,False,True
+kalimantanbarat__kotapontianak,Kalimantan Barat,Kota Pontianak,2021,2020-2022,144651.252,98.605545,18.062262,5,True,True
+kalimantanbarat__kotasingkawang,Kalimantan Barat,Kota Singkawang,2021,2020-2022,42899.18,51.318086,8.579472,5,True,True
+kalimantantengah__kabkapuas,Kalimantan Tengah,Kab. Kapuas,2021,2020-2022,74898.0,29.62332,2.040104,5,True,True
+kalimantantengah__kabbaritoutara,Kalimantan Tengah,Kab. Barito Utara,2021,2020-2022,23129.612,90.143068,6.505971,4,False,True
+kalimantantengah__kabseruyan,Kalimantan Tengah,Kab. Seruyan,2021,2020-2022,29731.075,14.597017,0.012277,4,False,True
+kalimantantengah__kabgunungmas,Kalimantan Tengah,Kab. Gunung Mas,2021,2020-2022,37065.75,46.48079,0.0,4,False,True
+kalimantantengah__kabpulangpisau,Kalimantan Tengah,Kab. Pulang Pisau,2021,2020-2022,24546.0675,0.000391,0.0,5,True,True
+kalimantantengah__kabbaritotimur,Kalimantan Tengah,Kab. Barito Timur,2021,2020-2022,16977.756,22.334813,0.320125,5,True,True
+kalimantantengah__kotapalangkaraya,Kalimantan Tengah,Kota Palangkaraya,2021,2020-2022,53990.2525,98.381076,21.206969,5,True,True
+kalimantanselatan__kabkotabaru,Kalimantan Selatan,Kab. Kotabaru,2021,2020-2022,47540.812,73.758838,0.0,4,False,True
+kalimantanselatan__kabbanjar,Kalimantan Selatan,Kab. Banjar,2021,2020-2022,148795.8007,85.013038,0.295568,4,False,True
+kalimantanselatan__kabbaritokuala,Kalimantan Selatan,Kab. Barito Kuala,2021,2020-2022,34660.035,74.775794,23.213277,5,True,True
+kalimantanselatan__kabtapin,Kalimantan Selatan,Kab. Tapin,2021,2020-2022,29379.142,72.155434,17.615107,5,True,True
+kalimantanselatan__kabhulusungaiselatan,Kalimantan Selatan,Kab. Hulu Sungai Selatan,2021,2020-2022,35042.92,73.38968,12.229376,5,True,True
+kalimantanselatan__kabhulusungaitengah,Kalimantan Selatan,Kab. Hulu Sungai Tengah,2021,2020-2022,37773.266,72.353456,18.404413,5,True,True
+kalimantanselatan__kabhulusungaiutara,Kalimantan Selatan,Kab. Hulu Sungai Utara,2021,2020-2022,35280.754,97.934316,11.078099,5,True,True
+kalimantanselatan__kabtabalong,Kalimantan Selatan,Kab. Tabalong,2021,2020-2022,36982.53,74.24312,8.691588,5,True,True
+kalimantanselatan__kabtanahbumbu,Kalimantan Selatan,Kab. Tanah Bumbu,2021,2020-2022,59986.29,81.625637,6.509803,4,False,True
+kalimantanselatan__kabbalangan,Kalimantan Selatan,Kab. Balangan,2021,2020-2022,20440.9764,85.317586,5.267606,5,True,True
+kalimantanselatan__kotabanjarmasin,Kalimantan Selatan,Kota Banjarmasin,2021,2020-2022,184856.0385,98.981078,3.101954,5,True,True
+kalimantanselatan__kotabanjarbaru,Kalimantan Selatan,Kota Banjarbaru,2021,2020-2022,60120.1757,98.72562,17.482796,5,True,True
+kalimantantimur__kabpaser,Kalimantan Timur,Kab. Paser,2021,2020-2022,42080.85,71.173052,6.588706,5,True,True
+kalimantantimur__kabkutaikartanegara,Kalimantan Timur,Kab. Kutai Kartanegara,2021,2020-2022,81243.525,83.302882,4.055255,5,True,True
+kalimantantimur__kabkutaitimur,Kalimantan Timur,Kab. Kutai Timur,2021,2020-2022,77461.5775,90.904432,1.571833,4,False,True
+kalimantantimur__kabpenajampaserutara,Kalimantan Timur,Kab. Penajam Paser Utara,2021,2020-2022,33766.515,83.472176,5.250285,5,True,True
+kalimantantimur__kotabalikpapan,Kalimantan Timur,Kota Balikpapan,2021,2020-2022,181479.8615,98.974977,17.279701,5,True,True
+kalimantantimur__kotasamarinda,Kalimantan Timur,Kota Samarinda,2021,2020-2022,212376.71,96.86215,14.588596,5,True,True
+kalimantantimur__kotabontang,Kalimantan Timur,Kota Bontang,2021,2020-2022,37894.3292,99.645968,19.633453,5,True,True
+kalimantanutara__kabnunukan,Kalimantan Utara,Kab. Nunukan,2021,2020-2022,15260.25,72.045744,25.070042,5,True,True
+kalimantanutara__kabtanatidung,Kalimantan Utara,Kab. Tana Tidung,2021,2020-2022,4832.892,73.947444,0.0,4,False,True
+sulawesiutara__kabkepulauansangihe,Sulawesi Utara,Kab. Kepulauan Sangihe,2021,2020-2022,20332.252,61.565617,0.0,5,True,True
+sulawesiutara__kabminahasaselatan,Sulawesi Utara,Kab. Minahasa Selatan,2021,2020-2022,34523.598,44.82479,1.943627,5,True,True
+sulawesiutara__kabminahasatenggara,Sulawesi Utara,Kab. Minahasa Tenggara,2021,2020-2022,16559.466,70.243775,4.056109,4,False,True
+sulawesiutara__kabbolaangmongondowutara,Sulawesi Utara,Kab. Bolaang Mongondow Utara,2021,2020-2022,15167.94,26.710945,0.0,4,False,True
+sulawesiutara__kabbolaangmongondowselatan,Sulawesi Utara,Kab. Bolaang Mongondow Selatan,2021,2020-2022,12736.8575,17.339253,0.0,5,True,True
+sulawesiutara__kotamanado,Sulawesi Utara,Kota Manado,2021,2020-2022,124059.8135,86.577843,0.010761,4,False,True
+sulawesiutara__kotabitung,Sulawesi Utara,Kota Bitung,2021,2020-2022,57874.5825,73.435812,0.133072,5,True,True
+sulawesiutara__kotakotamobagu,Sulawesi Utara,Kota Kotamobagu,2021,2020-2022,31620.68,86.794654,8.795826,5,True,True
+sulawesitengah__kabdonggala,Sulawesi Tengah,Kab. Donggala,2021,2020-2022,44400.06,10.076526,2.100861,4,False,True
+sulawesitengah__kabparigimoutong,Sulawesi Tengah,Kab. Parigi Moutong,2021,2020-2022,82341.9925,8.268331,0.427338,5,True,True
+sulawesitengah__kabbanggailaut,Sulawesi Tengah,Kab. Banggai Laut,2021,2020-2022,12933.775,33.541251,0.0,4,False,True
+sulawesitengah__kotapalu,Sulawesi Tengah,Kota Palu,2021,2020-2022,68228.9025,92.814633,0.0,5,True,True
+sulawesiselatan__kabkepulauanselayar,Sulawesi Selatan,Kab. Kepulauan Selayar,2021,2020-2022,20488.472,45.791103,4.506834,5,True,True
+sulawesiselatan__kabbulukumba,Sulawesi Selatan,Kab. Bulukumba,2021,2020-2022,63488.392,98.642322,3.266714,5,True,True
+sulawesiselatan__kabbantaeng,Sulawesi Selatan,Kab. Bantaeng,2021,2020-2022,29446.448,56.404953,20.951523,5,True,True
+sulawesiselatan__kabjeneponto,Sulawesi Selatan,Kab. Jeneponto,2021,2020-2022,58635.06,40.163933,2.842681,4,False,True
+sulawesiselatan__kabsinjai,Sulawesi Selatan,Kab. Sinjai,2021,2020-2022,39534.756,98.093976,16.60747,4,False,True
+sulawesiselatan__kabbone,Sulawesi Selatan,Kab. Bone,2021,2020-2022,147231.875,63.869031,13.711386,5,True,True
+sulawesiselatan__kabmaros,Sulawesi Selatan,Kab. Maros,2021,2020-2022,57950.904,71.319573,5.626832,5,True,True
+sulawesiselatan__kabbarru,Sulawesi Selatan,Kab. Barru,2021,2020-2022,27722.042,59.365016,9.468924,4,False,True
+sulawesiselatan__kabsoppeng,Sulawesi Selatan,Kab. Soppeng,2021,2020-2022,34707.12,75.589252,7.701095,5,True,True
+sulawesiselatan__kabwajo,Sulawesi Selatan,Kab. Wajo,2021,2020-2022,55348.6,1.587869,0.050318,4,False,True
+sulawesiselatan__kabsidenrengrappang,Sulawesi Selatan,Kab. Sidenreng Rappang,2021,2020-2022,46718.54,74.932476,20.337698,5,True,True
+sulawesiselatan__kabpinrang,Sulawesi Selatan,Kab. Pinrang,2021,2020-2022,64570.252,66.8365,21.784656,4,False,True
+sulawesiselatan__kabenrekang,Sulawesi Selatan,Kab. Enrekang,2021,2020-2022,41596.6775,70.789982,25.286875,5,True,True
+sulawesiselatan__kabluwutimur,Sulawesi Selatan,Kab. Luwu Timur,2021,2020-2022,43874.606,71.458182,13.673891,5,True,True
+sulawesiselatan__kotamakassar,Sulawesi Selatan,Kota Makassar,2021,2020-2022,373653.931,98.316972,5.095234,5,True,True
+sulawesiselatan__kotaparepare,Sulawesi Selatan,Kota Parepare,2021,2020-2022,27832.345,90.131264,5.949191,5,True,True
+sulawesiselatan__kotapalopo,Sulawesi Selatan,Kota Palopo,2021,2020-2022,33704.2825,70.422447,0.513147,5,True,True
+sulawesitenggara__kotakendari,Sulawesi Tenggara,Kota Kendari,2021,2020-2022,96542.6679,92.402825,3.565211,4,False,True
+gorontalo__kotagorontalo,Gorontalo,Kota Gorontalo,2021,2020-2022,51541.504,92.927246,20.420921,4,False,True
+sulawesibarat__kabmajene,Sulawesi Barat,Kab. Majene,2021,2020-2022,25463.422,40.919033,2.86958,4,False,True
+malukuutara__kotatidorekepulauan,Maluku Utara,Kota Tidore Kepulauan,2021,2020-2022,16834.53,64.397632,10.518789,4,False,True
+papua__kabjayapura,Papua,Kab. Jayapura,2021,2020-2022,30746.87,51.01973,12.820817,4,False,True
+papua__kabbiaknumfor,Papua,Kab. Biak Numfor,2021,2020-2022,21323.592,91.055883,19.613657,4,False,True
+papua__kabkeerom,Papua,Kab. Keerom,2021,2020-2022,9536.282,26.524488,0.0,5,True,True
+papua__kotajayapura,Papua,Kota Jayapura,2021,2020-2022,79496.562,91.71736,3.699063,5,True,True
+papuabarat__kabmanokwari,Papua Barat,Kab. Manokwari,2021,2020-2022,58405.66,69.412023,0.0,5,True,True
+papuaselatan__kabasmat,Papua Selatan,Kab. Asmat,2021,2020-2022,16298.272,19.371685,0.0,5,True,True
+aceh__kabacehselatan,Aceh,Kab. Aceh Selatan,2022,2020-2022,35217.682,36.403184,0.0,4,False,True
+aceh__kabacehtimur,Aceh,Kab. Aceh Timur,2022,2020-2022,63195.954,33.484458,1.357286,4,False,True
+aceh__kabsimeulue,Aceh,Kab. Simeulue,2022,2020-2022,16280.8918,43.809946,6.078905,4,False,True
+aceh__kabgayolues,Aceh,Kab. Gayo Lues,2022,2020-2022,14986.024,64.620838,7.306808,4,False,True
+aceh__kabacehjaya,Aceh,Kab. Aceh Jaya,2022,2020-2022,17231.285,66.501195,0.11555,4,False,True
+aceh__kabbenermeriah,Aceh,Kab. Bener Meriah,2022,2020-2022,24084.744,39.076499,0.060619,4,False,True
+aceh__kotabandaaceh,Aceh,Kota Banda Aceh,2022,2020-2022,92055.8835,97.973911,15.365838,5,True,True
+aceh__kotasabang,Aceh,Kota Sabang,2022,2020-2022,6308.368,95.07499,0.0,5,True,True
+aceh__kotalangsa,Aceh,Kota Langsa,2022,2020-2022,34470.235,86.356768,1.255437,5,True,True
+aceh__kotasubulussalam,Aceh,Kota Subulussalam,2022,2020-2022,13529.966,67.442889,0.0,4,False,True
+sumaterautara__kablangkat,Sumatera Utara,Kab. Langkat,2022,2020-2022,190323.775,17.432668,1.515056,5,True,True
+sumaterautara__kabdeliserdang,Sumatera Utara,Kab. Deli Serdang,2022,2020-2022,411211.0075,62.718649,19.952868,5,True,True
+sumaterautara__kabsimalungun,Sumatera Utara,Kab. Simalungun,2022,2020-2022,186444.7375,24.521,0.011746,4,False,True
+sumaterautara__kabtoba,Sumatera Utara,Kab. Toba,2022,2020-2022,40123.0758,46.103925,0.696324,4,False,True
+sumaterautara__kabhumbanghasundutan,Sumatera Utara,Kab. Humbang Hasundutan,2022,2020-2022,21653.7345,65.102295,6.611228,4,False,True
+sumaterautara__kotamedan,Sumatera Utara,Kota Medan,2022,2020-2022,628749.219,82.426926,9.348118,5,True,True
+sumaterautara__kotatebingtinggi,Sumatera Utara,Kota Tebing Tinggi,2022,2020-2022,45488.198,86.246237,17.477724,4,False,True
+sumaterabarat__kabpesisirselatan,Sumatera Barat,Kab. Pesisir Selatan,2022,2020-2022,55803.171,41.272783,12.638927,5,True,True
+sumaterabarat__kabsijunjung,Sumatera Barat,Kab. Sijunjung,2022,2020-2022,35513.8905,41.320354,20.705572,4,False,True
+sumaterabarat__kabtanahdatar,Sumatera Barat,Kab. Tanah Datar,2022,2020-2022,47057.29,54.077165,18.546336,5,True,True
+sumaterabarat__kabagam,Sumatera Barat,Kab. Agam,2022,2020-2022,77993.638,39.820296,12.303023,5,True,True
+sumaterabarat__kablimapuluhkota,Sumatera Barat,Kab. Lima Puluh Kota,2022,2020-2022,55954.792,34.604303,18.995774,5,True,True
+sumaterabarat__kabpasaman,Sumatera Barat,Kab. Pasaman,2022,2020-2022,44253.038,59.821014,5.396138,4,False,True
+sumaterabarat__kabdharmasraya,Sumatera Barat,Kab. Dharmasraya,2022,2020-2022,37831.1013,94.73868,4.750635,5,True,True
+sumaterabarat__kabsolokselatan,Sumatera Barat,Kab. Solok Selatan,2022,2020-2022,26988.684,43.141209,26.77789,4,False,True
+sumaterabarat__kotasolok,Sumatera Barat,Kota Solok,2022,2020-2022,19810.1925,99.839988,16.9192,5,True,True
+sumaterabarat__kotasawahlunto,Sumatera Barat,Kota Sawahlunto,2022,2020-2022,6882.56,98.377316,20.657662,5,True,True
+sumaterabarat__kotapadangpanjang,Sumatera Barat,Kota Padang Panjang,2022,2020-2022,17865.144,97.886659,2.966854,5,True,True
+sumaterabarat__kotabukittinggi,Sumatera Barat,Kota Bukittinggi,2022,2020-2022,45707.5448,96.179624,9.284057,4,False,True
+sumaterabarat__kotapayakumbuh,Sumatera Barat,Kota Payakumbuh,2022,2020-2022,36608.8065,99.567019,14.818375,5,True,True
+riau__kabsiak,Riau,Kab. Siak,2022,2020-2022,68135.718,72.413062,6.951178,4,False,True
+riau__kabkuantansingingi,Riau,Kab. Kuantan Singingi,2022,2020-2022,50800.554,21.303123,5.269975,4,False,True
+riau__kotapekanbaru,Riau,Kota Pekanbaru,2022,2020-2022,356503.311,74.566073,6.170023,5,True,True
+riau__kotadumai,Riau,Kota Dumai,2022,2020-2022,60559.34,322.626469,251.677741,5,True,True
+jambi__kabbungo,Jambi,Kab. Bungo,2022,2020-2022,57857.026,72.701129,30.195913,5,True,True
+jambi__kotajambi,Jambi,Kota Jambi,2022,2020-2022,159688.011,97.418264,7.149694,4,False,True
+jambi__kotasungaipenuh,Jambi,Kota Sungai Penuh,2022,2020-2022,18295.4425,93.67745,17.467213,4,False,True
+sumateraselatan__kabogankomeringulu,Sumatera Selatan,Kab. Ogan Komering Ulu,2022,2020-2022,55556.504,59.519486,20.535129,4,False,True
+sumateraselatan__kabmuaraenim,Sumatera Selatan,Kab. Muara Enim,2022,2020-2022,84901.044,58.844248,23.794492,5,True,True
+sumateraselatan__kablahat,Sumatera Selatan,Kab. Lahat,2022,2020-2022,98406.8547,33.010917,8.338414,4,False,True
+sumateraselatan__kabmusibanyuasin,Sumatera Selatan,Kab. Musi Banyuasin,2022,2020-2022,94145.472,43.965559,18.099521,5,True,True
+sumateraselatan__kabogankomeringulutimur,Sumatera Selatan,Kab. Ogan Komering Ulu Timur,2022,2020-2022,102981.684,48.583369,1.726113,5,True,True
+sumateraselatan__kotaprabumulih,Sumatera Selatan,Kota Prabumulih,2022,2020-2022,35918.19,89.764926,23.732434,5,True,True
+bengkulu__kabseluma,Bengkulu,Kab. Seluma,2022,2020-2022,38417.1625,4.037909,0.0,4,False,True
+bengkulu__kablebong,Bengkulu,Kab. Lebong,2022,2020-2022,29409.84,37.217747,0.0,4,False,True
+lampung__kabtanggamus,Lampung,Kab. Tanggamus,2022,2020-2022,133452.35,10.668251,2.776325,4,False,True
+lampung__kabwaykanan,Lampung,Kab. Way Kanan,2022,2020-2022,70086.132,12.247994,1.156093,4,False,True
+lampung__kabpringsewu,Lampung,Kab. Pringsewu,2022,2020-2022,59396.158,34.211413,9.092782,4,False,True
+lampung__kotabandarlampung,Lampung,Kota Bandar Lampung,2022,2020-2022,287057.5533,68.25671,0.019313,5,True,True
+kepulauanbangkabelitung__kabbangka,Kepulauan Bangka Belitung,Kab. Bangka,2022,2020-2022,48814.224,60.880323,4.972647,4,False,True
+kepulauanbangkabelitung__kabbelitung,Kepulauan Bangka Belitung,Kab. Belitung,2022,2020-2022,26864.584,73.232982,16.038585,5,True,True
+kepulauanbangkabelitung__kabbangkaselatan,Kepulauan Bangka Belitung,Kab. Bangka Selatan,2022,2020-2022,29966.938,66.518582,16.025127,4,False,True
+kepulauanbangkabelitung__kabbangkatengah,Kepulauan Bangka Belitung,Kab. Bangka Tengah,2022,2020-2022,30061.108,34.424554,8.536844,5,True,True
+kepulauanbangkabelitung__kabbelitungtimur,Kepulauan Bangka Belitung,Kab. Belitung Timur,2022,2020-2022,18585.216,71.686,7.426319,4,False,True
+kepulauanriau__kabbintan,Kepulauan Riau,Kab. Bintan,2022,2020-2022,20409.8912,84.038446,8.644963,5,True,True
+kepulauanriau__kabkarimun,Kepulauan Riau,Kab. Karimun,2022,2020-2022,68008.2235,56.16041,13.422772,5,True,True
+kepulauanriau__kabnatuna,Kepulauan Riau,Kab. Natuna,2022,2020-2022,12475.116,50.412338,7.695299,4,False,True
+kepulauanriau__kotatanjungpinang,Kepulauan Riau,Kota Tanjung Pinang,2022,2020-2022,56905.3615,81.149835,28.367725,5,True,True
+dkijakarta__kabadmkepseribu,DKI Jakarta,Kab. Adm. Kep. Seribu,2022,2020-2022,6531.08,99.554028,30.111573,4,False,True
+dkijakarta__kotaadmjakartapusat,DKI Jakarta,Kota Adm. Jakarta Pusat,2022,2020-2022,310268.5261,99.929736,20.349855,5,True,True
+dkijakarta__kotaadmjakartautara,DKI Jakarta,Kota Adm. Jakarta Utara,2022,2020-2022,499480.7476,99.551396,17.456401,5,True,True
+dkijakarta__kotaadmjakartaselatan,DKI Jakarta,Kota Adm. Jakarta Selatan,2022,2020-2022,713300.85,99.660764,21.619527,5,True,True
+dkijakarta__kotaadmjakartatimur,DKI Jakarta,Kota Adm. Jakarta Timur,2022,2020-2022,844252.4279,99.985824,22.771849,5,True,True
+jawabarat__kabbandung,Jawa Barat,Kab. Bandung,2022,2020-2022,468351.94,67.039795,35.38088,5,True,True
+jawabarat__kabgarut,Jawa Barat,Kab. Garut,2022,2020-2022,405969.5455,29.937318,9.7214,4,False,True
+jawabarat__kabciamis,Jawa Barat,Kab. Ciamis,2022,2020-2022,209758.492,78.537969,50.567656,4,False,True
+jawabarat__kabcirebon,Jawa Barat,Kab. Cirebon,2022,2020-2022,456368.6907,32.601009,2.340961,4,False,True
+jawabarat__kabsumedang,Jawa Barat,Kab. Sumedang,2022,2020-2022,161592.0189,5.215504,5.215504,5,True,True
+jawabarat__kabindramayu,Jawa Barat,Kab. Indramayu,2022,2020-2022,406481.0729,61.513127,4.012809,4,False,True
+jawabarat__kabbekasi,Jawa Barat,Kab. Bekasi,2022,2020-2022,821379.1005,29.696398,0.0,4,False,True
+jawabarat__kotabogor,Jawa Barat,Kota Bogor,2022,2020-2022,271727.5715,95.678111,23.151252,5,True,True
+jawabarat__kotasukabumi,Jawa Barat,Kota Sukabumi,2022,2020-2022,65828.4107,99.856647,23.502858,4,False,True
+jawabarat__kotabandung,Jawa Barat,Kota Bandung,2022,2020-2022,581876.5176,96.781886,16.997466,5,True,True
+jawabarat__kotacirebon,Jawa Barat,Kota Cirebon,2022,2020-2022,76307.82,82.949265,10.118295,4,False,True
+jawabarat__kotabekasi,Jawa Barat,Kota Bekasi,2022,2020-2022,668179.001,59.041675,0.636543,4,False,True
+jawabarat__kotacimahi,Jawa Barat,Kota Cimahi,2022,2020-2022,100542.316,77.08583,16.807402,4,False,True
+jawabarat__kotatasikmalaya,Jawa Barat,Kota Tasikmalaya,2022,2020-2022,116475.953,81.771401,16.657001,4,False,True
+jawabarat__kotabanjar,Jawa Barat,Kota Banjar,2022,2020-2022,31267.798,97.107678,24.053858,4,False,True
+jawatengah__kabcilacap,Jawa Tengah,Kab. Cilacap,2022,2020-2022,347055.78,78.649499,40.463968,5,True,True
+jawatengah__kabpurworejo,Jawa Tengah,Kab. Purworejo,2022,2020-2022,105694.218,49.113803,25.234932,5,True,True
+jawatengah__kabwonosobo,Jawa Tengah,Kab. Wonosobo,2022,2020-2022,133682.564,40.961809,3.6961,5,True,True
+jawatengah__kabboyolali,Jawa Tengah,Kab. Boyolali,2022,2020-2022,106781.29,56.644902,28.409454,5,True,True
+jawatengah__kabklaten,Jawa Tengah,Kab. Klaten,2022,2020-2022,234703.4417,55.644339,24.109242,4,False,True
+jawatengah__kabsukoharjo,Jawa Tengah,Kab. Sukoharjo,2022,2020-2022,132101.092,76.325557,15.372849,5,True,True
+jawatengah__kabwonogiri,Jawa Tengah,Kab. Wonogiri,2022,2020-2022,126917.8511,51.423259,36.96421,5,True,True
+jawatengah__kabkaranganyar,Jawa Tengah,Kab. Karanganyar,2022,2020-2022,137065.968,27.556974,0.84412,4,False,True
+jawatengah__kabsragen,Jawa Tengah,Kab. Sragen,2022,2020-2022,215417.379,70.122265,22.426794,5,True,True
+jawatengah__kabblora,Jawa Tengah,Kab. Blora,2022,2020-2022,139811.7543,99.966761,13.263715,4,False,True
+jawatengah__kabrembang,Jawa Tengah,Kab. Rembang,2022,2020-2022,92026.001,31.228537,15.504721,4,False,True
+jawatengah__kabpati,Jawa Tengah,Kab. Pati,2022,2020-2022,246223.89,35.68197,10.25316,5,True,True
+jawatengah__kabkudus,Jawa Tengah,Kab. Kudus,2022,2020-2022,163578.9475,64.963819,35.43747,4,False,True
+jawatengah__kabjepara,Jawa Tengah,Kab. Jepara,2022,2020-2022,150516.4224,53.915903,7.396561,5,True,True
+jawatengah__kabdemak,Jawa Tengah,Kab. Demak,2022,2020-2022,263666.364,13.141965,0.683038,4,False,True
+jawatengah__kabsemarang,Jawa Tengah,Kab. Semarang,2022,2020-2022,193421.53,52.227234,6.503421,5,True,True
+jawatengah__kabtemanggung,Jawa Tengah,Kab. Temanggung,2022,2020-2022,146050.37,58.993392,23.145388,5,True,True
+jawatengah__kabkendal,Jawa Tengah,Kab. Kendal,2022,2020-2022,149652.92,40.394042,0.422842,4,False,True
+jawatengah__kabbatang,Jawa Tengah,Kab. Batang,2022,2020-2022,207055.4115,24.426738,0.003939,4,False,True
+jawatengah__kabpekalongan,Jawa Tengah,Kab. Pekalongan,2022,2020-2022,142569.584,46.600615,4.007307,4,False,True
+jawatengah__kabpemalang,Jawa Tengah,Kab. Pemalang,2022,2020-2022,216694.514,85.381979,29.796816,5,True,True
+jawatengah__kabtegal,Jawa Tengah,Kab. Tegal,2022,2020-2022,306466.2275,58.235239,14.47659,5,True,True
+jawatengah__kabbrebes,Jawa Tengah,Kab. Brebes,2022,2020-2022,366937.6025,13.888905,0.001905,5,True,True
+jawatengah__kotamagelang,Jawa Tengah,Kota Magelang,2022,2020-2022,29384.6243,94.530099,19.954735,5,True,True
+jawatengah__kotasalatiga,Jawa Tengah,Kota Salatiga,2022,2020-2022,41668.2759,96.439786,25.621838,5,True,True
+jawatengah__kotasemarang,Jawa Tengah,Kota Semarang,2022,2020-2022,431085.221,99.061255,14.167055,5,True,True
+daerahistimewayogyakarta__kabkulonprogo,Daerah Istimewa Yogyakarta,Kab. Kulon Progo,2022,2020-2022,64730.706,45.253094,27.047336,5,True,True
+daerahistimewayogyakarta__kabgunungkidul,Daerah Istimewa Yogyakarta,Kab. Gunungkidul,2022,2020-2022,137871.89,34.644883,21.029975,4,False,True
+daerahistimewayogyakarta__kabsleman,Daerah Istimewa Yogyakarta,Kab. Sleman,2022,2020-2022,217807.2676,63.885225,8.250558,5,True,True
+daerahistimewayogyakarta__kotayogyakarta,Daerah Istimewa Yogyakarta,Kota Yogyakarta,2022,2020-2022,110642.6,99.494951,11.747242,4,False,True
+jawatimur__kabpacitan,Jawa Timur,Kab. Pacitan,2022,2020-2022,104999.9552,25.206682,12.088892,5,True,True
+jawatimur__kabponorogo,Jawa Timur,Kab. Ponorogo,2022,2020-2022,139552.64,82.346955,20.559973,5,True,True
+jawatimur__kabtrenggalek,Jawa Timur,Kab. Trenggalek,2022,2020-2022,111498.74,66.036495,11.91188,5,True,True
+jawatimur__kabtulungagung,Jawa Timur,Kab. Tulungagung,2022,2020-2022,202148.8625,44.434452,23.470594,4,False,True
+jawatimur__kabblitar,Jawa Timur,Kab. Blitar,2022,2020-2022,149305.6043,59.766217,3.827729,5,True,True
+jawatimur__kabkediri,Jawa Timur,Kab. Kediri,2022,2020-2022,240082.4,26.122139,6.980281,4,False,True
+jawatimur__kablumajang,Jawa Timur,Kab. Lumajang,2022,2020-2022,191446.12,53.70245,11.009656,5,True,True
+jawatimur__kabbanyuwangi,Jawa Timur,Kab. Banyuwangi,2022,2020-2022,297078.4531,29.105006,9.094795,4,False,True
+jawatimur__kabsitubondo,Jawa Timur,Kab. Situbondo,2022,2020-2022,93891.7331,78.83541,11.995269,5,True,True
+jawatimur__kabjombang,Jawa Timur,Kab. Jombang,2022,2020-2022,193583.444,41.32628,13.400972,5,True,True
+jawatimur__kabnganjuk,Jawa Timur,Kab. Nganjuk,2022,2020-2022,162107.742,40.350709,22.545809,5,True,True
+jawatimur__kabmagetan,Jawa Timur,Kab. Magetan,2022,2020-2022,100647.874,57.070826,39.373482,5,True,True
+jawatimur__kabngawi,Jawa Timur,Kab. Ngawi,2022,2020-2022,130696.23,41.703441,14.289424,5,True,True
+jawatimur__kabbojonegoro,Jawa Timur,Kab. Bojonegoro,2022,2020-2022,137271.3608,34.757155,12.557199,4,False,True
+jawatimur__kabtuban,Jawa Timur,Kab. Tuban,2022,2020-2022,184439.3691,55.746607,16.051775,5,True,True
+jawatimur__kablamongan,Jawa Timur,Kab. Lamongan,2022,2020-2022,83240.8488,46.203108,12.740024,4,False,True
+jawatimur__kabgresik,Jawa Timur,Kab. Gresik,2022,2020-2022,142835.43,187.278943,119.147981,4,False,True
+jawatimur__kabpamekasan,Jawa Timur,Kab. Pamekasan,2022,2020-2022,101140.551,56.817662,15.705559,5,True,True
+jawatimur__kabsumenep,Jawa Timur,Kab. Sumenep,2022,2020-2022,132197.8637,19.150872,6.03198,5,True,True
+jawatimur__kotakediri,Jawa Timur,Kota Kediri,2022,2020-2022,65183.7002,98.263161,6.050815,5,True,True
+jawatimur__kotablitar,Jawa Timur,Kota Blitar,2022,2020-2022,27732.7,97.73132,16.541212,5,True,True
+jawatimur__kotamalang,Jawa Timur,Kota Malang,2022,2020-2022,279148.3729,98.090246,29.554341,5,True,True
+jawatimur__kotaprobolinggo,Jawa Timur,Kota Probolinggo,2022,2020-2022,35465.15,81.350894,9.289223,5,True,True
+jawatimur__kotapasuruan,Jawa Timur,Kota Pasuruan,2022,2020-2022,53297.2526,98.044216,24.611745,5,True,True
+jawatimur__kotamojokerto,Jawa Timur,Kota Mojokerto,2022,2020-2022,24420.325,98.962411,11.738542,4,False,True
+jawatimur__kotamadiun,Jawa Timur,Kota Madiun,2022,2020-2022,44219.8048,99.099341,9.550937,5,True,True
+jawatimur__kotasurabaya,Jawa Timur,Kota Surabaya,2022,2020-2022,651043.419,99.352082,7.408373,5,True,True
+jawatimur__kotabatu,Jawa Timur,Kota Batu,2022,2020-2022,49359.4574,97.775029,12.542325,4,False,True
+banten__kablebak,Banten,Kab. Lebak,2022,2020-2022,215885.236,23.044138,3.4399,4,False,True
+banten__kabserang,Banten,Kab. Serang,2022,2020-2022,414581.965,7.45338,0.035766,5,True,True
+banten__kotacilegon,Banten,Kota Cilegon,2022,2020-2022,83169.0825,83.251091,3.37766,5,True,True
+banten__kotaserang,Banten,Kota Serang,2022,2020-2022,213464.0231,56.757462,0.761941,4,False,True
+banten__kotatangerangselatan,Banten,Kota Tangerang Selatan,2022,2020-2022,355009.4281,99.5176,23.112997,5,True,True
+bali__kabjembrana,Bali,Kab. Jembrana,2022,2020-2022,59472.9175,59.37639,16.488762,5,True,True
+bali__kabbadung,Bali,Kab. Badung,2022,2020-2022,119474.585,93.333613,20.783114,5,True,True
+bali__kabgianyar,Bali,Kab. Gianyar,2022,2020-2022,196698.5,88.949701,2.524947,5,True,True
+bali__kabbangli,Bali,Kab. Bangli,2022,2020-2022,40836.054,70.937273,9.323418,5,True,True
+bali__kabkarangasem,Bali,Kab. Karangasem,2022,2020-2022,113711.8263,77.869434,16.169761,4,False,True
+bali__kabbuleleng,Bali,Kab. Buleleng,2022,2020-2022,143283.67,56.663656,16.869715,5,True,True
+bali__kotadenpasar,Bali,Kota Denpasar,2022,2020-2022,316312.65,96.106487,14.618775,5,True,True
+nusatenggarabarat__kablomboktimur,Nusa Tenggara Barat,Kab. Lombok Timur,2022,2020-2022,196209.546,52.286656,17.79499,4,False,True
+nusatenggarabarat__kabsumbawa,Nusa Tenggara Barat,Kab. Sumbawa,2022,2020-2022,94820.43,51.042461,2.754875,4,False,True
+nusatenggaratimur__kabmanggaraibarat,Nusa Tenggara Timur,Kab. Manggarai Barat,2022,2020-2022,30972.4364,23.093561,3.059619,4,False,True
+nusatenggaratimur__kotakupang,Nusa Tenggara Timur,Kota Kupang,2022,2020-2022,83192.625,76.442898,5.258545,5,True,True
+kalimantanbarat__kabsambas,Kalimantan Barat,Kab. Sambas,2022,2020-2022,116112.0,21.370121,2.232574,5,True,True
+kalimantanbarat__kabmempawah,Kalimantan Barat,Kab. Mempawah,2022,2020-2022,30669.647,29.597473,0.003521,5,True,True
+kalimantanbarat__kabsanggau,Kalimantan Barat,Kab. Sanggau,2022,2020-2022,89841.83,20.359281,0.005989,5,True,True
+kalimantanbarat__kotapontianak,Kalimantan Barat,Kota Pontianak,2022,2020-2022,146560.713,96.981798,21.519173,5,True,True
+kalimantanbarat__kotasingkawang,Kalimantan Barat,Kota Singkawang,2022,2020-2022,34297.9349,91.210681,14.978849,5,True,True
+kalimantantengah__kabkotawaringinbarat,Kalimantan Tengah,Kab. Kotawaringin Barat,2022,2020-2022,49736.9075,74.153386,17.844384,4,False,True
+kalimantantengah__kabkapuas,Kalimantan Tengah,Kab. Kapuas,2022,2020-2022,77235.825,12.592992,1.432102,5,True,True
+kalimantantengah__kabbaritoutara,Kalimantan Tengah,Kab. Barito Utara,2022,2020-2022,22603.866,46.886917,6.517716,4,False,True
+kalimantantengah__kabseruyan,Kalimantan Tengah,Kab. Seruyan,2022,2020-2022,29999.35,20.055834,2.977856,4,False,True
+kalimantantengah__kabgunungmas,Kalimantan Tengah,Kab. Gunung Mas,2022,2020-2022,37058.3588,17.504308,0.840128,4,False,True
+kalimantantengah__kabpulangpisau,Kalimantan Tengah,Kab. Pulang Pisau,2022,2020-2022,24698.82,0.000389,0.0,5,True,True
+kalimantantengah__kabbaritotimur,Kalimantan Tengah,Kab. Barito Timur,2022,2020-2022,16798.322,25.975988,1.835779,5,True,True
+kalimantantengah__kotapalangkaraya,Kalimantan Tengah,Kota Palangkaraya,2022,2020-2022,55448.0625,98.53277,22.800882,5,True,True
+kalimantanselatan__kabkotabaru,Kalimantan Selatan,Kab. Kotabaru,2022,2020-2022,66143.5115,28.147323,0.772563,4,False,True
+kalimantanselatan__kabbanjar,Kalimantan Selatan,Kab. Banjar,2022,2020-2022,130110.4094,63.119555,1.173584,4,False,True
+kalimantanselatan__kabbaritokuala,Kalimantan Selatan,Kab. Barito Kuala,2022,2020-2022,35179.8315,75.952191,25.053443,5,True,True
+kalimantanselatan__kabtapin,Kalimantan Selatan,Kab. Tapin,2022,2020-2022,29966.792,71.757403,17.472145,5,True,True
+kalimantanselatan__kabhulusungaiselatan,Kalimantan Selatan,Kab. Hulu Sungai Selatan,2022,2020-2022,35330.102,74.393817,13.162446,5,True,True
+kalimantanselatan__kabhulusungaitengah,Kalimantan Selatan,Kab. Hulu Sungai Tengah,2022,2020-2022,38070.084,77.309882,19.309025,5,True,True
+kalimantanselatan__kabhulusungaiutara,Kalimantan Selatan,Kab. Hulu Sungai Utara,2022,2020-2022,33768.34,68.481256,10.74582,5,True,True
+kalimantanselatan__kabtabalong,Kalimantan Selatan,Kab. Tabalong,2022,2020-2022,37507.838,93.793236,8.903857,5,True,True
+kalimantanselatan__kabtanahbumbu,Kalimantan Selatan,Kab. Tanah Bumbu,2022,2020-2022,60743.4825,93.393169,14.169758,4,False,True
+kalimantanselatan__kabbalangan,Kalimantan Selatan,Kab. Balangan,2022,2020-2022,20576.2454,91.401501,14.219966,5,True,True
+kalimantanselatan__kotabanjarmasin,Kalimantan Selatan,Kota Banjarmasin,2022,2020-2022,170543.4395,98.823259,17.436833,5,True,True
+kalimantanselatan__kotabanjarbaru,Kalimantan Selatan,Kota Banjarbaru,2022,2020-2022,67079.7073,99.926614,20.069599,5,True,True
+kalimantantimur__kabpaser,Kalimantan Timur,Kab. Paser,2022,2020-2022,43300.972,71.249055,6.579317,5,True,True
+kalimantantimur__kabkutaikartanegara,Kalimantan Timur,Kab. Kutai Kartanegara,2022,2020-2022,114524.75,86.627488,12.147685,5,True,True
+kalimantantimur__kabkutaitimur,Kalimantan Timur,Kab. Kutai Timur,2022,2020-2022,77674.3725,58.950126,11.830635,4,False,True
+kalimantantimur__kabpenajampaserutara,Kalimantan Timur,Kab. Penajam Paser Utara,2022,2020-2022,35033.9775,83.786643,5.527506,5,True,True
+kalimantantimur__kotabalikpapan,Kalimantan Timur,Kota Balikpapan,2022,2020-2022,187875.0265,99.102419,19.295482,5,True,True
+kalimantantimur__kotasamarinda,Kalimantan Timur,Kota Samarinda,2022,2020-2022,214347.8925,99.760024,17.378239,5,True,True
+kalimantantimur__kotabontang,Kalimantan Timur,Kota Bontang,2022,2020-2022,38046.4028,99.6601,26.602256,5,True,True
+kalimantanutara__kabnunukan,Kalimantan Utara,Kab. Nunukan,2022,2020-2022,15576.813,75.294887,27.337438,5,True,True
+kalimantanutara__kabtanatidung,Kalimantan Utara,Kab. Tana Tidung,2022,2020-2022,5177.89,79.235607,0.097018,4,False,True
+sulawesiutara__kabminahasa,Sulawesi Utara,Kab. Minahasa,2022,2020-2022,63632.8225,91.759695,26.78154,4,False,True
+sulawesiutara__kabkepulauansangihe,Sulawesi Utara,Kab. Kepulauan Sangihe,2022,2020-2022,20393.864,63.485486,0.026023,5,True,True
+sulawesiutara__kabminahasaselatan,Sulawesi Utara,Kab. Minahasa Selatan,2022,2020-2022,34523.598,44.806038,2.581615,5,True,True
+sulawesiutara__kabminahasautara,Sulawesi Utara,Kab. Minahasa Utara,2022,2020-2022,43114.165,64.693618,2.30168,4,False,True
+sulawesiutara__kabminahasatenggara,Sulawesi Utara,Kab. Minahasa Tenggara,2022,2020-2022,16840.954,57.045229,0.225819,4,False,True
+sulawesiutara__kabbolaangmongondowutara,Sulawesi Utara,Kab. Bolaang Mongondow Utara,2022,2020-2022,12651.86,48.087811,0.0,4,False,True
+sulawesiutara__kabkepsiautagulandangbiaro,Sulawesi Utara,Kab. Kep. Siau Tagulandang Biaro,2022,2020-2022,10776.552,35.857943,0.372568,4,False,True
+sulawesiutara__kabbolaangmongondowselatan,Sulawesi Utara,Kab. Bolaang Mongondow Selatan,2022,2020-2022,10553.464,14.61838,0.0,5,True,True
+sulawesiutara__kotamanado,Sulawesi Utara,Kota Manado,2022,2020-2022,106241.061,81.272664,3.955286,4,False,True
+sulawesiutara__kotabitung,Sulawesi Utara,Kota Bitung,2022,2020-2022,58055.221,75.191506,0.120713,5,True,True
+sulawesiutara__kotatomohon,Sulawesi Utara,Kota Tomohon,2022,2020-2022,18510.4275,83.784315,0.0,4,False,True
+sulawesiutara__kotakotamobagu,Sulawesi Utara,Kota Kotamobagu,2022,2020-2022,31463.803,84.718133,8.878834,5,True,True
+sulawesitengah__kabdonggala,Sulawesi Tengah,Kab. Donggala,2022,2020-2022,44232.89,18.803395,2.116762,4,False,True
+sulawesitengah__kabparigimoutong,Sulawesi Tengah,Kab. Parigi Moutong,2022,2020-2022,82582.5275,8.895752,2.040056,5,True,True
+sulawesitengah__kabbanggailaut,Sulawesi Tengah,Kab. Banggai Laut,2022,2020-2022,13549.895,32.648439,1.535652,4,False,True
+sulawesitengah__kotapalu,Sulawesi Tengah,Kota Palu,2022,2020-2022,74073.6475,93.403033,0.815758,5,True,True
+sulawesiselatan__kabkepulauanselayar,Sulawesi Selatan,Kab. Kepulauan Selayar,2022,2020-2022,20144.204,31.872444,4.495782,5,True,True
+sulawesiselatan__kabbulukumba,Sulawesi Selatan,Kab. Bulukumba,2022,2020-2022,65304.632,94.769019,3.685723,5,True,True
+sulawesiselatan__kabbantaeng,Sulawesi Selatan,Kab. Bantaeng,2022,2020-2022,29562.372,58.557001,26.571682,5,True,True
+sulawesiselatan__kabjeneponto,Sulawesi Selatan,Kab. Jeneponto,2022,2020-2022,59204.168,43.750343,4.564358,4,False,True
+sulawesiselatan__kabsinjai,Sulawesi Selatan,Kab. Sinjai,2022,2020-2022,39319.844,92.255998,18.923097,4,False,True
+sulawesiselatan__kabbone,Sulawesi Selatan,Kab. Bone,2022,2020-2022,148115.175,65.41046,14.798622,5,True,True
+sulawesiselatan__kabmaros,Sulawesi Selatan,Kab. Maros,2022,2020-2022,58951.004,73.874468,5.89498,5,True,True
+sulawesiselatan__kabbarru,Sulawesi Selatan,Kab. Barru,2022,2020-2022,27817.234,66.262054,18.021644,4,False,True
+sulawesiselatan__kabsoppeng,Sulawesi Selatan,Kab. Soppeng,2022,2020-2022,34393.804,77.567745,9.486686,5,True,True
+sulawesiselatan__kabwajo,Sulawesi Selatan,Kab. Wajo,2022,2020-2022,55428.462,80.929927,2.474066,4,False,True
+sulawesiselatan__kabsidenrengrappang,Sulawesi Selatan,Kab. Sidenreng Rappang,2022,2020-2022,47186.324,74.928947,19.876408,5,True,True
+sulawesiselatan__kabpinrang,Sulawesi Selatan,Kab. Pinrang,2022,2020-2022,65861.768,67.46769,22.929751,4,False,True
+sulawesiselatan__kabenrekang,Sulawesi Selatan,Kab. Enrekang,2022,2020-2022,41740.67,50.605285,21.564903,5,True,True
+sulawesiselatan__kabluwutimur,Sulawesi Selatan,Kab. Luwu Timur,2022,2020-2022,43874.606,71.522516,13.022834,5,True,True
+sulawesiselatan__kotamakassar,Sulawesi Selatan,Kota Makassar,2022,2020-2022,365924.2895,76.977328,0.358949,5,True,True
+sulawesiselatan__kotaparepare,Sulawesi Selatan,Kota Parepare,2022,2020-2022,28388.97,91.35784,6.037875,5,True,True
+sulawesiselatan__kotapalopo,Sulawesi Selatan,Kota Palopo,2022,2020-2022,34187.9075,73.448844,1.080762,5,True,True
+sulawesitenggara__kotakendari,Sulawesi Tenggara,Kota Kendari,2022,2020-2022,98476.8759,77.84776,3.718682,4,False,True
+gorontalo__kotagorontalo,Gorontalo,Kota Gorontalo,2022,2020-2022,51646.5145,95.437034,22.453425,4,False,True
+sulawesibarat__kabmajene,Sulawesi Barat,Kab. Majene,2022,2020-2022,25898.94,46.35925,2.79958,4,False,True
+malukuutara__kotatidorekepulauan,Maluku Utara,Kota Tidore Kepulauan,2022,2020-2022,16904.464,74.920324,9.539959,4,False,True
+papua__kabjayapura,Papua,Kab. Jayapura,2022,2020-2022,31360.2525,94.115155,17.5166,4,False,True
+papua__kabbiaknumfor,Papua,Kab. Biak Numfor,2022,2020-2022,21434.552,87.498427,18.109771,4,False,True
+papua__kabkeerom,Papua,Kab. Keerom,2022,2020-2022,9619.502,26.29502,0.0,5,True,True
+papua__kotajayapura,Papua,Kota Jayapura,2022,2020-2022,79528.317,83.807584,0.699189,5,True,True
+papuabarat__kabmanokwari,Papua Barat,Kab. Manokwari,2022,2020-2022,59627.83,69.140113,0.61213,5,True,True
+papuaselatan__kabasmat,Papua Selatan,Kab. Asmat,2022,2020-2022,16574.504,20.897458,0.99098,5,True,True
+aceh__kabacehselatan,Aceh,Kab. Aceh Selatan,2023,2023-2024,35323.532,0.3,0.19,4,False,True
+aceh__kabacehtimur,Aceh,Kab. Aceh Timur,2023,2023-2024,65670.216,1.31,1.31,4,False,True
+aceh__kabsimeulue,Aceh,Kab. Simeulue,2023,2023-2024,16476.2139,4.04,4.04,4,False,True
+aceh__kabgayolues,Aceh,Kab. Gayo Lues,2023,2023-2024,15068.514,9.69,9.69,4,False,True
+aceh__kabacehjaya,Aceh,Kab. Aceh Jaya,2023,2023-2024,17525.11,1.65,1.64,4,False,True
+aceh__kabbenermeriah,Aceh,Kab. Bener Meriah,2023,2023-2024,24685.68,42.91,4.5,4,False,True
+aceh__kotabandaaceh,Aceh,Kota Banda Aceh,2023,2023-2024,93370.5405,16.09,16.09,5,True,True
+aceh__kotasabang,Aceh,Kota Sabang,2023,2023-2024,6308.368,0.0,0.0,5,True,True
+aceh__kotalangsa,Aceh,Kota Langsa,2023,2023-2024,35154.975,75.26,3.63,5,True,True
+aceh__kotasubulussalam,Aceh,Kota Subulussalam,2023,2023-2024,20831.061,0.26,0.26,4,False,True
+sumaterautara__kablangkat,Sumatera Utara,Kab. Langkat,2023,2023-2024,190367.3925,9.64,0.76,5,True,True
+sumaterautara__kabdeliserdang,Sumatera Utara,Kab. Deli Serdang,2023,2023-2024,411211.0075,60.21,20.86,5,True,True
+sumaterautara__kabsimalungun,Sumatera Utara,Kab. Simalungun,2023,2023-2024,186444.7375,0.02,0.01,4,False,True
+sumaterautara__kabtoba,Sumatera Utara,Kab. Toba,2023,2023-2024,40522.1102,0.85,0.82,4,False,True
+sumaterautara__kabhumbanghasundutan,Sumatera Utara,Kab. Humbang Hasundutan,2023,2023-2024,22415.8545,66.93,7.94,4,False,True
+sumaterautara__kotamedan,Sumatera Utara,Kota Medan,2023,2023-2024,645661.275,88.98,13.61,5,True,True
+sumaterautara__kotatebingtinggi,Sumatera Utara,Kota Tebing Tinggi,2023,2023-2024,46131.547,27.33,27.33,4,False,True
+sumaterabarat__kabpesisirselatan,Sumatera Barat,Kab. Pesisir Selatan,2023,2023-2024,56558.721,35.32,12.41,5,True,True
+sumaterabarat__kabsijunjung,Sumatera Barat,Kab. Sijunjung,2023,2023-2024,36471.2015,22.4,22.39,4,False,True
+sumaterabarat__kabtanahdatar,Sumatera Barat,Kab. Tanah Datar,2023,2023-2024,47382.56,55.04,20.57,5,True,True
+sumaterabarat__kabagam,Sumatera Barat,Kab. Agam,2023,2023-2024,80163.782,43.26,13.06,5,True,True
+sumaterabarat__kablimapuluhkota,Sumatera Barat,Kab. Lima Puluh Kota,2023,2023-2024,56964.674,29.99,18.36,5,True,True
+sumaterabarat__kabpasaman,Sumatera Barat,Kab. Pasaman,2023,2023-2024,44884.05,63.82,25.42,4,False,True
+sumaterabarat__kabdharmasraya,Sumatera Barat,Kab. Dharmasraya,2023,2023-2024,68476.628,3.51,2.68,5,True,True
+sumaterabarat__kabsolokselatan,Sumatera Barat,Kab. Solok Selatan,2023,2023-2024,27542.754,23.64,23.62,4,False,True
+sumaterabarat__kotasolok,Sumatera Barat,Kota Solok,2023,2023-2024,20364.1165,98.84,18.4,5,True,True
+sumaterabarat__kotasawahlunto,Sumatera Barat,Kota Sawahlunto,2023,2023-2024,6925.99,94.04,20.88,5,True,True
+sumaterabarat__kotapadangpanjang,Sumatera Barat,Kota Padang Panjang,2023,2023-2024,17975.228,5.49,5.26,5,True,True
+sumaterabarat__kotabukittinggi,Sumatera Barat,Kota Bukittinggi,2023,2023-2024,47238.4752,90.94,13.57,4,False,True
+sumaterabarat__kotapayakumbuh,Sumatera Barat,Kota Payakumbuh,2023,2023-2024,34041.59,95.75,15.87,5,True,True
+riau__kabsiak,Riau,Kab. Siak,2023,2023-2024,69722.3,43.94,11.69,4,False,True
+riau__kabkuantansingingi,Riau,Kab. Kuantan Singingi,2023,2023-2024,51360.756,13.78,13.78,4,False,True
+riau__kotapekanbaru,Riau,Kota Pekanbaru,2023,2023-2024,369019.818,4.31,4.31,5,True,True
+riau__kotadumai,Riau,Kota Dumai,2023,2023-2024,62106.575,11.36,11.36,5,True,True
+jambi__kabbungo,Jambi,Kab. Bungo,2023,2023-2024,59014.11,66.65,30.54,5,True,True
+jambi__kotajambi,Jambi,Kota Jambi,2023,2023-2024,161897.58,86.16,12.07,4,False,True
+jambi__kotasungaipenuh,Jambi,Kota Sungai Penuh,2023,2023-2024,18405.3075,12.8,12.8,4,False,True
+sumateraselatan__kabogankomeringulu,Sumatera Selatan,Kab. Ogan Komering Ulu,2023,2023-2024,55478.832,22.04,22.04,4,False,True
+sumateraselatan__kabmuaraenim,Sumatera Selatan,Kab. Muara Enim,2023,2023-2024,84971.416,57.42,22.33,5,True,True
+sumateraselatan__kablahat,Sumatera Selatan,Kab. Lahat,2023,2023-2024,98053.3376,33.78,8.78,4,False,True
+sumateraselatan__kabmusibanyuasin,Sumatera Selatan,Kab. Musi Banyuasin,2023,2023-2024,92436.104,36.27,18.46,5,True,True
+sumateraselatan__kabogankomeringulutimur,Sumatera Selatan,Kab. Ogan Komering Ulu Timur,2023,2023-2024,102609.822,47.19,1.78,5,True,True
+sumateraselatan__kotaprabumulih,Sumatera Selatan,Kota Prabumulih,2023,2023-2024,36405.83,17.51,17.43,5,True,True
+bengkulu__kabseluma,Bengkulu,Kab. Seluma,2023,2023-2024,39013.9375,0.0,0.0,4,False,True
+bengkulu__kablebong,Bengkulu,Kab. Lebong,2023,2023-2024,30516.44,0.0,0.0,4,False,True
+lampung__kabtanggamus,Lampung,Kab. Tanggamus,2023,2023-2024,134920.352,4.18,4.18,4,False,True
+lampung__kabwaykanan,Lampung,Kab. Way Kanan,2023,2023-2024,70647.064,12.03,1.76,4,False,True
+lampung__kabpringsewu,Lampung,Kab. Pringsewu,2023,2023-2024,59628.59,12.3,12.3,4,False,True
+lampung__kotabandarlampung,Lampung,Kota Bandar Lampung,2023,2023-2024,287058.265,3.85,3.62,5,True,True
+kepulauanbangkabelitung__kabbangka,Kepulauan Bangka Belitung,Kab. Bangka,2023,2023-2024,49790.526,4.74,4.71,4,False,True
+kepulauanbangkabelitung__kabbelitung,Kepulauan Bangka Belitung,Kab. Belitung,2023,2023-2024,27405.952,72.89,14.94,5,True,True
+kepulauanbangkabelitung__kabbangkaselatan,Kepulauan Bangka Belitung,Kab. Bangka Selatan,2023,2023-2024,30710.224,66.97,19.36,4,False,True
+kepulauanbangkabelitung__kabbangkatengah,Kepulauan Bangka Belitung,Kab. Bangka Tengah,2023,2023-2024,30604.52,18.2,18.2,5,True,True
+kepulauanbangkabelitung__kabbelitungtimur,Kepulauan Bangka Belitung,Kab. Belitung Timur,2023,2023-2024,19169.362,10.51,10.51,4,False,True
+kepulauanriau__kabbintan,Kepulauan Riau,Kab. Bintan,2023,2023-2024,20409.8912,9.14,8.69,5,True,True
+kepulauanriau__kabkarimun,Kepulauan Riau,Kab. Karimun,2023,2023-2024,66583.3,15.33,15.33,5,True,True
+kepulauanriau__kabnatuna,Kepulauan Riau,Kab. Natuna,2023,2023-2024,12725.798,14.07,14.07,4,False,True
+kepulauanriau__kotatanjungpinang,Kepulauan Riau,Kota Tanjung Pinang,2023,2023-2024,55715.79,87.38,28.94,5,True,True
+dkijakarta__kabadmkepseribu,DKI Jakarta,Kab. Adm. Kep. Seribu,2023,2023-2024,6634.27,53.82,50.81,4,False,True
+dkijakarta__kotaadmjakartapusat,DKI Jakarta,Kota Adm. Jakarta Pusat,2023,2023-2024,311242.8,91.92,19.53,5,True,True
+dkijakarta__kotaadmjakartautara,DKI Jakarta,Kota Adm. Jakarta Utara,2023,2023-2024,504560.4587,91.1,18.55,5,True,True
+dkijakarta__kotaadmjakartaselatan,DKI Jakarta,Kota Adm. Jakarta Selatan,2023,2023-2024,719463.79,95.49,22.73,5,True,True
+dkijakarta__kotaadmjakartatimur,DKI Jakarta,Kota Adm. Jakarta Timur,2023,2023-2024,851613.5616,97.22,25.44,5,True,True
+jawabarat__kabbandung,Jawa Barat,Kab. Bandung,2023,2023-2024,475058.815,47.35,38.82,5,True,True
+jawabarat__kabgarut,Jawa Barat,Kab. Garut,2023,2023-2024,409465.3731,10.57,10.56,4,False,True
+jawabarat__kabciamis,Jawa Barat,Kab. Ciamis,2023,2023-2024,182174.42,79.0,56.68,4,False,True
+jawabarat__kabcirebon,Jawa Barat,Kab. Cirebon,2023,2023-2024,465242.9211,2.41,2.41,4,False,True
+jawabarat__kabsumedang,Jawa Barat,Kab. Sumedang,2023,2023-2024,174806.092,5.22,5.21,5,True,True
+jawabarat__kabindramayu,Jawa Barat,Kab. Indramayu,2023,2023-2024,410606.166,8.15,8.08,4,False,True
+jawabarat__kabbekasi,Jawa Barat,Kab. Bekasi,2023,2023-2024,809935.0,0.22,0.22,4,False,True
+jawabarat__kotabogor,Jawa Barat,Kota Bogor,2023,2023-2024,284631.599,93.8,23.59,5,True,True
+jawabarat__kotasukabumi,Jawa Barat,Kota Sukabumi,2023,2023-2024,67308.3032,89.97,16.77,4,False,True
+jawabarat__kotabandung,Jawa Barat,Kota Bandung,2023,2023-2024,587565.2507,14.96,14.96,5,True,True
+jawabarat__kotacirebon,Jawa Barat,Kota Cirebon,2023,2023-2024,77685.2568,10.71,10.7,4,False,True
+jawabarat__kotabekasi,Jawa Barat,Kota Bekasi,2023,2023-2024,637778.589,4.96,4.96,4,False,True
+jawabarat__kotadepok,Jawa Barat,Kota Depok,2023,2023-2024,462011.89,16.96,16.96,4,False,True
+jawabarat__kotacimahi,Jawa Barat,Kota Cimahi,2023,2023-2024,84025.774,34.19,29.84,4,False,True
+jawabarat__kotatasikmalaya,Jawa Barat,Kota Tasikmalaya,2023,2023-2024,117955.2396,17.28,17.28,4,False,True
+jawabarat__kotabanjar,Jawa Barat,Kota Banjar,2023,2023-2024,31624.184,93.61,41.61,4,False,True
+jawatengah__kabcilacap,Jawa Tengah,Kab. Cilacap,2023,2023-2024,348406.5744,56.81,40.45,5,True,True
+jawatengah__kabpurworejo,Jawa Tengah,Kab. Purworejo,2023,2023-2024,117432.91,48.28,23.08,5,True,True
+jawatengah__kabwonosobo,Jawa Tengah,Kab. Wonosobo,2023,2023-2024,132810.944,45.63,9.53,5,True,True
+jawatengah__kabmagelang,Jawa Tengah,Kab. Magelang,2023,2023-2024,241767.97,31.17,17.27,4,False,True
+jawatengah__kabboyolali,Jawa Tengah,Kab. Boyolali,2023,2023-2024,108373.66,58.55,29.38,5,True,True
+jawatengah__kabklaten,Jawa Tengah,Kab. Klaten,2023,2023-2024,237050.7038,49.67,23.75,4,False,True
+jawatengah__kabsukoharjo,Jawa Tengah,Kab. Sukoharjo,2023,2023-2024,133114.77,75.48,14.65,5,True,True
+jawatengah__kabwonogiri,Jawa Tengah,Kab. Wonogiri,2023,2023-2024,127999.02,38.89,38.89,5,True,True
+jawatengah__kabkaranganyar,Jawa Tengah,Kab. Karanganyar,2023,2023-2024,138814.318,0.35,0.06,4,False,True
+jawatengah__kabsragen,Jawa Tengah,Kab. Sragen,2023,2023-2024,217301.217,58.05,25.34,5,True,True
+jawatengah__kabblora,Jawa Tengah,Kab. Blora,2023,2023-2024,141433.0178,93.34,13.73,4,False,True
+jawatengah__kabrembang,Jawa Tengah,Kab. Rembang,2023,2023-2024,92770.0644,15.41,15.36,4,False,True
+jawatengah__kabpati,Jawa Tengah,Kab. Pati,2023,2023-2024,251092.625,41.42,14.21,5,True,True
+jawatengah__kabkudus,Jawa Tengah,Kab. Kudus,2023,2023-2024,159061.3425,62.12,35.59,4,False,True
+jawatengah__kabjepara,Jawa Tengah,Kab. Jepara,2023,2023-2024,154571.514,49.54,12.79,5,True,True
+jawatengah__kabdemak,Jawa Tengah,Kab. Demak,2023,2023-2024,267884.523,0.1,0.1,4,False,True
+jawatengah__kabsemarang,Jawa Tengah,Kab. Semarang,2023,2023-2024,194601.94,13.75,13.75,5,True,True
+jawatengah__kabtemanggung,Jawa Tengah,Kab. Temanggung,2023,2023-2024,147357.8,29.67,24.63,5,True,True
+jawatengah__kabkendal,Jawa Tengah,Kab. Kendal,2023,2023-2024,153796.4,1.1,1.1,4,False,True
+jawatengah__kabpekalongan,Jawa Tengah,Kab. Pekalongan,2023,2023-2024,144022.43,4.96,3.79,4,False,True
+jawatengah__kabpemalang,Jawa Tengah,Kab. Pemalang,2023,2023-2024,219110.084,84.84,25.91,5,True,True
+jawatengah__kabtegal,Jawa Tengah,Kab. Tegal,2023,2023-2024,220493.6895,18.4,17.45,5,True,True
+jawatengah__kabbrebes,Jawa Tengah,Kab. Brebes,2023,2023-2024,366937.6025,1.65,1.65,5,True,True
+jawatengah__kotamagelang,Jawa Tengah,Kota Magelang,2023,2023-2024,29400.3303,93.47,14.9,5,True,True
+jawatengah__kotasalatiga,Jawa Tengah,Kota Salatiga,2023,2023-2024,42496.2346,95.9,26.71,5,True,True
+jawatengah__kotasemarang,Jawa Tengah,Kota Semarang,2023,2023-2024,431534.6455,97.12,25.18,5,True,True
+daerahistimewayogyakarta__kabkulonprogo,Daerah Istimewa Yogyakarta,Kab. Kulon Progo,2023,2023-2024,80033.9042,45.12,27.83,5,True,True
+daerahistimewayogyakarta__kabgunungkidul,Daerah Istimewa Yogyakarta,Kab. Gunungkidul,2023,2023-2024,140580.21,42.2,28.62,4,False,True
+daerahistimewayogyakarta__kabsleman,Daerah Istimewa Yogyakarta,Kab. Sleman,2023,2023-2024,219653.642,9.67,9.67,5,True,True
+daerahistimewayogyakarta__kotayogyakarta,Daerah Istimewa Yogyakarta,Kota Yogyakarta,2023,2023-2024,109704.11,18.88,18.88,4,False,True
+jawatimur__kabpacitan,Jawa Timur,Kab. Pacitan,2023,2023-2024,105345.6357,29.96,19.13,5,True,True
+jawatimur__kabponorogo,Jawa Timur,Kab. Ponorogo,2023,2023-2024,140780.938,21.59,21.58,5,True,True
+jawatimur__kabtrenggalek,Jawa Timur,Kab. Trenggalek,2023,2023-2024,109657.534,13.4,12.74,5,True,True
+jawatimur__kabtulungagung,Jawa Timur,Kab. Tulungagung,2023,2023-2024,204028.795,23.97,23.97,4,False,True
+jawatimur__kabblitar,Jawa Timur,Kab. Blitar,2023,2023-2024,150990.0975,6.95,6.58,5,True,True
+jawatimur__kabkediri,Jawa Timur,Kab. Kediri,2023,2023-2024,241778.92,27.55,7.09,4,False,True
+jawatimur__kablumajang,Jawa Timur,Kab. Lumajang,2023,2023-2024,195275.12,47.1,11.72,5,True,True
+jawatimur__kabbanyuwangi,Jawa Timur,Kab. Banyuwangi,2023,2023-2024,305312.85,34.42,29.42,4,False,True
+jawatimur__kabsitubondo,Jawa Timur,Kab. Situbondo,2023,2023-2024,92130.8363,12.92,9.26,5,True,True
+jawatimur__kabjombang,Jawa Timur,Kab. Jombang,2023,2023-2024,193583.444,43.26,14.4,5,True,True
+jawatimur__kabnganjuk,Jawa Timur,Kab. Nganjuk,2023,2023-2024,163086.818,22.62,22.61,5,True,True
+jawatimur__kabmagetan,Jawa Timur,Kab. Magetan,2023,2023-2024,100725.108,53.13,53.12,5,True,True
+jawatimur__kabngawi,Jawa Timur,Kab. Ngawi,2023,2023-2024,135297.67,16.42,16.39,5,True,True
+jawatimur__kabbojonegoro,Jawa Timur,Kab. Bojonegoro,2023,2023-2024,133639.4174,12.99,12.96,4,False,True
+jawatimur__kabtuban,Jawa Timur,Kab. Tuban,2023,2023-2024,185422.9419,54.92,18.13,5,True,True
+jawatimur__kablamongan,Jawa Timur,Kab. Lamongan,2023,2023-2024,201686.444,14.33,14.23,4,False,True
+jawatimur__kabgresik,Jawa Timur,Kab. Gresik,2023,2023-2024,144238.3308,66.43,8.94,4,False,True
+jawatimur__kabpamekasan,Jawa Timur,Kab. Pamekasan,2023,2023-2024,101156.1,60.87,15.01,5,True,True
+jawatimur__kabsumenep,Jawa Timur,Kab. Sumenep,2023,2023-2024,134116.66,6.91,6.04,5,True,True
+jawatimur__kotakediri,Jawa Timur,Kota Kediri,2023,2023-2024,63461.9222,6.58,5.95,5,True,True
+jawatimur__kotablitar,Jawa Timur,Kota Blitar,2023,2023-2024,27988.2,97.43,18.53,5,True,True
+jawatimur__kotamalang,Jawa Timur,Kota Malang,2023,2023-2024,284095.41,98.64,32.61,5,True,True
+jawatimur__kotaprobolinggo,Jawa Timur,Kota Probolinggo,2023,2023-2024,35705.61,17.3,17.24,5,True,True
+jawatimur__kotapasuruan,Jawa Timur,Kota Pasuruan,2023,2023-2024,53830.1672,24.17,24.17,5,True,True
+jawatimur__kotamojokerto,Jawa Timur,Kota Mojokerto,2023,2023-2024,35882.931,95.79,8.09,4,False,True
+jawatimur__kotamadiun,Jawa Timur,Kota Madiun,2023,2023-2024,44750.387,82.2,10.97,5,True,True
+jawatimur__kotasurabaya,Jawa Timur,Kota Surabaya,2023,2023-2024,657016.644,98.7,11.82,5,True,True
+jawatimur__kotabatu,Jawa Timur,Kota Batu,2023,2023-2024,52062.6775,93.75,18.67,4,False,True
+banten__kablebak,Banten,Kab. Lebak,2023,2023-2024,218266.496,3.49,3.44,4,False,True
+banten__kabserang,Banten,Kab. Serang,2023,2023-2024,428962.7825,7.37,0.04,5,True,True
+banten__kotacilegon,Banten,Kota Cilegon,2023,2023-2024,101772.804,6.87,2.21,5,True,True
+banten__kotaserang,Banten,Kota Serang,2023,2023-2024,219503.0284,9.48,9.48,4,False,True
+banten__kotatangerangselatan,Banten,Kota Tangerang Selatan,2023,2023-2024,369177.498,27.93,27.93,5,True,True
+bali__kabjembrana,Bali,Kab. Jembrana,2023,2023-2024,59765.2825,21.78,21.63,5,True,True
+bali__kabtabanan,Bali,Kab. Tabanan,2023,2023-2024,84922.725,0.98,0.98,4,False,True
+bali__kabbadung,Bali,Kab. Badung,2023,2023-2024,195222.4911,24.42,24.42,5,True,True
+bali__kabgianyar,Bali,Kab. Gianyar,2023,2023-2024,196698.5,9.41,9.41,5,True,True
+bali__kabbangli,Bali,Kab. Bangli,2023,2023-2024,41195.36,17.44,17.19,5,True,True
+bali__kabkarangasem,Bali,Kab. Karangasem,2023,2023-2024,102643.475,7.64,7.64,4,False,True
+bali__kabbuleleng,Bali,Kab. Buleleng,2023,2023-2024,150562.5,47.8,10.2,5,True,True
+bali__kotadenpasar,Bali,Kota Denpasar,2023,2023-2024,357984.7,21.12,21.12,5,True,True
+nusatenggarabarat__kabsumbawa,Nusa Tenggara Barat,Kab. Sumbawa,2023,2023-2024,95239.6325,3.89,3.89,4,False,True
+nusatenggaratimur__kabmanggaraibarat,Nusa Tenggara Timur,Kab. Manggarai Barat,2023,2023-2024,40614.864,5.17,5.17,4,False,True
+nusatenggaratimur__kotakupang,Nusa Tenggara Timur,Kota Kupang,2023,2023-2024,85576.6225,5.88,5.88,5,True,True
+kalimantanbarat__kabsambas,Kalimantan Barat,Kab. Sambas,2023,2023-2024,117563.03,10.2,0.09,5,True,True
+kalimantanbarat__kabmempawah,Kalimantan Barat,Kab. Mempawah,2023,2023-2024,30769.2774,0.09,0.0,5,True,True
+kalimantanbarat__kabsanggau,Kalimantan Barat,Kab. Sanggau,2023,2023-2024,91225.3625,0.01,0.01,5,True,True
+kalimantanbarat__kabmelawi,Kalimantan Barat,Kab. Melawi,2023,2023-2024,31145.012,0.0,0.0,4,False,True
+kalimantanbarat__kotapontianak,Kalimantan Barat,Kota Pontianak,2023,2023-2024,161286.8205,22.55,22.55,5,True,True
+kalimantanbarat__kotasingkawang,Kalimantan Barat,Kota Singkawang,2023,2023-2024,34813.5047,18.08,17.93,5,True,True
+kalimantantengah__kabkotawaringinbarat,Kalimantan Tengah,Kab. Kotawaringin Barat,2023,2023-2024,50175.6375,6.45,5.54,4,False,True
+kalimantantengah__kabkapuas,Kalimantan Tengah,Kab. Kapuas,2023,2023-2024,78008.165,11.37,1.31,5,True,True
+kalimantantengah__kabbaritoutara,Kalimantan Tengah,Kab. Barito Utara,2023,2023-2024,23833.478,6.11,6.11,4,False,True
+kalimantantengah__kabseruyan,Kalimantan Tengah,Kab. Seruyan,2023,2023-2024,30308.14,0.03,0.03,4,False,True
+kalimantantengah__kabgunungmas,Kalimantan Tengah,Kab. Gunung Mas,2023,2023-2024,35908.8825,0.0,0.0,4,False,True
+kalimantantengah__kabpulangpisau,Kalimantan Tengah,Kab. Pulang Pisau,2023,2023-2024,24860.3325,5.29,5.29,5,True,True
+kalimantantengah__kabbaritotimur,Kalimantan Tengah,Kab. Barito Timur,2023,2023-2024,16849.276,1.88,1.88,5,True,True
+kalimantantengah__kotapalangkaraya,Kalimantan Tengah,Kota Palangkaraya,2023,2023-2024,56945.11,94.7,24.0,5,True,True
+kalimantanselatan__kabkotabaru,Kalimantan Selatan,Kab. Kotabaru,2023,2023-2024,67082.2185,1.45,1.4,4,False,True
+kalimantanselatan__kabbanjar,Kalimantan Selatan,Kab. Banjar,2023,2023-2024,132335.3125,6.1,6.1,4,False,True
+kalimantanselatan__kabbaritokuala,Kalimantan Selatan,Kab. Barito Kuala,2023,2023-2024,36061.3065,74.21,27.45,5,True,True
+kalimantanselatan__kabtapin,Kalimantan Selatan,Kab. Tapin,2023,2023-2024,30566.122,73.49,17.11,5,True,True
+kalimantanselatan__kabhulusungaiselatan,Kalimantan Selatan,Kab. Hulu Sungai Selatan,2023,2023-2024,35506.762,61.45,14.6,5,True,True
+kalimantanselatan__kabhulusungaitengah,Kalimantan Selatan,Kab. Hulu Sungai Tengah,2023,2023-2024,38406.906,83.69,22.11,5,True,True
+kalimantanselatan__kabhulusungaiutara,Kalimantan Selatan,Kab. Hulu Sungai Utara,2023,2023-2024,33904.996,5.94,5.94,5,True,True
+kalimantanselatan__kabtabalong,Kalimantan Selatan,Kab. Tabalong,2023,2023-2024,42926.7375,90.34,6.76,5,True,True
+kalimantanselatan__kabtanahbumbu,Kalimantan Selatan,Kab. Tanah Bumbu,2023,2023-2024,62732.7325,72.74,16.96,4,False,True
+kalimantanselatan__kabbalangan,Kalimantan Selatan,Kab. Balangan,2023,2023-2024,21178.2855,19.37,19.37,5,True,True
+kalimantanselatan__kotabanjarmasin,Kalimantan Selatan,Kota Banjarmasin,2023,2023-2024,170275.42,23.0,23.0,5,True,True
+kalimantanselatan__kotabanjarbaru,Kalimantan Selatan,Kota Banjarbaru,2023,2023-2024,67854.4125,416.95,343.51,5,True,True
+kalimantantimur__kabpaser,Kalimantan Timur,Kab. Paser,2023,2023-2024,44299.9,6.26,6.2,5,True,True
+kalimantantimur__kabkutaikartanegara,Kalimantan Timur,Kab. Kutai Kartanegara,2023,2023-2024,117121.18,14.74,14.74,5,True,True
+kalimantantimur__kabkutaitimur,Kalimantan Timur,Kab. Kutai Timur,2023,2023-2024,77706.1275,3.67,3.31,4,False,True
+kalimantantimur__kabpenajampaserutara,Kalimantan Timur,Kab. Penajam Paser Utara,2023,2023-2024,35873.295,41.03,4.14,5,True,True
+kalimantantimur__kotabalikpapan,Kalimantan Timur,Kota Balikpapan,2023,2023-2024,193038.426,92.42,20.27,5,True,True
+kalimantantimur__kotasamarinda,Kalimantan Timur,Kota Samarinda,2023,2023-2024,218799.98,18.57,18.57,5,True,True
+kalimantantimur__kotabontang,Kalimantan Timur,Kota Bontang,2023,2023-2024,38829.4592,98.43,29.44,5,True,True
+kalimantanutara__kabnunukan,Kalimantan Utara,Kab. Nunukan,2023,2023-2024,15966.425,64.96,26.7,5,True,True
+kalimantanutara__kabtanatidung,Kalimantan Utara,Kab. Tana Tidung,2023,2023-2024,5234.83,92.79,0.75,4,False,True
+sulawesiutara__kabminahasa,Sulawesi Utara,Kab. Minahasa,2023,2023-2024,63922.6325,27.32,27.32,4,False,True
+sulawesiutara__kabkepulauansangihe,Sulawesi Utara,Kab. Kepulauan Sangihe,2023,2023-2024,24045.3058,1.64,1.58,5,True,True
+sulawesiutara__kabminahasaselatan,Sulawesi Utara,Kab. Minahasa Selatan,2023,2023-2024,35042.92,2.39,2.39,5,True,True
+sulawesiutara__kabminahasautara,Sulawesi Utara,Kab. Minahasa Utara,2023,2023-2024,43976.4775,56.86,0.58,4,False,True
+sulawesiutara__kabminahasatenggara,Sulawesi Utara,Kab. Minahasa Tenggara,2023,2023-2024,17127.26,0.05,0.05,4,False,True
+sulawesiutara__kabbolaangmongondowutara,Sulawesi Utara,Kab. Bolaang Mongondow Utara,2023,2023-2024,12343.278,0.33,0.33,4,False,True
+sulawesiutara__kabkepsiautagulandangbiaro,Sulawesi Utara,Kab. Kep. Siau Tagulandang Biaro,2023,2023-2024,10530.396,32.79,0.9,4,False,True
+sulawesiutara__kabbolaangmongondowselatan,Sulawesi Utara,Kab. Bolaang Mongondow Selatan,2023,2023-2024,10608.36,3.01,3.01,5,True,True
+sulawesiutara__kotamanado,Sulawesi Utara,Kota Manado,2023,2023-2024,106288.365,6.83,6.83,4,False,True
+sulawesiutara__kotabitung,Sulawesi Utara,Kota Bitung,2023,2023-2024,58055.221,0.06,0.06,5,True,True
+sulawesiutara__kotatomohon,Sulawesi Utara,Kota Tomohon,2023,2023-2024,18747.13,0.7,0.65,4,False,True
+sulawesiutara__kotakotamobagu,Sulawesi Utara,Kota Kotamobagu,2023,2023-2024,31661.049,82.16,8.84,5,True,True
+sulawesitengah__kabparigimoutong,Sulawesi Tengah,Kab. Parigi Moutong,2023,2023-2024,82947.8925,9.89,5.23,5,True,True
+sulawesitengah__kabbanggailaut,Sulawesi Tengah,Kab. Banggai Laut,2023,2023-2024,13672.9,1.43,1.43,4,False,True
+sulawesitengah__kotapalu,Sulawesi Tengah,Kota Palu,2023,2023-2024,70717.4725,0.4,0.39,5,True,True
+sulawesiselatan__kabkepulauanselayar,Sulawesi Selatan,Kab. Kepulauan Selayar,2023,2023-2024,20568.626,1.3,1.3,5,True,True
+sulawesiselatan__kabbulukumba,Sulawesi Selatan,Kab. Bulukumba,2023,2023-2024,66610.748,4.28,4.06,5,True,True
+sulawesiselatan__kabbantaeng,Sulawesi Selatan,Kab. Bantaeng,2023,2023-2024,30377.782,27.83,27.8,5,True,True
+sulawesiselatan__kabjeneponto,Sulawesi Selatan,Kab. Jeneponto,2023,2023-2024,60657.452,7.03,6.35,4,False,True
+sulawesiselatan__kabsinjai,Sulawesi Selatan,Kab. Sinjai,2023,2023-2024,39939.614,13.97,13.93,4,False,True
+sulawesiselatan__kabbone,Sulawesi Selatan,Kab. Bone,2023,2023-2024,148771.81,73.01,14.91,5,True,True
+sulawesiselatan__kabmaros,Sulawesi Selatan,Kab. Maros,2023,2023-2024,59962.054,69.35,14.47,5,True,True
+sulawesiselatan__kabbarru,Sulawesi Selatan,Kab. Barru,2023,2023-2024,28403.278,62.75,14.88,4,False,True
+sulawesiselatan__kabsoppeng,Sulawesi Selatan,Kab. Soppeng,2023,2023-2024,34463.154,77.37,11.28,5,True,True
+sulawesiselatan__kabwajo,Sulawesi Selatan,Kab. Wajo,2023,2023-2024,59528.58,0.47,0.28,4,False,True
+sulawesiselatan__kabsidenrengrappang,Sulawesi Selatan,Kab. Sidenreng Rappang,2023,2023-2024,47802.736,74.43,19.78,5,True,True
+sulawesiselatan__kabpinrang,Sulawesi Selatan,Kab. Pinrang,2023,2023-2024,67178.98,60.04,16.76,4,False,True
+sulawesiselatan__kabenrekang,Sulawesi Selatan,Kab. Enrekang,2023,2023-2024,37991.1893,50.55,23.65,5,True,True
+sulawesiselatan__kabluwutimur,Sulawesi Selatan,Kab. Luwu Timur,2023,2023-2024,44606.066,36.24,12.91,5,True,True
+sulawesiselatan__kotamakassar,Sulawesi Selatan,Kota Makassar,2023,2023-2024,376707.4115,4.09,4.09,5,True,True
+sulawesiselatan__kotaparepare,Sulawesi Selatan,Kota Parepare,2023,2023-2024,28956.7275,80.06,6.55,5,True,True
+sulawesiselatan__kotapalopo,Sulawesi Selatan,Kota Palopo,2023,2023-2024,34833.2275,1.8,1.68,5,True,True
+sulawesitenggara__kotakendari,Sulawesi Tenggara,Kota Kendari,2023,2023-2024,88420.7573,87.52,4.96,4,False,True
+gorontalo__kotagorontalo,Gorontalo,Kota Gorontalo,2023,2023-2024,51918.8775,22.43,22.39,4,False,True
+sulawesibarat__kabmajene,Sulawesi Barat,Kab. Majene,2023,2023-2024,25898.94,2.88,2.86,4,False,True
+malukuutara__kotatidorekepulauan,Maluku Utara,Kota Tidore Kepulauan,2023,2023-2024,17317.498,74.0,9.97,4,False,True
+papua__kabjayapura,Papua,Kab. Jayapura,2023,2023-2024,36967.3825,7.6,7.6,4,False,True
+papua__kabbiaknumfor,Papua,Kab. Biak Numfor,2023,2023-2024,21434.552,18.31,16.94,4,False,True
+papua__kabkeerom,Papua,Kab. Keerom,2023,2023-2024,9694.546,26.11,0.02,5,True,True
+papua__kotajayapura,Papua,Kota Jayapura,2023,2023-2024,88282.842,3.58,3.58,5,True,True
+papuabarat__kabmanokwari,Papua Barat,Kab. Manokwari,2023,2023-2024,65849.34,0.55,0.55,5,True,True
+papuaselatan__kabasmat,Papua Selatan,Kab. Asmat,2023,2023-2024,16965.2,0.9,0.9,5,True,True
+aceh__kabacehselatan,Aceh,Kab. Aceh Selatan,2024,2023-2024,34963.35,0.0,0.0,4,False,True
+aceh__kabacehtimur,Aceh,Kab. Aceh Timur,2024,2023-2024,67363.086,43.77,1.27,4,False,True
+aceh__kabsimeulue,Aceh,Kab. Simeulue,2024,2023-2024,16673.9326,3.75,3.75,4,False,True
+aceh__kabgayolues,Aceh,Kab. Gayo Lues,2024,2023-2024,15308.976,0.0,0.0,4,False,True
+aceh__kabacehjaya,Aceh,Kab. Aceh Jaya,2024,2023-2024,18373.005,1.7,1.7,4,False,True
+aceh__kabbenermeriah,Aceh,Kab. Bener Meriah,2024,2023-2024,25117.256,58.42,7.23,4,False,True
+aceh__kotabandaaceh,Aceh,Kota Banda Aceh,2024,2023-2024,94679.613,16.26,16.26,5,True,True
+aceh__kotasabang,Aceh,Kota Sabang,2024,2023-2024,6354.942,73.29,0.0,5,True,True
+aceh__kotalangsa,Aceh,Kota Langsa,2024,2023-2024,35538.225,75.28,3.31,5,True,True
+aceh__kotasubulussalam,Aceh,Kota Subulussalam,2024,2023-2024,17843.025,0.51,0.51,4,False,True
+sumaterautara__kablangkat,Sumatera Utara,Kab. Langkat,2024,2023-2024,194674.7575,9.78,0.76,5,True,True
+sumaterautara__kabdeliserdang,Sumatera Utara,Kab. Deli Serdang,2024,2023-2024,411232.36,60.33,20.98,5,True,True
+sumaterautara__kabsimalungun,Sumatera Utara,Kab. Simalungun,2024,2023-2024,189055.4,0.07,0.07,4,False,True
+sumaterautara__kabtoba,Sumatera Utara,Kab. Toba,2024,2023-2024,40278.845,2.79,2.78,4,False,True
+sumaterautara__kabhumbanghasundutan,Sumatera Utara,Kab. Humbang Hasundutan,2024,2023-2024,22414.65,67.0,8.01,4,False,True
+sumaterautara__kotamedan,Sumatera Utara,Kota Medan,2024,2023-2024,632149.413,95.42,23.46,5,True,True
+sumaterabarat__kabpesisirselatan,Sumatera Barat,Kab. Pesisir Selatan,2024,2023-2024,57526.3725,39.64,16.67,5,True,True
+sumaterabarat__kabsijunjung,Sumatera Barat,Kab. Sijunjung,2024,2023-2024,36565.7803,22.61,22.6,4,False,True
+sumaterabarat__kabtanahdatar,Sumatera Barat,Kab. Tanah Datar,2024,2023-2024,47943.05,59.28,21.82,5,True,True
+sumaterabarat__kabagam,Sumatera Barat,Kab. Agam,2024,2023-2024,81582.8874,55.25,14.08,5,True,True
+sumaterabarat__kablimapuluhkota,Sumatera Barat,Kab. Lima Puluh Kota,2024,2023-2024,58558.556,18.43,18.43,5,True,True
+sumaterabarat__kabpasaman,Sumatera Barat,Kab. Pasaman,2024,2023-2024,46439.68,56.68,18.63,4,False,True
+sumaterabarat__kabdharmasraya,Sumatera Barat,Kab. Dharmasraya,2024,2023-2024,44200.04,0.24,0.0,5,True,True
+sumaterabarat__kabsolokselatan,Sumatera Barat,Kab. Solok Selatan,2024,2023-2024,27964.84,24.96,24.94,4,False,True
+sumaterabarat__kotasolok,Sumatera Barat,Kota Solok,2024,2023-2024,21438.2385,99.4,18.05,5,True,True
+sumaterabarat__kotasawahlunto,Sumatera Barat,Kota Sawahlunto,2024,2023-2024,6988.44,94.07,21.51,5,True,True
+sumaterabarat__kotapadangpanjang,Sumatera Barat,Kota Padang Panjang,2024,2023-2024,18508.712,12.67,12.51,5,True,True
+sumaterabarat__kotabukittinggi,Sumatera Barat,Kota Bukittinggi,2024,2023-2024,48542.3136,13.9,13.77,4,False,True
+sumaterabarat__kotapayakumbuh,Sumatera Barat,Kota Payakumbuh,2024,2023-2024,34821.7,15.92,15.91,5,True,True
+riau__kabsiak,Riau,Kab. Siak,2024,2023-2024,70104.674,48.02,13.95,4,False,True
+riau__kabkuantansingingi,Riau,Kab. Kuantan Singingi,2024,2023-2024,53434.394,63.53,18.13,4,False,True
+riau__kotapekanbaru,Riau,Kota Pekanbaru,2024,2023-2024,369019.818,2.45,2.45,5,True,True
+riau__kotadumai,Riau,Kota Dumai,2024,2023-2024,62696.5975,11.57,11.56,5,True,True
+jambi__kabbungo,Jambi,Kab. Bungo,2024,2023-2024,55029.3,33.62,33.61,5,True,True
+jambi__kotajambi,Jambi,Kota Jambi,2024,2023-2024,163516.42,92.88,12.14,4,False,True
+jambi__kotasungaipenuh,Jambi,Kota Sungai Penuh,2024,2023-2024,18655.88,29.37,29.36,4,False,True
+sumateraselatan__kabogankomeringulu,Sumatera Selatan,Kab. Ogan Komering Ulu,2024,2023-2024,56552.808,22.02,22.01,4,False,True
+sumateraselatan__kabmuaraenim,Sumatera Selatan,Kab. Muara Enim,2024,2023-2024,85838.072,58.12,22.15,5,True,True
+sumateraselatan__kablahat,Sumatera Selatan,Kab. Lahat,2024,2023-2024,100498.3081,36.28,9.22,4,False,True
+sumateraselatan__kabmusibanyuasin,Sumatera Selatan,Kab. Musi Banyuasin,2024,2023-2024,103264.34,36.77,19.94,5,True,True
+sumateraselatan__kabogankomeringulutimur,Sumatera Selatan,Kab. Ogan Komering Ulu Timur,2024,2023-2024,102609.822,47.69,1.79,5,True,True
+sumateraselatan__kotaprabumulih,Sumatera Selatan,Kota Prabumulih,2024,2023-2024,37104.08,20.86,20.83,5,True,True
+bengkulu__kabseluma,Bengkulu,Kab. Seluma,2024,2023-2024,39238.595,0.0,0.0,4,False,True
+bengkulu__kablebong,Bengkulu,Kab. Lebong,2024,2023-2024,16757.296,0.0,0.0,4,False,True
+lampung__kabtanggamus,Lampung,Kab. Tanggamus,2024,2023-2024,136404.5004,12.87,5.1,4,False,True
+lampung__kabwaykanan,Lampung,Kab. Way Kanan,2024,2023-2024,71506.858,12.94,1.41,4,False,True
+lampung__kabpringsewu,Lampung,Kab. Pringsewu,2024,2023-2024,63834.412,11.76,11.75,4,False,True
+lampung__kotabandarlampung,Lampung,Kota Bandar Lampung,2024,2023-2024,281100.8445,0.03,0.03,5,True,True
+kepulauanbangkabelitung__kabbelitung,Kepulauan Bangka Belitung,Kab. Belitung,2024,2023-2024,34947.655,13.68,13.67,5,True,True
+kepulauanbangkabelitung__kabbangkaselatan,Kepulauan Bangka Belitung,Kab. Bangka Selatan,2024,2023-2024,31547.534,68.22,19.55,4,False,True
+kepulauanbangkabelitung__kabbangkatengah,Kepulauan Bangka Belitung,Kab. Bangka Tengah,2024,2023-2024,41510.8368,19.04,19.04,5,True,True
+kepulauanbangkabelitung__kabbelitungtimur,Kepulauan Bangka Belitung,Kab. Belitung Timur,2024,2023-2024,19289.666,67.46,11.37,4,False,True
+kepulauanriau__kabbintan,Kepulauan Riau,Kab. Bintan,2024,2023-2024,20858.447,9.1,8.64,5,True,True
+kepulauanriau__kabkarimun,Kepulauan Riau,Kab. Karimun,2024,2023-2024,67284.392,45.43,11.63,5,True,True
+kepulauanriau__kabnatuna,Kepulauan Riau,Kab. Natuna,2024,2023-2024,12266.482,13.21,13.21,4,False,True
+kepulauanriau__kotatanjungpinang,Kepulauan Riau,Kota Tanjung Pinang,2024,2023-2024,56930.51,82.47,26.09,5,True,True
+dkijakarta__kotaadmjakartapusat,DKI Jakarta,Kota Adm. Jakarta Pusat,2024,2023-2024,312221.09,98.48,19.51,5,True,True
+dkijakarta__kotaadmjakartautara,DKI Jakarta,Kota Adm. Jakarta Utara,2024,2023-2024,509694.4995,19.76,19.76,5,True,True
+dkijakarta__kotaadmjakartaselatan,DKI Jakarta,Kota Adm. Jakarta Selatan,2024,2023-2024,725690.82,98.39,26.49,5,True,True
+dkijakarta__kotaadmjakartatimur,DKI Jakarta,Kota Adm. Jakarta Timur,2024,2023-2024,859045.0464,97.76,25.84,5,True,True
+jawabarat__kabbandung,Jawa Barat,Kab. Bandung,2024,2023-2024,478956.723,36.49,24.37,5,True,True
+jawabarat__kabgarut,Jawa Barat,Kab. Garut,2024,2023-2024,418262.6086,13.39,13.37,4,False,True
+jawabarat__kabciamis,Jawa Barat,Kab. Ciamis,2024,2023-2024,182871.424,80.79,57.6,4,False,True
+jawabarat__kabsumedang,Jawa Barat,Kab. Sumedang,2024,2023-2024,176030.01,5.17,5.17,5,True,True
+jawabarat__kabindramayu,Jawa Barat,Kab. Indramayu,2024,2023-2024,414835.7769,26.4,8.21,4,False,True
+jawabarat__kabbekasi,Jawa Barat,Kab. Bekasi,2024,2023-2024,614462.316,0.29,0.29,4,False,True
+jawabarat__kotabogor,Jawa Barat,Kota Bogor,2024,2023-2024,275707.63,93.73,24.45,5,True,True
+jawabarat__kotabandung,Jawa Barat,Kota Bandung,2024,2023-2024,546151.49,21.92,21.92,5,True,True
+jawabarat__kotacirebon,Jawa Barat,Kota Cirebon,2024,2023-2024,78969.28,10.88,10.87,4,False,True
+jawabarat__kotabekasi,Jawa Barat,Kota Bekasi,2024,2023-2024,645426.9815,5.91,5.91,4,False,True
+jawabarat__kotadepok,Jawa Barat,Kota Depok,2024,2023-2024,497529.02,16.22,16.22,4,False,True
+jawabarat__kotatasikmalaya,Jawa Barat,Kota Tasikmalaya,2024,2023-2024,122229.448,18.02,18.02,4,False,True
+jawabarat__kotabanjar,Jawa Barat,Kota Banjar,2024,2023-2024,31828.0,88.96,32.58,4,False,True
+jawatengah__kabcilacap,Jawa Tengah,Kab. Cilacap,2024,2023-2024,351771.64,19.72,10.65,5,True,True
+jawatengah__kabpurworejo,Jawa Tengah,Kab. Purworejo,2024,2023-2024,117937.34,46.65,24.07,5,True,True
+jawatengah__kabwonosobo,Jawa Tengah,Kab. Wonosobo,2024,2023-2024,132810.944,50.9,15.17,5,True,True
+jawatengah__kabmagelang,Jawa Tengah,Kab. Magelang,2024,2023-2024,244077.5075,63.54,28.26,4,False,True
+jawatengah__kabboyolali,Jawa Tengah,Kab. Boyolali,2024,2023-2024,109424.6,61.22,27.19,5,True,True
+jawatengah__kabklaten,Jawa Tengah,Kab. Klaten,2024,2023-2024,238699.5705,52.24,26.55,4,False,True
+jawatengah__kabsukoharjo,Jawa Tengah,Kab. Sukoharjo,2024,2023-2024,133804.912,78.33,15.45,5,True,True
+jawatengah__kabwonogiri,Jawa Tengah,Kab. Wonogiri,2024,2023-2024,127166.54,56.3,38.87,5,True,True
+jawatengah__kabkaranganyar,Jawa Tengah,Kab. Karanganyar,2024,2023-2024,139446.936,0.01,0.01,4,False,True
+jawatengah__kabsragen,Jawa Tengah,Kab. Sragen,2024,2023-2024,218449.215,67.35,33.43,5,True,True
+jawatengah__kabrembang,Jawa Tengah,Kab. Rembang,2024,2023-2024,97163.146,14.35,14.35,4,False,True
+jawatengah__kabpati,Jawa Tengah,Kab. Pati,2024,2023-2024,248083.93,42.84,15.03,5,True,True
+jawatengah__kabkudus,Jawa Tengah,Kab. Kudus,2024,2023-2024,160202.3325,19.46,19.46,4,False,True
+jawatengah__kabjepara,Jawa Tengah,Kab. Jepara,2024,2023-2024,157915.9908,50.52,14.66,5,True,True
+jawatengah__kabdemak,Jawa Tengah,Kab. Demak,2024,2023-2024,228667.025,0.07,0.07,4,False,True
+jawatengah__kabsemarang,Jawa Tengah,Kab. Semarang,2024,2023-2024,196718.94,59.67,14.4,5,True,True
+jawatengah__kabtemanggung,Jawa Tengah,Kab. Temanggung,2024,2023-2024,148153.135,31.26,31.11,5,True,True
+jawatengah__kabkendal,Jawa Tengah,Kab. Kendal,2024,2023-2024,159584.716,0.74,0.74,4,False,True
+jawatengah__kabbatang,Jawa Tengah,Kab. Batang,2024,2023-2024,172449.1082,7.6,7.57,4,False,True
+jawatengah__kabpekalongan,Jawa Tengah,Kab. Pekalongan,2024,2023-2024,147078.064,4.37,3.21,4,False,True
+jawatengah__kabpemalang,Jawa Tengah,Kab. Pemalang,2024,2023-2024,172397.8293,39.69,39.69,5,True,True
+jawatengah__kabtegal,Jawa Tengah,Kab. Tegal,2024,2023-2024,241609.56,17.24,17.24,5,True,True
+jawatengah__kabbrebes,Jawa Tengah,Kab. Brebes,2024,2023-2024,372861.5525,1.63,1.63,5,True,True
+jawatengah__kotamagelang,Jawa Tengah,Kota Magelang,2024,2023-2024,29515.1045,94.75,16.95,5,True,True
+jawatengah__kotasalatiga,Jawa Tengah,Kota Salatiga,2024,2023-2024,41995.3524,96.18,27.53,5,True,True
+jawatengah__kotasemarang,Jawa Tengah,Kota Semarang,2024,2023-2024,434243.9675,27.47,27.46,5,True,True
+daerahistimewayogyakarta__kabkulonprogo,Daerah Istimewa Yogyakarta,Kab. Kulon Progo,2024,2023-2024,79177.1899,45.61,31.04,5,True,True
+daerahistimewayogyakarta__kabgunungkidul,Daerah Istimewa Yogyakarta,Kab. Gunungkidul,2024,2023-2024,134318.32,34.82,20.07,4,False,True
+daerahistimewayogyakarta__kabsleman,Daerah Istimewa Yogyakarta,Kab. Sleman,2024,2023-2024,219653.642,22.71,14.25,5,True,True
+daerahistimewayogyakarta__kotayogyakarta,Daerah Istimewa Yogyakarta,Kota Yogyakarta,2024,2023-2024,121356.66,84.06,37.52,4,False,True
+jawatimur__kabpacitan,Jawa Timur,Kab. Pacitan,2024,2023-2024,111204.1485,29.75,19.5,5,True,True
+jawatimur__kabponorogo,Jawa Timur,Kab. Ponorogo,2024,2023-2024,140087.0,32.65,24.3,5,True,True
+jawatimur__kabtrenggalek,Jawa Timur,Kab. Trenggalek,2024,2023-2024,110391.914,45.89,11.49,5,True,True
+jawatimur__kabtulungagung,Jawa Timur,Kab. Tulungagung,2024,2023-2024,164395.27,30.29,30.29,4,False,True
+jawatimur__kabblitar,Jawa Timur,Kab. Blitar,2024,2023-2024,152206.6425,61.07,7.53,5,True,True
+jawatimur__kabkediri,Jawa Timur,Kab. Kediri,2024,2023-2024,245930.284,29.57,8.97,4,False,True
+jawatimur__kablumajang,Jawa Timur,Kab. Lumajang,2024,2023-2024,199180.68,49.47,11.7,5,True,True
+jawatimur__kabbanyuwangi,Jawa Timur,Kab. Banyuwangi,2024,2023-2024,306270.96,60.97,36.96,4,False,True
+jawatimur__kabsitubondo,Jawa Timur,Kab. Situbondo,2024,2023-2024,93669.4481,13.07,9.54,5,True,True
+jawatimur__kabjombang,Jawa Timur,Kab. Jombang,2024,2023-2024,193583.444,45.03,15.35,5,True,True
+jawatimur__kabnganjuk,Jawa Timur,Kab. Nganjuk,2024,2023-2024,167098.168,22.3,22.29,5,True,True
+jawatimur__kabmagetan,Jawa Timur,Kab. Magetan,2024,2023-2024,100976.228,74.22,56.54,5,True,True
+jawatimur__kabngawi,Jawa Timur,Kab. Ngawi,2024,2023-2024,135732.55,26.67,17.24,5,True,True
+jawatimur__kabbojonegoro,Jawa Timur,Kab. Bojonegoro,2024,2023-2024,134329.3659,28.24,12.96,4,False,True
+jawatimur__kabtuban,Jawa Timur,Kab. Tuban,2024,2023-2024,192907.8144,62.48,25.29,5,True,True
+jawatimur__kablamongan,Jawa Timur,Kab. Lamongan,2024,2023-2024,202331.91,14.71,14.71,4,False,True
+jawatimur__kabgresik,Jawa Timur,Kab. Gresik,2024,2023-2024,146814.5307,74.08,21.61,4,False,True
+jawatimur__kabpamekasan,Jawa Timur,Kab. Pamekasan,2024,2023-2024,102470.1,61.45,14.26,5,True,True
+jawatimur__kabsumenep,Jawa Timur,Kab. Sumenep,2024,2023-2024,133059.9149,18.49,6.92,5,True,True
+jawatimur__kotakediri,Jawa Timur,Kota Kediri,2024,2023-2024,66532.273,9.12,9.11,5,True,True
+jawatimur__kotablitar,Jawa Timur,Kota Blitar,2024,2023-2024,28263.775,97.68,18.71,5,True,True
+jawatimur__kotamalang,Jawa Timur,Kota Malang,2024,2023-2024,266901.57,98.93,31.83,5,True,True
+jawatimur__kotaprobolinggo,Jawa Timur,Kota Probolinggo,2024,2023-2024,44483.645,73.54,17.44,5,True,True
+jawatimur__kotapasuruan,Jawa Timur,Kota Pasuruan,2024,2023-2024,54335.882,88.16,20.71,5,True,True
+jawatimur__kotamojokerto,Jawa Timur,Kota Mojokerto,2024,2023-2024,36226.07,95.32,11.12,4,False,True
+jawatimur__kotamadiun,Jawa Timur,Kota Madiun,2024,2023-2024,45287.3933,23.06,22.1,5,True,True
+jawatimur__kotasurabaya,Jawa Timur,Kota Surabaya,2024,2023-2024,660946.818,98.68,13.8,5,True,True
+jawatimur__kotabatu,Jawa Timur,Kota Batu,2024,2023-2024,52910.59,75.89,25.5,4,False,True
+banten__kablebak,Banten,Kab. Lebak,2024,2023-2024,223608.344,13.28,3.44,4,False,True
+banten__kabserang,Banten,Kab. Serang,2024,2023-2024,438206.517,0.93,0.93,5,True,True
+banten__kotacilegon,Banten,Kota Cilegon,2024,2023-2024,131735.68,2.04,2.04,5,True,True
+banten__kotaserang,Banten,Kota Serang,2024,2023-2024,225318.4566,10.11,9.62,4,False,True
+banten__kotatangerangselatan,Banten,Kota Tangerang Selatan,2024,2023-2024,384635.9196,57.16,7.15,5,True,True
+bali__kabjembrana,Bali,Kab. Jembrana,2024,2023-2024,60106.9225,26.7,21.63,5,True,True
+bali__kabtabanan,Bali,Kab. Tabanan,2024,2023-2024,86571.065,0.93,0.93,4,False,True
+bali__kabbadung,Bali,Kab. Badung,2024,2023-2024,199810.1469,73.38,30.72,5,True,True
+bali__kabgianyar,Bali,Kab. Gianyar,2024,2023-2024,205129.64,17.99,17.99,5,True,True
+bali__kabbangli,Bali,Kab. Bangli,2024,2023-2024,41557.878,20.09,19.84,5,True,True
+bali__kabkarangasem,Bali,Kab. Karangasem,2024,2023-2024,102643.475,6.12,6.12,4,False,True
+bali__kabbuleleng,Bali,Kab. Buleleng,2024,2023-2024,150779.675,68.64,8.73,5,True,True
+bali__kotadenpasar,Bali,Kota Denpasar,2024,2023-2024,366806.75,17.2,17.2,5,True,True
+nusatenggarabarat__kablomboktimur,Nusa Tenggara Barat,Kab. Lombok Timur,2024,2023-2024,203141.772,32.34,12.82,4,False,True
+nusatenggarabarat__kabsumbawa,Nusa Tenggara Barat,Kab. Sumbawa,2024,2023-2024,95996.46,5.12,5.12,4,False,True
+nusatenggaratimur__kabmanggaraibarat,Nusa Tenggara Timur,Kab. Manggarai Barat,2024,2023-2024,53050.56,4.64,4.64,4,False,True
+nusatenggaratimur__kotakupang,Nusa Tenggara Timur,Kota Kupang,2024,2023-2024,85160.34,8.07,8.07,5,True,True
+kalimantanbarat__kabsambas,Kalimantan Barat,Kab. Sambas,2024,2023-2024,142551.699,10.74,1.1,5,True,True
+kalimantanbarat__kabmempawah,Kalimantan Barat,Kab. Mempawah,2024,2023-2024,30500.6293,0.02,0.01,5,True,True
+kalimantanbarat__kabsanggau,Kalimantan Barat,Kab. Sanggau,2024,2023-2024,92630.43,0.02,0.02,5,True,True
+kalimantanbarat__kabmelawi,Kalimantan Barat,Kab. Melawi,2024,2023-2024,31769.6,0.18,0.18,4,False,True
+kalimantanbarat__kotapontianak,Kalimantan Barat,Kota Pontianak,2024,2023-2024,150366.276,25.2,25.2,5,True,True
+kalimantanbarat__kotasingkawang,Kalimantan Barat,Kota Singkawang,2024,2023-2024,35483.1976,99.62,11.85,5,True,True
+kalimantantengah__kabkotawaringinbarat,Kalimantan Tengah,Kab. Kotawaringin Barat,2024,2023-2024,51052.55,81.05,15.8,4,False,True
+kalimantantengah__kabkapuas,Kalimantan Tengah,Kab. Kapuas,2024,2023-2024,77596.445,13.25,1.93,5,True,True
+kalimantantengah__kabseruyan,Kalimantan Tengah,Kab. Seruyan,2024,2023-2024,31262.98,0.81,0.81,4,False,True
+kalimantantengah__kabgunungmas,Kalimantan Tengah,Kab. Gunung Mas,2024,2023-2024,35908.8825,0.0,0.0,4,False,True
+kalimantantengah__kabpulangpisau,Kalimantan Tengah,Kab. Pulang Pisau,2024,2023-2024,25221.5,7.14,4.76,5,True,True
+kalimantantengah__kabbaritotimur,Kalimantan Tengah,Kab. Barito Timur,2024,2023-2024,17127.552,1.72,1.72,5,True,True
+kalimantantengah__kotapalangkaraya,Kalimantan Tengah,Kota Palangkaraya,2024,2023-2024,58491.25,98.07,26.9,5,True,True
+kalimantanselatan__kabkotabaru,Kalimantan Selatan,Kab. Kotabaru,2024,2023-2024,66175.4308,18.21,1.64,4,False,True
+kalimantanselatan__kabbanjar,Kalimantan Selatan,Kab. Banjar,2024,2023-2024,133381.0375,35.58,19.16,4,False,True
+kalimantanselatan__kabbaritokuala,Kalimantan Selatan,Kab. Barito Kuala,2024,2023-2024,36602.127,72.74,26.24,5,True,True
+kalimantanselatan__kabtapin,Kalimantan Selatan,Kab. Tapin,2024,2023-2024,28892.378,78.56,18.08,5,True,True
+kalimantanselatan__kabhulusungaiselatan,Kalimantan Selatan,Kab. Hulu Sungai Selatan,2024,2023-2024,35624.292,73.03,22.75,5,True,True
+kalimantanselatan__kabhulusungaitengah,Kalimantan Selatan,Kab. Hulu Sungai Tengah,2024,2023-2024,48975.7,57.79,14.54,5,True,True
+kalimantanselatan__kabhulusungaiutara,Kalimantan Selatan,Kab. Hulu Sungai Utara,2024,2023-2024,34609.154,0.06,0.06,5,True,True
+kalimantanselatan__kabtabalong,Kalimantan Selatan,Kab. Tabalong,2024,2023-2024,43092.7943,78.69,4.35,5,True,True
+kalimantanselatan__kabtanahbumbu,Kalimantan Selatan,Kab. Tanah Bumbu,2024,2023-2024,64117.1775,93.04,19.52,4,False,True
+kalimantanselatan__kabbalangan,Kalimantan Selatan,Kab. Balangan,2024,2023-2024,21452.5465,20.09,20.09,5,True,True
+kalimantanselatan__kotabanjarmasin,Kalimantan Selatan,Kota Banjarmasin,2024,2023-2024,173647.2535,27.84,22.26,5,True,True
+kalimantanselatan__kotabanjarbaru,Kalimantan Selatan,Kota Banjarbaru,2024,2023-2024,69690.9465,94.58,22.37,5,True,True
+kalimantantimur__kabpaser,Kalimantan Timur,Kab. Paser,2024,2023-2024,46341.67,73.68,12.23,5,True,True
+kalimantantimur__kabkutaikartanegara,Kalimantan Timur,Kab. Kutai Kartanegara,2024,2023-2024,136061.62,12.0,12.0,5,True,True
+kalimantantimur__kabkutaitimur,Kalimantan Timur,Kab. Kutai Timur,2024,2023-2024,81915.125,8.97,8.78,4,False,True
+kalimantantimur__kabpenajampaserutara,Kalimantan Timur,Kab. Penajam Paser Utara,2024,2023-2024,36877.2275,63.28,12.69,5,True,True
+kalimantantimur__kotabalikpapan,Kalimantan Timur,Kota Balikpapan,2024,2023-2024,197352.799,97.67,26.42,5,True,True
+kalimantantimur__kotasamarinda,Kalimantan Timur,Kota Samarinda,2024,2023-2024,225152.9875,14.85,14.78,5,True,True
+kalimantantimur__kotabontang,Kalimantan Timur,Kota Bontang,2024,2023-2024,39206.1684,98.5,27.54,5,True,True
+kalimantanutara__kabnunukan,Kalimantan Utara,Kab. Nunukan,2024,2023-2024,16703.798,83.7,27.63,5,True,True
+kalimantanutara__kabtanatidung,Kalimantan Utara,Kab. Tana Tidung,2024,2023-2024,4276.486,67.81,1.42,4,False,True
+sulawesiutara__kabminahasa,Sulawesi Utara,Kab. Minahasa,2024,2023-2024,64432.355,26.02,26.02,4,False,True
+sulawesiutara__kabkepulauansangihe,Sulawesi Utara,Kab. Kepulauan Sangihe,2024,2023-2024,20529.644,54.7,1.8,5,True,True
+sulawesiutara__kabminahasaselatan,Sulawesi Utara,Kab. Minahasa Selatan,2024,2023-2024,31764.052,40.14,5.41,5,True,True
+sulawesiutara__kabminahasautara,Sulawesi Utara,Kab. Minahasa Utara,2024,2023-2024,43976.4775,54.28,0.05,4,False,True
+sulawesiutara__kabminahasatenggara,Sulawesi Utara,Kab. Minahasa Tenggara,2024,2023-2024,17418.53,0.19,0.19,4,False,True
+sulawesiutara__kabbolaangmongondowutara,Sulawesi Utara,Kab. Bolaang Mongondow Utara,2024,2023-2024,12572.206,54.7,0.09,4,False,True
+sulawesiutara__kabkepsiautagulandangbiaro,Sulawesi Utara,Kab. Kep. Siau Tagulandang Biaro,2024,2023-2024,10640.918,1.15,1.1,4,False,True
+sulawesiutara__kabbolaangmongondowselatan,Sulawesi Utara,Kab. Bolaang Mongondow Selatan,2024,2023-2024,11004.604,1.34,1.34,5,True,True
+sulawesiutara__kotamanado,Sulawesi Utara,Kota Manado,2024,2023-2024,108059.8378,8.33,8.33,4,False,True
+sulawesiutara__kotabitung,Sulawesi Utara,Kota Bitung,2024,2023-2024,54861.982,0.02,0.02,5,True,True
+sulawesiutara__kotatomohon,Sulawesi Utara,Kota Tomohon,2024,2023-2024,18747.13,72.33,0.29,4,False,True
+sulawesiutara__kotakotamobagu,Sulawesi Utara,Kota Kotamobagu,2024,2023-2024,31626.812,78.19,7.82,5,True,True
+sulawesitengah__kabdonggala,Sulawesi Tengah,Kab. Donggala,2024,2023-2024,45011.8,19.32,2.11,4,False,True
+sulawesitengah__kabparigimoutong,Sulawesi Tengah,Kab. Parigi Moutong,2024,2023-2024,83408.1575,8.31,4.15,5,True,True
+sulawesitengah__kabbanggailaut,Sulawesi Tengah,Kab. Banggai Laut,2024,2023-2024,14124.5875,1.55,1.55,4,False,True
+sulawesitengah__kotapalu,Sulawesi Tengah,Kota Palu,2024,2023-2024,71167.5175,95.36,2.9,5,True,True
+sulawesiselatan__kabkepulauanselayar,Sulawesi Selatan,Kab. Kepulauan Selayar,2024,2023-2024,20746.6,2.18,2.18,5,True,True
+sulawesiselatan__kabbulukumba,Sulawesi Selatan,Kab. Bulukumba,2024,2023-2024,67942.998,12.35,10.53,5,True,True
+sulawesiselatan__kabbantaeng,Sulawesi Selatan,Kab. Bantaeng,2024,2023-2024,30896.958,32.13,32.12,5,True,True
+sulawesiselatan__kabjeneponto,Sulawesi Selatan,Kab. Jeneponto,2024,2023-2024,61337.958,8.03,7.27,4,False,True
+sulawesiselatan__kabsinjai,Sulawesi Selatan,Kab. Sinjai,2024,2023-2024,40335.274,16.62,16.17,4,False,True
+sulawesiselatan__kabbone,Sulawesi Selatan,Kab. Bone,2024,2023-2024,149743.075,72.59,14.47,5,True,True
+sulawesiselatan__kabmaros,Sulawesi Selatan,Kab. Maros,2024,2023-2024,60385.6,69.3,15.71,5,True,True
+sulawesiselatan__kabbarru,Sulawesi Selatan,Kab. Barru,2024,2023-2024,28664.91,63.32,16.02,4,False,True
+sulawesiselatan__kabsoppeng,Sulawesi Selatan,Kab. Soppeng,2024,2023-2024,35179.43,77.89,11.48,5,True,True
+sulawesiselatan__kabsidenrengrappang,Sulawesi Selatan,Kab. Sidenreng Rappang,2024,2023-2024,48288.332,74.33,19.53,5,True,True
+sulawesiselatan__kabpinrang,Sulawesi Selatan,Kab. Pinrang,2024,2023-2024,68522.47,61.87,18.01,4,False,True
+sulawesiselatan__kabenrekang,Sulawesi Selatan,Kab. Enrekang,2024,2023-2024,38248.0763,45.16,18.44,5,True,True
+sulawesiselatan__kabluwutimur,Sulawesi Selatan,Kab. Luwu Timur,2024,2023-2024,45045.38,13.12,13.11,5,True,True
+sulawesiselatan__kotamakassar,Sulawesi Selatan,Kota Makassar,2024,2023-2024,388381.8708,1.56,1.56,5,True,True
+sulawesiselatan__kotaparepare,Sulawesi Selatan,Kota Parepare,2024,2023-2024,29535.8,81.42,7.48,5,True,True
+sulawesiselatan__kotapalopo,Sulawesi Selatan,Kota Palopo,2024,2023-2024,32398.495,76.97,7.98,5,True,True
+sulawesitenggara__kotakendari,Sulawesi Tenggara,Kota Kendari,2024,2023-2024,92291.4399,96.12,28.89,4,False,True
+gorontalo__kotagorontalo,Gorontalo,Kota Gorontalo,2024,2023-2024,52213.98,22.89,22.87,4,False,True
+sulawesibarat__kabmajene,Sulawesi Barat,Kab. Majene,2024,2023-2024,33098.2,2.26,2.22,4,False,True
+papua__kabjayapura,Papua,Kab. Jayapura,2024,2023-2024,37188.39,4.84,4.84,4,False,True
+papua__kabkeerom,Papua,Kab. Keerom,2024,2023-2024,9271.0,2.6,0.0,5,True,True
+papua__kotajayapura,Papua,Kota Jayapura,2024,2023-2024,88518.486,3.61,3.57,5,True,True
+papuabarat__kabmanokwari,Papua Barat,Kab. Manokwari,2024,2023-2024,76650.0,1.43,1.43,5,True,True
+papuaselatan__kabasmat,Papua Selatan,Kab. Asmat,2024,2023-2024,17305.38,0.63,0.63,5,True,True

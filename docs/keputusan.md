@@ -96,7 +96,7 @@ menarik bukan alasan. Bila tetap diubah, laporkan hasil sebelum dan sesudah peru
 - Hasil dibaca sebagai pola dan asosiasi, bukan sebab-akibat.
 
 ## 7. Revisi dan penambahan
-Format: tanggal, jenis (koreksi, penambahan, atau perubahan aturan), isi, alasan.
+Format: tanggal, jenis (koreksi, penambahan, klarifikasi, atau perubahan aturan), isi, alasan.
 Perubahan aturan klaster, peringkat, atau skenario sesudah pembekuan: belum ada.
 
 ### 2026-12-08, koreksi berkas konfigurasi
@@ -113,35 +113,77 @@ Perubahan aturan klaster, peringkat, atau skenario sesudah pembekuan: belum ada.
 - Aturan `lonjakan_timbulan` ditambahkan ke `anomali_data`: robust z > 3,5 pada log rasio timbulan
   antartahun, hanya panel tetap. Ambang 3,5 adalah konvensi. Berfungsi sebagai bendera "perlu
   dilihat", bukan penanda data salah.
+- Aturan `persen_kelola_nol` ditambahkan ke `anomali_data` sebagai bendera "belum tentu nol nyata".
 - Istilah di dashboard: daerah yang tidak ada di tabel suatu tahun diberi label "tidak ada di data
   SIPSN". Dari 25 file tidak bisa dibedakan daerah yang belum melapor dari daerah yang tidak
   dipublikasikan, sehingga label "belum melapor" saja tidak dipakai tanpa catatan itu.
 - Penyebut persentase cakupan = 475 wilayah yang pernah muncul di data 2020-2024. Angka 514 hanya
   dipakai bila ada sumber resmi yang tercatat di `docs/sumber_data.md`.
+- Tabel analisis ditambahkan ke gold (`analysis/ranking.py` dan `analysis/trend.py`, sesuai bagian
+  2 dan 3): `agg_provinsi_tahun`, `ranking_kabkota_tahun`, `ketimpangan_tahun`, `panel_kabkota`,
+  `agg_panel_sensitivitas`, `indeks_timbulan_panel`.
 
 ### 2026-12-08, verifikasi dengan kode (tanpa mengubah aturan)
 | Hal | Hasil |
 |---|---|
 | Wilayah di `dim_wilayah` | 475 (2.375 pasangan wilayah-tahun) |
 | Daerah di Capaian per tahun (2020-2024) | 234, 232, 331, 393, 355 (cocok dengan raw) |
-| Panel tetap | 133 |
+| Timbulan nasional per tahun (juta ton) | 27,59; 28,59; 38,71; 43,26; 39,60 |
+| Panel tetap | 133 daerah (timbulan panel 18,46; 18,05; 18,30; 18,66; 18,81 juta ton) |
 | Baris Komposisi | 1.551 = 328 kosong + 33 terisi tapi tidak valid + 1.190 valid |
 | Komposisi valid per tahun (2020-2024) | 171, 177, 259, 288, 295 |
 | Pasangan wilayah-tahun tanpa baris Komposisi | 824 |
 | Baris Sumber terisi, baris RTH | 1.060 dan 1.223 |
-| Catatan anomali | komposisi di luar rentang 33; persen di luar 0-100 20 (Capaian 12, RTH 8); RTH tidak valid 24; TPA nol 15; sentinel 9 (RTH 4, Sumber 5); lonjakan timbulan 85 |
-
-### 2026-12-08, verifikasi gold terhadap Excel asli (tanpa mengubah aturan)
-- `scripts/check_gold_vs_excel.py` membandingkan 1.545 baris Capaian (5 tahun) antara Excel asli dan
-  `fact_capaian` untuk semua kolom nilai. Hasil: seluruh kunci cocok, dan satu-satunya perbedaan adalah
-  kolom TPA 2020-2022 (797 baris per kolom) yang sengaja dikosongkan. Perbedaan tak terduga: 0.
-- Cakupan: hanya tabel Capaian. Komposisi, RTH, dan Sumber belum diperiksa dengan cara yang sama.
+| Provinsi lolos ambang >= 5 daerah (2020-2024) | 20 dari 36, 17 dari 38, 26 dari 37, 28 dari 38, 26 dari 37 |
+| Catatan anomali (total 261) | komposisi di luar rentang 33; persen di luar 0-100 20 (Capaian 12, RTH 8); RTH tidak valid 24; TPA nol 15; sentinel 9 (RTH 4, Sumber 5); lonjakan timbulan 85; persen terkelola nol 75 |
+| Gold vs Excel asli (Capaian) | 1.545 kunci cocok; satu-satunya perbedaan adalah kolom TPA 2020-2022 (797 baris per kolom) yang sengaja dikosongkan; perbedaan tak terduga 0. Hanya tabel Capaian yang diperiksa; Komposisi, RTH, dan Sumber belum |
 
 ### 2026-12-08, catatan tentang aturan `lonjakan_timbulan` (tanpa mengubah aturan)
 - Batas efektif robust z > 3,5 pada rasio timbulan antartahun: 2021 = 0,92-1,10; 2022 = 0,97-1,05;
   2023 = 0,97-1,06; 2024 = 0,96-1,06. Sebabnya 44-66% daerah berubah kurang dari 2% per tahun, sehingga
-  MAD kecil dan batasnya sempit. Akibatnya 85 catatan (16% dari 532 pasangan daerah-tahun).
-- Ayunan besar pada daerah yang paling sering terbendera (misalnya Kab. Tegal, Kota Cilegon, Kota
-  Denpasar) tercatat sama di Excel asli, jadi berasal dari data sumber.
-- Aturan ini hanya bendera "perlu dilihat". Di dashboard diberi label "perubahan timbulan di luar kisaran
-  umum panel", bukan "lonjakan". Tidak dipakai untuk membuang atau menyaring daerah.
+  MAD kecil dan batasnya sempit. Akibatnya 85 catatan (16% dari 532 pasangan daerah-tahun), tersebar
+  merata antartahun (27, 20, 16, 22) dan arahnya campur.
+- Ayunan besar pada daerah yang paling sering terbendera (Kab. Tegal, Kota Cilegon, Kota Denpasar)
+  tercatat sama di Excel asli, jadi berasal dari data sumber.
+- Aturan ini hanya bendera "perlu dilihat". Di dashboard diberi label "perubahan timbulan di luar
+  kisaran umum panel", bukan "lonjakan". Tidak dipakai untuk membuang atau menyaring daerah.
+
+### 2026-12-08, hasil sensitivitas panel (dilaporkan sesuai bagian 3, tanpa mengubah aturan)
+- Panel longgar (ada di >= 4 dari 5 tahun) = 233 daerah (180, 204, 229, 230, 222 per tahun).
+- Arah perubahan persen terkelola sama pada panel tetap dan longgar, kecuali rata-rata berbobot
+  2023 ke 2024: panel tetap -1,73 poin, panel longgar +1,05 poin. Arah tidak robust, dibaca
+  "relatif datar", bukan penurunan atau kenaikan.
+- Besar perubahan 2020 ke 2022 berbeda antarpanel: berbobot +9,07 vs +3,93; median +7,88 vs +3,93.
+- Penurunan 2022 ke 2023 searah dan besar di kedua panel (berbobot -24,95 vs -27,01; median -44,20
+  vs -45,14), konsisten dengan perubahan struktur data. Tetap tidak ditafsirkan sebagai kinerja.
+- Median panel tetap lebih tinggi daripada median semua daerah di semua tahun (misalnya 2023:
+  29,67 vs 12,10). Panel tetap bukan sampel acak dan tidak mewakili nasional.
+
+### 2026-12-08, catatan ketimpangan dan nol pada persen terkelola (tanpa mengubah aturan)
+- `persen_kelola` = 0 muncul sejak 2023: 0 baris pada 2020-2022, 50 baris (12,7%) pada 2023, 25 baris
+  (7,0%) pada 2024. Pada panel tetap hanya 1 baris (2023) dan 0 (2024), jadi hampir semua nol berasal
+  dari daerah di luar panel.
+- Akibatnya P10 = 0 (2023) dan 0,06 (2024), sehingga rasio P90/P10 tidak terdefinisi atau tidak
+  stabil (1.307,8). Dilaporkan apa adanya, dilengkapi selisih P90 - P10 (2020-2024: 81,3; 80,2; 79,2;
+  75,7; 78,4 poin). CV pada 2023-2024 di atas 1 (sebaran sangat miring).
+- Nol tidak dikeluarkan dari peringkat, tren, atau ketimpangan (aturan beku tidak menyebut
+  pengecualian). Penurunan bukan akibat nol saja: median semua daerah 2023 = 12,1% (16,7% tanpa nol),
+  dan proporsi daerah di bawah 10% naik dari 3,6% (2022) ke 47,1% (2023), juga pada panel tetap
+  (3,0% ke 27,1%). Di dashboard, nol diberi bendera "belum tentu nol nyata".
+
+### 2026-12-08, klarifikasi tafsiran aturan klaster (ditulis sebelum `cluster.py` dijalankan)
+Bukan perubahan aturan. Kalimat bagian 4 yang bisa dibaca ganda ditetapkan sebagai berikut:
+- "selisih rata-rata terstandar semua fiturnya < 0,5 SD" dibaca: selisih terbesar antarpusat dua
+  klaster, di antara fitur-fiturnya (ruang terstandar), kurang dari 0,5.
+- Analisis sensitivitas memakai fitur dan k terpilih yang sama dengan analisis utama, dan label
+  dibandingkan dengan ARI pada daerah yang sama.
+- ARI antar seed memakai 20 seed (43-62) dan dilaporkan sebagai ARI minimum.
+- Bila tidak ada k yang lulus ARI bootstrap, k dengan silhouette tertinggi tetap ditulis ke
+  `cluster_hasil` dengan `status_stabilitas = tidak_stabil`, dan tidak dipakai sebagai dasar rekomendasi.
+- `komposisi_valid` memakai kolom `jumlah_baris` di `fact_komposisi` (jumlah sembilan jenis per baris).
+  CLR dihitung atas 9 jenis, dan hanya sisa makanan, plastik, dan kertas/karton yang menjadi fitur.
+
+## 8. Persetujuan anggota
+- [ ] A
+- [ ] B
+- [ ] C
