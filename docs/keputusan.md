@@ -95,10 +95,38 @@ menarik bukan alasan. Bila tetap diubah, laporkan hasil sebelum dan sesudah peru
   2024). Daerah yang tidak punya komposisi valid bisa berbeda secara sistematis.
 - Hasil dibaca sebagai pola dan asosiasi, bukan sebab-akibat.
 
-## 7. Revisi
-(kosong)
+## 7. Revisi dan penambahan
+Format: tanggal, jenis (koreksi, penambahan, atau perubahan aturan), isi, alasan.
+Perubahan aturan klaster, peringkat, atau skenario sesudah pembekuan: belum ada.
 
-## 8. Persetujuan anggota
-- [ ] A
-- [ ] B
-- [ ] C
+### 2026-12-08, koreksi berkas konfigurasi
+- `config/settings.yaml` tidak terbaca sebagai YAML saat `etl/quality.py` pertama kali dijalankan
+  (galat di baris 15, blok `cluster`), diduga karena baris placeholder "..." ikut tertempel.
+  Diperbaiki dengan nilai yang sama persis dengan bagian 4 dan 5 dokumen ini. Tidak ada parameter
+  yang diubah, dan belum ada hasil klaster pada saat koreksi ini.
+
+### 2026-12-08, penambahan (bukan perubahan aturan)
+- Tiga tabel kualitas data ditambahkan ke gold: `status_data_wilayah` (475 wilayah x 5 tahun),
+  `cakupan_data` (provinsi x tahun), dan `anomali_data` (format panjang). Dibuat oleh
+  `etl/quality.py`. Ketiganya hanya untuk halaman Kualitas Data dan tidak memengaruhi klaster,
+  peringkat, tren, atau skenario.
+- Aturan `lonjakan_timbulan` ditambahkan ke `anomali_data`: robust z > 3,5 pada log rasio timbulan
+  antartahun, hanya panel tetap. Ambang 3,5 adalah konvensi. Berfungsi sebagai bendera "perlu
+  dilihat", bukan penanda data salah.
+- Istilah di dashboard: daerah yang tidak ada di tabel suatu tahun diberi label "tidak ada di data
+  SIPSN". Dari 25 file tidak bisa dibedakan daerah yang belum melapor dari daerah yang tidak
+  dipublikasikan, sehingga label "belum melapor" saja tidak dipakai tanpa catatan itu.
+- Penyebut persentase cakupan = 475 wilayah yang pernah muncul di data 2020-2024. Angka 514 hanya
+  dipakai bila ada sumber resmi yang tercatat di `docs/sumber_data.md`.
+
+### 2026-12-08, verifikasi dengan kode (tanpa mengubah aturan)
+| Hal | Hasil |
+|---|---|
+| Wilayah di `dim_wilayah` | 475 (2.375 pasangan wilayah-tahun) |
+| Daerah di Capaian per tahun (2020-2024) | 234, 232, 331, 393, 355 (cocok dengan raw) |
+| Panel tetap | 133 |
+| Baris Komposisi | 1.551 = 328 kosong + 33 terisi tapi tidak valid + 1.190 valid |
+| Komposisi valid per tahun (2020-2024) | 171, 177, 259, 288, 295 |
+| Pasangan wilayah-tahun tanpa baris Komposisi | 824 |
+| Baris Sumber terisi, baris RTH | 1.060 dan 1.223 |
+| Catatan anomali | komposisi di luar rentang 33; persen di luar 0-100 20 (Capaian 12, RTH 8); RTH tidak valid 24; TPA nol 15; sentinel 9 (RTH 4, Sumber 5); lonjakan timbulan 85 |
