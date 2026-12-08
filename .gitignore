@@ -11,17 +11,13 @@ __pycache__/
 .env
 .streamlit/secrets.toml
 
-# Data: hanya .gitkeep yang dilacak
-# Cek lisensi SIPSN dulu (docs/sumber_data.md) sebelum men-commit gold atau sample_data.
-# Kalau redistribusi diizinkan, hapus baris data/gold/* dan sample_data/*.
+# Data: hanya data/gold yang dilacak (olahan tim, kecil). source/raw/clean dibangun ulang
+# dari Excel SIPSN (lihat docs/sumber_data.md untuk sumber dan ketentuan penggunaan).
 data/source/*
 data/raw/*
 data/clean/*
-data/gold/*
 data/external/*
 !data/*/.gitkeep
-sample_data/*
-!sample_data/.gitkeep
 
 # File sementara Excel dan sistem
 ~$*
