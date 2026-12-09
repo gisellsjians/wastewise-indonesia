@@ -1,14 +1,15 @@
 """Tipologi daerah (keputusan.md bagian 4). Semua parameter dibaca dari config/settings.yaml.
 
 Keluaran: data/gold/{cluster_hasil, cluster_evaluasi, cluster_profil, cluster_sensitivitas},
-docs/log_klaster.csv, docs/cluster_korelasi.csv. Nama klaster TIDAK diberikan di sini: tulis setelah
+docs/log_klaster.csv, docs/cluster_korelasi.csv. Nama klaster TIDAK dibuat di sini: tulis setelah
 melihat profil di config/nama_klaster.csv (kolom: klaster,nama_klaster) lalu jalankan ulang.
 
-Tafsiran dua aturan yang kalimatnya bisa dibaca ganda:
+Tafsiran dua aturan yang kalimatnya bisa dibaca ganda (dicatat di keputusan.md bagian 7):
 - "selisih terstandar semua fiturnya < 0,5 SD" = selisih absolut pusat dua klaster pada SEMUA fitur
   (ruang terstandar) < 0,5, yaitu max |selisih| < 0,5.
 - Analisis sensitivitas memakai fitur dan k terpilih yang sama dengan analisis utama.
-Jalankan dari root repo: python src/wastewise/analysis/cluster.py (beberapa menit karena bootstrap).
+Penandaan penggunaan (aturan beku): untuk_rekomendasi = silhouette > batas DAN status "stabil".
+Jalankan dari root repo: python src/wastewise/analysis/cluster.py (sekitar 10 menit karena bootstrap).
 """
 from __future__ import annotations
 
@@ -81,7 +82,7 @@ def drop_correlated(X: pd.DataFrame, thr: float) -> tuple[list, list]:
     """Selama ada pasangan |Spearman| > thr, buang fitur dengan rata-rata |r| lebih tinggi."""
     cols, dropped = list(X.columns), []
     while len(cols) > 1:
-        r = X[cols].corr(method="spearman").abs().to_numpy(copy=True)
+        r = X[cols].corr(method="spearman").abs().to_numpy(copy=True)  # copy: array hasil pandas baca-saja
         np.fill_diagonal(r, 0)
         i, j = np.unravel_index(np.argmax(r), r.shape)
         if r[i, j] <= thr:
@@ -100,6 +101,7 @@ def robust_outlier(X: pd.DataFrame) -> pd.Series:
 
 
 def fit_km(X: np.ndarray, k: int, seed: int, n_init: int) -> KMeans:
+    """K-Means dengan seed tetap."""
     return KMeans(n_clusters=k, n_init=n_init, random_state=seed).fit(X)
 
 
@@ -170,6 +172,17 @@ def run_variant(c: dict, kept: list, k: int, ref: pd.Series, scaler=StandardScal
             "ari_vs_utama": round(adjusted_rand_score(ref[common], s[common]), 3)}
 
 
+def attach_names(hasil: pd.DataFrame) -> pd.DataFrame:
+    """Gabungkan nama klaster dari config/nama_klaster.csv; yang belum ada diberi 'belum diberi nama'."""
+    path = ROOT / "config" / "nama_klaster.csv"
+    if path.exists():
+        hasil = hasil.merge(pd.read_csv(path, encoding="utf-8-sig"), on="klaster", how="left")
+    else:
+        hasil["nama_klaster"] = None
+    hasil["nama_klaster"] = hasil["nama_klaster"].astype("string").fillna("belum diberi nama")
+    return hasil
+
+
 def main() -> None:
     c = load_cfg()["cluster"]
     d, log = prepare(c, c["nol_pengganti_pp"])
@@ -188,22 +201,27 @@ def main() -> None:
     ev = evaluate(X, c)
     pick, status, alasan = choose_k(ev, c)
     k = int(pick["k"])
-    kat = kategori_silhouette(pick["silhouette"], c["silhouette_tidak_ada_struktur"])
-    print(f"\nk terpilih = {k} | silhouette {pick['silhouette']:.3f} ({kat})\nstatus: {status} ({alasan})")
+    batas = c["silhouette_tidak_ada_struktur"]
+    kat = kategori_silhouette(pick["silhouette"], batas)
+    rek = bool(pick["silhouette"] > batas and status == "stabil")
+    print(f"\nk terpilih = {k} | silhouette {pick['silhouette']:.3f} ({kat})\nstatus: {status} ({alasan})"
+          f"\nuntuk_rekomendasi: {rek}")
 
     km = fit_km(X, k, c["seed"], c["n_init"])
     order = pd.Series(km.labels_).value_counts().index
     lab = pd.Series(km.labels_).map({old: i + 1 for i, old in enumerate(order)}).to_numpy()
+    print("Ukuran klaster (nomor 1 = terbesar):", pd.Series(lab).value_counts().sort_index().to_dict())
     pca = PCA(n_components=2, random_state=c["seed"])
     xy = pca.fit_transform(X)
     hasil = d[["id_kabkota", "provinsi", "kabkota"]].assign(
         tahun=c["tahun"], klaster=lab, k_terpilih=k, status_stabilitas=status,
+        kategori_silhouette=kat, untuk_rekomendasi=rek,
+        keterangan=("boleh dipakai sebagai gambaran" if rek
+                    else "pengelompokan deskriptif; tidak dipakai untuk rekomendasi"),
         jarak_ke_pusat=np.linalg.norm(X - km.cluster_centers_[km.labels_], axis=1).round(3),
-        silhouette_titik=silhouette_samples(X, km.labels_).round(3), pca_1=xy[:, 0].round(3), pca_2=xy[:, 1].round(3))
-    nama = ROOT / "config" / "nama_klaster.csv"
-    hasil = (hasil.merge(pd.read_csv(nama), on="klaster", how="left") if nama.exists()
-             else hasil.assign(nama_klaster=np.nan))
-    hasil["nama_klaster"] = hasil["nama_klaster"].fillna("belum diberi nama")
+        silhouette_titik=silhouette_samples(X, km.labels_).round(3),
+        pca_1=xy[:, 0].round(3), pca_2=xy[:, 1].round(3))
+    hasil = attach_names(hasil)
 
     cols = ["jml_timbulan_harian", "persen_kelola", "persen_recycling_rate", "porsi_tpa_sanitary", *KOMP]
     g = d.assign(klaster=lab).groupby("klaster")
@@ -220,7 +238,7 @@ def main() -> None:
     sens.index.name = "variasi"
     print(sens.to_string())
 
-    ev = ev.assign(terpilih=ev["k"] == k, kategori_silhouette=[kategori_silhouette(s, c["silhouette_tidak_ada_struktur"])
+    ev = ev.assign(terpilih=ev["k"] == k, kategori_silhouette=[kategori_silhouette(s, batas)
                                                                for s in ev["silhouette"]]).round(3)
     print("\nEvaluasi per k:\n" + ev.to_string(index=False) + "\n\nProfil klaster (median):")
     print(prof.filter(like="_median").round(1).T.to_string() + "\n")

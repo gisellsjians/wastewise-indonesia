@@ -1,0 +1,6 @@
+﻿@"
+klaster,nama_klaster
+1,"Timbulan lebih kecil, TPA open dumping, terkelola sangat rendah"
+2,"TPA sanitary control, terkelola dan daur ulang lebih tinggi"
+3,"Timbulan terbesar, TPA open dumping, terkelola rendah"
+"@ | Set-Content -Encoding utf8 config\nama_klaster.csv
