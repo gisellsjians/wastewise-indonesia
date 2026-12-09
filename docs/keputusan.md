@@ -100,10 +100,12 @@ Format: tanggal, jenis (koreksi, penambahan, klarifikasi, atau perubahan aturan)
 Perubahan aturan klaster, peringkat, atau skenario sesudah pembekuan: belum ada.
 
 ### 2026-12-08, koreksi berkas konfigurasi
-- `config/settings.yaml` tidak terbaca sebagai YAML saat `etl/quality.py` pertama kali dijalankan
-  (galat di baris 15, blok `cluster`), diduga karena baris placeholder "..." ikut tertempel.
-  Diperbaiki dengan nilai yang sama persis dengan bagian 4 dan 5 dokumen ini. Tidak ada parameter
-  yang diubah, dan belum ada hasil klaster pada saat koreksi ini.
+- Pada commit pembekuan (`ed50c0f`), blok `cluster` di `config/settings.yaml` hanya memuat `tahun` dan
+  `k_range`, diikuti baris placeholder "..." sehingga file tidak terbaca sebagai YAML (galat saat
+  `etl/quality.py` pertama kali dijalankan). Parameter klaster lainnya (n_init, seed, bootstrap, ambang
+  ARI, dan seterusnya) pada saat itu hanya tercatat di dokumen ini, bagian 4.
+- Blok `cluster` dan `ranking` kemudian dilengkapi dengan nilai yang sama persis dengan bagian 4 dan
+  bagian 2 dokumen ini. Tidak ada parameter yang diubah, dan belum ada hasil klaster pada saat koreksi.
 
 ### 2026-12-08, penambahan (bukan perubahan aturan)
 - Tiga tabel kualitas data ditambahkan ke gold: `status_data_wilayah` (475 wilayah x 5 tahun),
