@@ -1,0 +1,6 @@
+variasi,n_daerah,n_bersama_dgn_utama,silhouette,ari_vs_utama
+RobustScaler,281.0,281.0,0.18,0.526
+"nol_pengganti_0,1",281.0,281.0,0.231,0.631
+"nol_pengganti_1,0",281.0,281.0,0.193,0.937
+jumlah_komposisi_99-101,278.0,278.0,0.197,1.0
+"tanpa_outlier_robust_z_3,5",267.0,267.0,0.235,0.38
