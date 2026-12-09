@@ -147,8 +147,8 @@ Perubahan aturan klaster, peringkat, atau skenario sesudah pembekuan: belum ada.
   merata antartahun (27, 20, 16, 22) dan arahnya campur.
 - Ayunan besar pada daerah yang paling sering terbendera (Kab. Tegal, Kota Cilegon, Kota Denpasar)
   tercatat sama di Excel asli, jadi berasal dari data sumber.
-- Aturan ini hanya bendera "perlu dilihat". Di dashboard diberi label "perubahan timbulan di luar
-  kisaran umum panel", bukan "lonjakan". Tidak dipakai untuk membuang atau menyaring daerah.
+- Aturan ini hanya bendera "perlu dilihat". Di dashboard diberi label "perubahan timbulan di luar kisaran
+  umum panel", bukan "lonjakan". Tidak dipakai untuk membuang atau menyaring daerah.
 
 ### 2026-12-08, hasil sensitivitas panel (dilaporkan sesuai bagian 3, tanpa mengubah aturan)
 - Panel longgar (ada di >= 4 dari 5 tahun) = 233 daerah (180, 204, 229, 230, 222 per tahun).
@@ -184,6 +184,64 @@ Bukan perubahan aturan. Kalimat bagian 4 yang bisa dibaca ganda ditetapkan sebag
   `cluster_hasil` dengan `status_stabilitas = tidak_stabil`, dan tidak dipakai sebagai dasar rekomendasi.
 - `komposisi_valid` memakai kolom `jumlah_baris` di `fact_komposisi` (jumlah sembilan jenis per baris).
   CLR dihitung atas 9 jenis, dan hanya sisa makanan, plastik, dan kertas/karton yang menjadi fitur.
+
+### 2026-12-09, urutan waktu pencatatan aturan klaster
+Bukti prosedur: aturan dan tafsirannya tercatat sebelum kode klaster ada dan sebelum hasilnya muncul.
+| Waktu (+0700) | Kejadian | Bukti |
+|---|---|---|
+| 2026-12-08 14:27 | Pembekuan awal, commit `ed50c0f` (tag `keputusan-beku`) | `git log` |
+| 2026-12-08 21:16 | Entri "klarifikasi tafsiran aturan klaster" pertama kali di-commit, `489f584` | `git log -S` |
+| 2026-12-09 07:06 | `489f584` masuk `origin/main` | `git reflog show origin/main` |
+| 2026-12-09 07:12 | Perbaikan entri koreksi konfigurasi di-commit, `4d1b517` | `git log` |
+| 2026-12-09 07:17 | `4d1b517` masuk `origin/main` | `git reflog show origin/main` |
+| 2026-12-09 07:19 | `analysis/cluster.py` dibuat | `CreationTime` file |
+| 2026-12-09 07:30 | `data/gold/cluster_hasil.csv` pertama kali ditulis | `LastWriteTime` file |
+- Catatan: pesan commit `4d1b517` menyebut "klarifikasi tafsiran aturan klaster", padahal perubahannya
+  hanya perbaikan entri koreksi konfigurasi (6 baris ditambah, 4 dihapus). Pesan commit `489f584`
+  ("checking ketimpangan") tidak menggambarkan isinya. Kedua pesan tidak diubah karena commit sudah
+  di `origin/main`. Waktu commit adalah jam lokal, dan waktu `reflog` adalah catatan lokal; keduanya
+  tidak setara dengan catatan server.
+
+### 2026-12-09, hasil klaster (sesuai bagian 4, tanpa mengubah aturan)
+- Data: 281 daerah (295 komposisi valid, dikurangi 4 yang tidak ada di Capaian 2024 dan 10 TPA
+  nol/kosong; tidak ada yang dikeluarkan karena persen di luar 0-100). Tujuh fitur, tidak ada yang
+  dibuang karena korelasi (|r| <= 0,85).
+- Evaluasi per k:
+  | k | Silhouette | ARI bootstrap median (p5) | Klaster terkecil | Selisih pusat min. | ARI vs Ward |
+  |---|---|---|---|---|---|
+  | 3 | 0,197 | 0,890 (0,368) | 27,4% | 1,22 | 0,536 |
+  | 4 | 0,186 | 0,902 (0,506) | 15,3% | 1,17 | 0,544 |
+  | 5 | 0,190 | 0,832 (0,530) | 14,6% | 1,37 | 0,511 |
+  | 6 | 0,190 | 0,733 (0,427) | 8,5% | 1,40 | 0,411 |
+- Pemilihan k sesuai aturan: semua k lulus ARI bootstrap (>= 0,70); silhouette tertinggi pada k = 3;
+  k = 3 lolos ukuran (>= 5%) dan keterpisahan (>= 0,5). ARI antar seed minimum 0,977 (k = 3).
+  ARI K-Means vs Ward 0,536 (ambang 0,50): lulus dengan selisih tipis.
+- Semua silhouette <= 0,25, sehingga hasil disebut "pengelompokan deskriptif" dan tidak dipakai
+  untuk rekomendasi. Status "stabil" berarti hasil dapat direproduksi, bukan struktur klaster berarti.
+  Persentil ke-5 ARI bootstrap (k = 3) = 0,368: sebagian subsampel menghasilkan partisi yang cukup berbeda.
+- Sensitivitas pada k = 3 (ARI terhadap klaster utama): RobustScaler 0,526; nol diganti 0,1 poin 0,631;
+  nol diganti 1,0 poin 0,937; jumlah komposisi 99-101 (278 daerah) 1,000; tanpa outlier robust z > 3,5
+  (267 daerah) 0,380. Aturan beku tidak menetapkan ambang untuk sensitivitas, jadi dilaporkan apa adanya:
+  partisi cukup peka terhadap penskalaan dan outlier.
+- Profil median (nomor klaster diurutkan menurut ukuran, 1 terbesar; klaster 3 = 77 daerah):
+  | Fitur | Klaster 1 | Klaster 2 | Klaster 3 |
+  |---|---|---|---|
+  | Timbulan harian (ton/hari) | 110,4 | 182,7 | 364,5 |
+  | Persen terkelola | 3,6 | 67,5 | 13,1 |
+  | Recycling rate | 1,8 | 16,8 | 8,2 |
+  | Porsi TPA sanitary | 0,0 | 1,0 | 0,0 |
+  | Sisa makanan (%) | 31,1 | 44,1 | 44,5 |
+  | Plastik (%) | 18,6 | 17,0 | 20,0 |
+- Batasan: fitur persen terkelola dan recycling rate berasal dari rezim definisi 2023-2024, jadi
+  perbedaan antarklaster sebagian bisa mencerminkan cara melaporkan. Hanya 281 dari 355 daerah Capaian
+  2024 yang punya klaster. Klaster dibaca sebagai pola kemiripan, bukan sebab-akibat. Nama klaster
+  belum diberikan (`nama_klaster` = "belum diberi nama").
+
+### 2026-12-09, koreksi teknis kode klaster (bukan perubahan aturan)
+- Eksekusi pertama `analysis/cluster.py` berhenti dengan `ValueError: underlying array is read-only`
+  pada `np.fill_diagonal` di fungsi `drop_correlated` (pandas versi terpasang mengembalikan array
+  baca-saja). Diperbaiki dengan `to_numpy(copy=True)`. Galat terjadi sebelum evaluasi klaster apa pun
+  dijalankan; tidak ada parameter atau aturan yang diubah.
 
 ## 8. Persetujuan anggota
 - [ ] A
