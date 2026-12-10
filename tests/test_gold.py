@@ -92,3 +92,9 @@ def test_skenario():
     r = read("skenario_ringkasan").set_index("porsi_kompos_pct")
     assert (r["n_daerah"] == 290).all()
     assert np.isclose(r.loc[50, "potensi_ton"], 5 * r.loc[10, "potensi_ton"], rtol=1e-3)
+
+def test_profil_kabkota_terbaru():
+    p = read("profil_kabkota_terbaru")
+    assert len(p) == 475 and p["id_kabkota"].is_unique
+    assert int(p["dalam_panel_tetap"].sum()) == 133
+    assert p["tahun_klaster"].notna().sum() == 281
