@@ -1,4 +1,4 @@
-# Panduan Dashboard (untuk B)
+# Panduan Dashboard
 
 ## 1. Setup
 ```powershell
