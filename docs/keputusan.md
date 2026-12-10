@@ -243,6 +243,40 @@ Bukti prosedur: aturan dan tafsirannya tercatat sebelum kode klaster ada dan seb
   baca-saja). Diperbaiki dengan `to_numpy(copy=True)`. Galat terjadi sebelum evaluasi klaster apa pun
   dijalankan; tidak ada parameter atau aturan yang diubah.
 
+### 2026-12-09, penandaan dan nama klaster (setelah hasil dilihat; bukan perubahan aturan)
+- Setelah hasil klaster dilihat, ditambahkan tiga kolom pada `cluster_hasil`: `kategori_silhouette`,
+  `untuk_rekomendasi` (= silhouette > 0,25 dan status "stabil"; nilai: False) dan `keterangan`, untuk
+  menerapkan aturan beku "tidak dipakai untuk rekomendasi". Peringatan pandas pada kolom nama diperbaiki.
+  Evaluasi, profil, sensitivitas, dan keanggotaan klaster tidak berubah (dicek dengan `git diff` dan
+  perbandingan klaster).
+- Nama klaster ditulis setelah melihat `cluster_profil` dan `scripts/check_cluster.py` (`config/nama_klaster.csv`).
+  Nama bersifat deskriptif dan tidak mengandung klaim sebab. Nomor klaster diurutkan menurut ukuran.
+  | Klaster | Daerah | Nama | Ciri (median) |
+  |---|---|---|---|
+  | 1 | 106 (37,7%) | Timbulan lebih kecil, TPA open dumping, terkelola sangat rendah | 110,4 ton/hari; terkelola 3,6%; daur ulang 1,8%; 86,8% daerah tanpa TPA sanitary |
+  | 2 | 98 (34,9%) | TPA sanitary control, terkelola dan daur ulang lebih tinggi | 182,7 ton/hari; terkelola 67,5%; daur ulang 16,8%; 87,8% daerah 100% TPA sanitary |
+  | 3 | 77 (27,4%) | Timbulan terbesar, TPA open dumping, terkelola rendah | 364,5 ton/hari; terkelola 13,1%; daur ulang 8,2%; 80,5% daerah tanpa TPA sanitary |
+- Diagnostik: silhouette rata-rata per titik 0,22 (klaster 1), 0,20 (klaster 2), 0,16 (klaster 3); titik
+  bersilhouette negatif 0%, 2,0%, 2,6%. Daerah dengan `persen_kelola` = 0: 12, 0, dan 3.
+- Batasan: klaster 2 dipisahkan terutama oleh jenis TPA, dan klaster 1 dan 3 oleh timbulan dan komposisi.
+  Fitur persen terkelola dan daur ulang berasal dari rezim definisi 2023-2024. Hanya 281 dari 355
+  daerah Capaian 2024 yang punya klaster. Nama dan klaster dibaca sebagai pola kemiripan, bukan sebab.
+
+### 2026-12-09, hasil skenario (sesuai bagian 5, tanpa mengubah aturan)
+- Daerah tercakup: 295 komposisi valid, 294 dengan sisa makanan terisi, 290 ada di Capaian dengan
+  timbulan > 0 (290 dari 355 daerah Capaian 2024 = 81,7%; 34 provinsi, 1 sampai 33 daerah per provinsi,
+  median 6). Timbulan tercakup 31,12 juta ton (78,6% dari 39,60 juta ton timbulan Capaian 2024); sisa
+  makanan di daerah itu 13,27 juta ton (42,6% dari timbulan tercakup).
+- Potensi pengurangan pada asumsi porsi dikompos (asumsi, bukan prediksi; "perkiraan pada asumsi
+  tertentu, bukan target dan bukan ramalan"):
+  | Porsi dikompos | Potensi (juta ton/tahun) | % timbulan tercakup |
+  |---|---|---|
+  | 10% | 1,33 | 4,26 |
+  | 30% | 3,98 | 12,79 |
+  | 50% | 6,64 | 21,32 |
+- Tidak diekstrapolasi ke 65 daerah lain. Angka ini tidak boleh dijumlahkan dengan `jml_pengurangan_tahun`
+  di Capaian, karena pengurangan yang sudah ada bisa mencakup sebagian pengomposan.
+
 ## 8. Persetujuan anggota
 - [ ] A
 - [ ] B
