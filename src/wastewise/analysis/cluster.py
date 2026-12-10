@@ -182,9 +182,17 @@ def attach_names(hasil: pd.DataFrame) -> pd.DataFrame:
     hasil["nama_klaster"] = hasil["nama_klaster"].astype("string").fillna("belum diberi nama")
     return hasil
 
+def check_names_file() -> None:
+    """Gagal cepat bila config/nama_klaster.csv ada tetapi tidak terbaca (sebelum bootstrap yang lama)."""
+    path = ROOT / "config" / "nama_klaster.csv"
+    if path.exists():
+        n = pd.read_csv(path, encoding="utf-8-sig")
+        assert {"klaster", "nama_klaster"} <= set(n.columns), f"Kolom tidak sesuai: {list(n.columns)}"
+        assert n["klaster"].is_unique and n["nama_klaster"].notna().all(), "klaster ganda atau nama kosong"
 
 def main() -> None:
     c = load_cfg()["cluster"]
+    check_names_file()
     d, log = prepare(c, c["nol_pengganti_pp"])
     print("Pemeriksaan terhadap angka saat pembekuan:")
     cek("komposisi valid 2024", log[0]["n_sesudah"], 295)
