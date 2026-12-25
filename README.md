@@ -5,7 +5,7 @@ Nasional (SIPSN), Kementerian Lingkungan Hidup. Proyek ini mencakup pipeline ETL
 
 Final project mata kuliah Analisis Big Data, Institut Teknologi Sepuluh Nopember.
 
-**Dashboard:** https://aplikasimet-kdvkwnqea3z2nucwpvchnb.streamlit.app
+**Dashboard:** https://github.com/gisellsjians/wastewise-indonesia
 
 ## Daftar isi
 
